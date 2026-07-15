@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>SOEP draft - viudedad, bienestar y salud previa del conyuge</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;margin:38px;line-height:1.48;color:#202020;background:#fff}
+    h1{font-size:28px;margin:0 0 6px 0}
+    h2{font-size:20px;margin-top:32px;border-bottom:1px solid #d7d7d7;padding-bottom:5px}
+    h3{font-size:15px;margin-top:22px}
+    p,li{font-size:14px;max-width:1080px}
+    .sub{color:#555;margin-top:0}
+    .box{background:#f7f7f7;border-left:4px solid #333;padding:12px 15px;max-width:1080px;margin:16px 0}
+    .warn{background:#fff8ef;border-left:4px solid #9a5a00;padding:12px 15px;max-width:1080px;margin:16px 0}
+    table{border-collapse:collapse;font-size:12px;margin:12px 0 24px 0;max-width:1180px}
+    th,td{border:1px solid #ddd;padding:5px 7px;text-align:right;vertical-align:top}
+    th{background:#f2f2f2}
+    td:first-child,th:first-child,td:nth-child(2),th:nth-child(2){text-align:left}
+    figure{margin:18px 0 26px 0;max-width:1120px}
+    img{width:100%;border:1px solid #ddd;background:white}
+    figcaption{font-size:12px;color:#555;margin-top:6px}
+    code{background:#f4f4f4;padding:1px 4px}
+  </style>
+</head>
+<body>
+  <h1>Transicion a la viudedad, bienestar y condiciones materiales en SOEP</h1>
+  <p class="sub">Draft de resultados SOEP. Muestra: supervivientes enlazados a pareja fallecida mediante identificador de pareja, con seguimiento en persona-ano SOEP.</p>
+
+  <div class="box">
+    <strong>Resultado principal.</strong> La viudedad produce un deterioro inmediato y grande en bienestar subjetivo y un ajuste economico claramente fechado en el ano de fallecimiento. En la especificacion Sun-Abraham, la satisfaccion vital cae 0.84 puntos en el evento, la tristeza aumenta 1.24 puntos, la felicidad cae 0.80 puntos, el ingreso post-gobierno del hogar cae 0.59 log puntos y la probabilidad de recibir pension de viudedad/orfandad aumenta 0.46 puntos.
+  </div>
+
+  <div class="warn">
+    <strong>Matiz de identificacion.</strong> Los outcomes economicos muestran pretrends pequenos y sustantivamente plausibles. En cambio, los outcomes de bienestar presentan movimientos antes del fallecimiento. La interpretacion mas defendible no es solo un shock instantaneo en t=0, sino una trayectoria de transicion a la viudedad con anticipacion psicologica y carga previa de cuidado.
+  </div>
+
+  <h2>1. Pregunta y contribucion</h2>
+  <p>El objetivo es medir como cambia la trayectoria de bienestar, salud subjetiva y recursos materiales cuando una persona mayor transita a la viudedad. La contribucion empirica es distinguir entre dos dimensiones del evento. Primero, una dimension psicologica que puede empezar antes del fallecimiento si la salud del conyuge se deteriora. Segundo, una dimension economica e institucional que aparece de forma mas fechada en torno a la muerte, mediante caida de ingresos del hogar y activacion de pensiones de viudedad.</p>
+
+  <p>SOEP es especialmente util para esta pregunta porque permite enlazar a la persona superviviente con su pareja observada antes del fallecimiento, ubicar el ano de muerte del conyuge y observar outcomes anuales de satisfaccion vital, afectos recientes, ingresos y pensiones.</p>
+
+  <h2>2. Datos y construccion del evento</h2>
+  <p>La construccion parte de personas observadas con pareja en <code>pgen.pgpartnr</code>. El ano de fallecimiento de la pareja se obtiene de <code>ppathl.todjahr</code>. Para cada superviviente se define el tiempo relativo como el ano de encuesta menos el ano de muerte de la pareja. La ventana principal es <code>t=-5</code> a <code>t=+5</code>, con <code>t=-1</code> como referencia.</p>
+
+  <p>Los controles en la especificacion Sun-Abraham son personas alguna vez emparejadas para las que no se asigna muerte de pareja observada en el panel. La muestra de esa especificacion contiene 3,626 personas tratadas dentro de la ventana y 36,796 controles nunca tratados.</p>
+
+  <table>
+    <thead><tr><th>Grupo</th><th>Personas</th><th>Filas persona-ano</th></tr></thead>
+    <tbody>
+      <tr><td>Nunca tratados</td><td>36,796</td><td>233,825</td></tr>
+      <tr><td>Tratados en ventana</td><td>3,626</td><td>23,812</td></tr>
+    </tbody>
+  </table>
+
+  <h2>3. Estrategia empirica</h2>
+  <p>La especificacion preferida es un event-study interaction-weighted en el espiritu de Sun y Abraham. Las unidades tratadas se agrupan por cohorte de fallecimiento del conyuge. Por coste computacional y soporte de celdas, las cohortes se agrupan en bloques decenales. El modelo incluye efectos fijos individuales, efectos fijos de ano, edad al cuadrado centrada y errores agrupados por persona. Las celdas cohorte-evento con menos de 20 personas tratadas se omiten antes de agregar.</p>
+
+  <p>La estimacion se complementa con cambios pareados respecto a <code>t=-1</code>. Estos cambios son menos ambiciosos causalmente, pero son transparentes para describir heterogeneidad por salud previa del conyuge fallecido.</p>
+
+  <h2>4. Resultados principales Sun-Abraham</h2>
+  <figure>
+    <img src="../figures/soep_sa_never_treated_all_outcomes.png" alt="Sun-Abraham event-study para todos los outcomes SOEP">
+    <figcaption>Figura 1. Event-study Sun-Abraham con controles nunca tratados. Coeficientes relativos a t=-1 e intervalos de confianza del 95%.</figcaption>
+  </figure>
+
+  <table>
+    <thead>
+      <tr><th>Outcome</th><th>t=-2</th><th>t=0</th><th>t=1</th><th>t=2</th><th>Lectura</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Satisfaccion vital</td><td>0.187</td><td>-0.843</td><td>-0.098</td><td>0.140</td><td>Caida fuerte en el evento, con recuperacion parcial posterior.</td></tr>
+      <tr><td>Preocupacion/ansiedad</td><td>-0.103</td><td>0.187</td><td>-0.103</td><td>-0.137</td><td>Aumento contemporaneo moderado.</td></tr>
+      <tr><td>Felicidad</td><td>0.136</td><td>-0.796</td><td>-0.277</td><td>-0.090</td><td>Caida fuerte y recuperacion gradual.</td></tr>
+      <tr><td>Tristeza</td><td>-0.133</td><td>1.242</td><td>0.497</td><td>0.283</td><td>Aumento muy fuerte en t=0, persistente aunque decreciente.</td></tr>
+      <tr><td>Log ingreso post-gobierno hogar</td><td>0.003</td><td>-0.593</td><td>-0.336</td><td>-0.321</td><td>Pretrend nulo y caida economica claramente fechada.</td></tr>
+      <tr><td>Pension viudedad/orfandad</td><td>-0.007</td><td>0.457</td><td>0.710</td><td>0.729</td><td>Salto institucional justo tras la muerte.</td></tr>
+    </tbody>
+  </table>
+
+  <p>Los resultados economicos son los mas limpios para la identificacion temporal. El ingreso post-gobierno del hogar esta practicamente plano antes del evento y cae en <code>t=0</code>. La pension de viudedad/orfandad tambien es casi plana antes y aumenta con fuerza tras el fallecimiento. Este patron valida la localizacion temporal del evento y muestra que el sistema de proteccion responde, aunque no evita una caida importante de ingresos.</p>
+
+  <p>Los outcomes de bienestar muestran una lectura mas compleja. El deterioro en el evento es grande, pero hay senales de movimiento antes de la muerte. Esto es sustantivamente informativo: el proceso psicologico de transicion a la viudedad puede empezar antes del fallecimiento, especialmente cuando existe deterioro previo de la salud del conyuge o intensificacion del cuidado.</p>
+
+  <h2>5. Salud previa del conyuge y anticipabilidad</h2>
+  <p>Para investigar si la anticipabilidad del fallecimiento importa, se enlaza al conyuge fallecido con sus propias medidas de salud antes de morir. La primera medida usa salud autopercibida del conyuge en <code>death_year-1</code>, con fallback a <code>death_year-2</code>. Se clasifican valores 1-3 como salud buena/regular y 4-5 como mala/muy mala.</p>
+
+  <p>Ademas, se auditaron medidas mas estandarizadas de salud del conyuge. SOEP contiene escalas SF-12 en <code>health.csv</code>, incluyendo componente fisico (<code>pcs</code>), funcionamiento fisico (<code>pf_nbs</code>) y salud general (<code>gh_nbs</code>). Estas medidas tienen menos cobertura que la salud autopercibida, pero son mas comparables y menos puramente subjetivas.</p>
+
+  <table>
+    <thead><tr><th>Medida pre-muerte del conyuge</th><th>Casos con dato t-1/t-2</th><th>Uso propuesto</th></tr></thead>
+    <tbody>
+      <tr><td>Satisfaccion con salud (<code>plh0171</code>)</td><td>3,535</td><td>Alta cobertura, pero subjetiva.</td></tr>
+      <tr><td>Salud autopercibida (<code>ple0008</code>)</td><td>3,148</td><td>Split principal descriptivo por anticipabilidad.</td></tr>
+      <tr><td>SF-12 PCS / salud fisica</td><td>2,050</td><td>Robustez estandarizada preferida.</td></tr>
+      <tr><td>Discapacidad</td><td>896</td><td>Soporte limitado; usar solo como mecanismo secundario si se desarrolla.</td></tr>
+      <tr><td>Bajas/prestaciones por enfermedad</td><td>2-10</td><td>No utilizable por falta de soporte.</td></tr>
+    </tbody>
+  </table>
+
+  <h3>5.1 Heterogeneidad por salud autopercibida del conyuge</h3>
+  <figure>
+    <img src="../figures/soep_spouse_predeath_health_pairwise_srh.png" alt="Cambios pareados por salud autopercibida previa del conyuge">
+    <figcaption>Figura 2. Cambios pareados respecto a t=-1 por salud autopercibida previa del conyuge fallecido.</figcaption>
+  </figure>
+
+  <p>El shock subjetivo es mayor cuando el conyuge fallecido tenia salud buena/regular antes de morir. En <code>t=0</code>, la satisfaccion vital cae 1.36 puntos en este grupo, frente a 0.70 cuando el conyuge ya tenia mala/muy mala salud. La tristeza aumenta 1.67 frente a 1.11, y la felicidad cae 0.99 frente a 0.76.</p>
+
+  <h3>5.2 Robustez con salud fisica SF-12 del conyuge</h3>
+  <figure>
+    <img src="../figures/soep_spouse_predeath_health_pairwise_pcs.png" alt="Cambios pareados por SF-12 PCS previo del conyuge">
+    <figcaption>Figura 3. Cambios pareados respecto a t=-1 por terciles de salud fisica SF-12 del conyuge fallecido. Se compara tercil superior frente a tercil inferior.</figcaption>
+  </figure>
+
+  <p>La robustez con SF-12 PCS confirma el mismo patron. Entre supervivientes cuyo conyuge tenia alta salud fisica previa, la satisfaccion vital cae 1.33 puntos en <code>t=0</code>. Entre aquellos cuyo conyuge estaba en el tercil bajo de salud fisica, la caida es 0.85. La tristeza aumenta 1.56 frente a 1.11. La evidencia apunta a una diferencia de anticipabilidad: cuando el conyuge ya estaba fisicamente deteriorado, parte del ajuste emocional puede haberse producido antes de la muerte; cuando el conyuge estaba relativamente mejor, la muerte opera como un shock mas abrupto.</p>
+
+  <figure>
+    <img src="../figures/soep_spouse_predeath_health_pairwise_pf.png" alt="Cambios pareados por funcionamiento fisico previo del conyuge">
+    <figcaption>Figura 4. Robustez usando funcionamiento fisico SF-12 del conyuge fallecido.</figcaption>
+  </figure>
+
+  <figure>
+    <img src="../figures/soep_spouse_predeath_health_pairwise_gh.png" alt="Cambios pareados por salud general previa del conyuge">
+    <figcaption>Figura 5. Robustez usando salud general SF-12 del conyuge fallecido.</figcaption>
+  </figure>
+
+  <h2>6. Interpretacion</h2>
+  <p>Los resultados sugieren que la viudedad combina dos procesos. El primero es un proceso de deterioro y anticipacion que afecta al bienestar antes de la muerte formal. Este proceso es visible en los pretrends de bienestar y en la heterogeneidad por salud previa del conyuge. El segundo es un ajuste economico e institucional fechado en el evento. La caida de ingreso y el aumento de pension de viudedad muestran un cambio material muy concentrado tras el fallecimiento.</p>
+
+  <p>Esta distincion es importante para el argumento del paper. Si se interpreta la viudedad solo como shock exogeno instantaneo, los pretrends de bienestar son una amenaza. Si se interpreta como transicion, esos pretrends se vuelven parte del mecanismo: la enfermedad y la carga de cuidado pueden desplazar el inicio del deterioro subjetivo hacia los anos previos.</p>
+
+  <h2>7. Limitaciones y siguientes pasos</h2>
+  <ul>
+    <li>La especificacion Sun-Abraham usa cohortes decenales por coste computacional; conviene mantenerlo transparente y, si es posible, probar una version mas fina para menos outcomes.</li>
+    <li>Los outcomes SF-12 no son anuales durante todo SOEP, por lo que deben tratarse con cuidado cuando se usan como outcomes del superviviente.</li>
+    <li>Las medidas administrativas objetivas de salud del conyuge tienen cobertura muy limitada en esta muestra; no deben usarse como split principal.</li>
+    <li>La siguiente mejora natural es formalizar tests de diferencia entre grupos y estimar una version event-study heterogenea para los dos outcomes centrales: satisfaccion vital e ingreso.</li>
+  </ul>
+
+  <h2>8. Archivos reproducibles</h2>
+  <ul>
+    <li><code>SOEP/scripts/soep_widowhood_event_study.py</code>: construccion del panel y event-study base.</li>
+    <li><code>SOEP/scripts/soep_sun_abraham_never_treated.py</code>: Sun-Abraham con controles nunca tratados.</li>
+    <li><code>SOEP/scripts/soep_spouse_health_variable_audit.py</code>: auditoria de variables de salud previa del conyuge.</li>
+    <li><code>SOEP/scripts/soep_spouse_predeath_health_enhanced_heterogeneity.py</code>: heterogeneidad ampliada por salud previa del conyuge.</li>
+  </ul>
+</body>
+</html>

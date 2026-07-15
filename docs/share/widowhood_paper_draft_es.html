@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transicion a la viudedad: borrador de paper</title>
+<style>
+    :root { --ink:#192126; --muted:#61707a; --line:#d9e0e4; --soft:#f4f7f8; --accent:#0f6b63; }
+    body { margin:0; font-family: Arial, Helvetica, sans-serif; color:var(--ink); background:#fff; line-height:1.55; }
+    .page { max-width: 1120px; margin: 0 auto; padding: 42px 26px 70px; }
+    header { border-bottom: 2px solid var(--ink); padding-bottom: 22px; margin-bottom: 30px; }
+    h1 { font-size: 34px; line-height:1.12; margin:0 0 12px; letter-spacing:0; }
+    h2 { font-size: 22px; margin: 34px 0 10px; border-bottom:1px solid var(--line); padding-bottom:6px; }
+    h3 { font-size: 17px; margin: 24px 0 8px; }
+    p { margin: 9px 0; }
+    .subtitle { font-size: 18px; color:var(--muted); max-width: 900px; }
+    .meta { display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; }
+    .pill { border:1px solid var(--line); background:var(--soft); padding:5px 9px; border-radius:6px; font-size:13px; color:#334047; }
+    .abstract { background:var(--soft); border-left:5px solid var(--accent); padding:16px 18px; margin: 20px 0 28px; }
+    .comment { border-left:4px solid #c28b10; background:#fff9ed; padding:12px 15px; margin:16px 0; }
+    .decision { border-left:4px solid var(--accent); background:#eff8f6; padding:12px 15px; margin:16px 0; }
+    table { border-collapse:collapse; width:100%; margin:14px 0 20px; font-size:14px; }
+    th, td { border-bottom:1px solid var(--line); padding:8px 9px; text-align:left; vertical-align:top; }
+    th { background:#edf2f3; font-weight:700; }
+    .grid { display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap:18px; margin: 14px 0 24px; }
+    figure { margin:0; border:1px solid var(--line); padding:10px; background:#fff; }
+    img { max-width:100%; display:block; }
+    figcaption { color:var(--muted); font-size:13px; margin-top:7px; }
+    .small { color:var(--muted); font-size:13px; }
+    ul { padding-left: 22px; }
+    li { margin: 5px 0; }
+    @media (max-width: 760px) { .page { padding:26px 14px 50px; } h1 { font-size:26px; } .grid { grid-template-columns: 1fr; } table { font-size:12px; } }
+    </style>
+</head>
+<body>
+<main class="page">
+<header>
+<h1>Transicion a la viudedad, salud y condiciones materiales en Europa</h1>
+<p class="subtitle">Borrador estructurado de paper a partir de SHARE 2004-2022. Version de trabajo con resultados principales, mecanismos, heterogeneidad y decisiones narrativas.</p>
+<div class="meta">
+<span class="pill">Objeto causal: transicion a la viudedad</span>
+<span class="pill">Metodo principal: Sun-Abraham</span>
+<span class="pill">Robustez: stacked DiD y Callaway-Sant'Anna</span>
+<span class="pill">Controles: FE individuo, FE ano, edad cuadratica</span>
+</div>
+</header>
+
+<section class="abstract">
+<h2>Resumen</h2>
+<p>Este estudio estima los efectos dinamicos de la transicion a la viudedad sobre salud mental, calidad de vida, salud funcional y condiciones materiales de las personas mayores en Europa. Usamos SHARE, 2004-2022, y explotamos la variacion en el ano de fallecimiento de la pareja mediante event studies con tratamiento escalonado.</p>
+<p>Los resultados apuntan a un shock inmediato en salud mental: EURO-D aumenta con fuerza en el ano de la transicion y permanece elevado al ano siguiente. La calidad de vida cae en el corto plazo, aunque su interpretacion exige cautela por diferencias previas en Sun-Abraham. La renta equivalente del hogar disminuye despues de la transicion, y las limitaciones funcionales aparecen de manera mas retardada. Los controles por renta y riqueza casi no alteran el efecto mental, lo que sugiere que el canal principal no es puramente economico.</p>
+</section>
+
+<section>
+<h2>1. Pregunta y contribucion</h2>
+<p>La viudedad es una de las transiciones mas intensas de la vejez. No es solo un cambio de estado civil: combina duelo, perdida de convivencia, posible desaparicion del principal cuidador informal, reorganizacion del hogar y cambios en los recursos economicos disponibles. En sociedades envejecidas, donde una parte creciente de los hogares mayores esta formada por parejas de edad avanzada, entender esta transicion es central para medir vulnerabilidad en salud, bienestar y condiciones materiales.</p>
+<p>La literatura ha documentado efectos negativos de la perdida del conyuge sobre salud mental, bienestar y uso de cuidados. Siflinger (2017) subraya que la anticipacion y la carga de cuidado previa pueden contaminar la interpretacion de la viudedad como shock estrictamente exogeno. Peña-Longobardo, Rodriguez-Sanchez y Oliva-Moreno (2021) muestran para Europa que enviudar afecta bienestar, salud mental y uso de cuidados. Mas recientemente, Bassoli, Eibich y Zai (2025) usan SHARE 2004-2022 y encuentran efectos dinamicos importantes sobre depresion, con adaptacion parcial y heterogeneidad regional.</p>
+<p>Este paper se situa en esa frontera, pero desplaza el foco desde un unico resultado mental hacia una interpretacion multidimensional de la transicion: salud mental, calidad de vida, renta equivalente y funcionalidad. La pregunta central es: <strong>que ocurre con la salud y las condiciones materiales cuando una persona mayor transita a la viudedad?</strong> El enfoque es dinamico: no comparamos viudos frente a no viudos en niveles, sino la evolucion alrededor del fallecimiento de la pareja.</p>
+<p>La contribucion es triple. Primero, usamos un diseno de event study con adopcion escalonada y estimadores modernos que evitan los problemas de contaminacion de TWFE descritos por Sun y Abraham (2021). Segundo, contrastamos la especificacion principal con stacked DiD y una implementacion dinamica tipo Callaway y Sant'Anna (2021). Tercero, organizamos los mecanismos: si la renta y la riqueza no explican mecanicamente el deterioro mental, la interpretacion debe reconocer canales emocionales, sociales y funcionales ademas del canal economico.</p>
+<div class="decision"><strong>Decision narrativa.</strong> El paper debe presentarse como un estudio de transicion, no como un estudio de estado civil. Esto permite discutir pretrends, anticipacion y adaptacion de forma natural.</div>
+</section>
+
+<section>
+<h2>2. Datos y muestra</h2>
+<p>La base combina olas de SHARE entre 2004 y 2022. La unidad de analisis es persona-ola. El tratamiento se define por el primer ano en que se observa el fallecimiento de la pareja y la entrada en viudedad.</p>
+<table><thead><tr><th>Concepto</th><th>Valor</th></tr></thead><tbody><tr><td>Personas</td><td>158.860</td></tr><tr><td>Persona-olas</td><td>477.612</td></tr><tr><td>Transiciones a viudedad</td><td>13.164</td></tr><tr><td>Paises</td><td>29</td></tr><tr><td>Olas</td><td>8</td></tr><tr><td>EURO-D: media (DE)</td><td>2.435 (2.274)</td></tr><tr><td>CASP-12: media (DE)</td><td>37.271 (6.325)</td></tr><tr><td>Log renta equivalente del hogar: media (DE)</td><td>8.062 (3.537)</td></tr><tr><td>Limitaciones ADL: media (DE)</td><td>0.265 (0.920)</td></tr><tr><td>Limitaciones IADL: media (DE)</td><td>0.513 (1.463)</td></tr></tbody></table>
+<p class="small">Nota: las cifras proceden de los archivos descriptivos generados desde el panel analitico. Los outcomes principales se mantienen deliberadamente acotados para no sobrecargar el paper.</p>
+</section>
+
+<section>
+<h2>3. Estrategia empirica</h2>
+<p>La especificacion principal es un event study con tratamiento escalonado estimado mediante Sun y Abraham, usando el periodo t=-1 como referencia. La estimacion incluye efectos fijos individuales, efectos fijos de ano y control flexible por edad. La inferencia se agrupa a nivel individual.</p>
+<p>La especificacion de robustez principal es stacked DiD, que compara cada cohorte de entrada a la viudedad con controles adecuados dentro de ventanas de evento. Como contraste adicional se reporta una implementacion dinamica tipo Callaway y Sant'Anna.</p>
+<div class="comment"><strong>Comentario para el paper.</strong> No conviene incluir como controles principales variables que puedan ser afectadas por la viudedad, como renta contemporanea, riqueza contemporanea o limitaciones funcionales. Es mejor usarlas como mecanismos o heterogeneidad inicial.</div>
+</section>
+
+<section>
+<h2>4. Resultados principales</h2>
+<h3>4.1 Sun-Abraham</h3>
+<table><thead><tr><th>Outcome</th><th>t=0</th><th>EE</th><th>t=+1</th><th>EE</th><th>p pretrend</th><th>Lectura</th></tr></thead><tbody><tr><td>EURO-D</td><td>1.088***</td><td>0.065</td><td>1.316***</td><td>0.058</td><td>0,170</td><td>Alta</td></tr><tr><td>CASP-12</td><td>-1.243***</td><td>0.131</td><td>-0.743***</td><td>0.115</td><td>&lt;0,001</td><td>Media: sensibilidad en pretrends</td></tr><tr><td>Log renta equivalente del hogar</td><td>-0.257***</td><td>0.059</td><td>-0.220***</td><td>0.054</td><td>0,062</td><td>Media-alta</td></tr><tr><td>Limitaciones ADL</td><td>0.005</td><td>0.024</td><td>0.054**</td><td>0.022</td><td>0,951</td><td>Alta, efecto retardado</td></tr><tr><td>Limitaciones IADL</td><td>0.007</td><td>0.035</td><td>0.119***</td><td>0.035</td><td>0,011</td><td>Media</td></tr></tbody></table>
+<div class="grid">
+<figure><img src="figures/figure_widowhood_sun-abraham-iw-never-controls_eurod.svg" alt="EURO-D: evento principal Sun-Abraham"><figcaption>EURO-D: evento principal Sun-Abraham</figcaption></figure>
+<figure><img src="figures/figure_widowhood_sun-abraham-iw-never-controls_log_equiv_household_income.svg" alt="Renta equivalente: evento principal Sun-Abraham"><figcaption>Renta equivalente: evento principal Sun-Abraham</figcaption></figure>
+<figure><img src="figures/figure_widowhood_sun-abraham-iw-never-controls_adl.svg" alt="ADL: evento principal Sun-Abraham"><figcaption>ADL: evento principal Sun-Abraham</figcaption></figure>
+<figure><img src="figures/figure_widowhood_sun-abraham-iw-never-controls_casp.svg" alt="CASP: evento principal Sun-Abraham"><figcaption>CASP: evento principal Sun-Abraham</figcaption></figure>
+</div>
+<p>La evidencia mas robusta es el aumento de sintomas depresivos medidos por EURO-D. El patron material aparece como una caida de renta equivalente, especialmente en los periodos posteriores. La funcionalidad no muestra un salto contemporaneo claro, pero ADL aumenta al ano siguiente, consistente con un proceso de deterioro o desorganizacion posterior.</p>
+
+<h3>4.2 Robustez stacked DiD</h3>
+<table><thead><tr><th>Outcome</th><th>t=0</th><th>EE</th><th>t=+1</th><th>EE</th><th>p pretrend</th></tr></thead><tbody><tr><td>EURO-D</td><td>0.861***</td><td>0.117</td><td>1.100***</td><td>0.077</td><td>0,062</td></tr><tr><td>CASP-12</td><td>-0.984***</td><td>0.210</td><td>-0.375**</td><td>0.146</td><td>0,285</td></tr><tr><td>Log renta equivalente del hogar</td><td>-0.126</td><td>0.112</td><td>-0.225***</td><td>0.073</td><td>0,122</td></tr><tr><td>Limitaciones ADL</td><td>0.050</td><td>0.036</td><td>0.068***</td><td>0.026</td><td>0,133</td></tr><tr><td>Limitaciones IADL</td><td>0.053</td><td>0.057</td><td>0.148***</td><td>0.039</td><td>0,260</td></tr></tbody></table>
+<div class="grid">
+<figure><img src="figures/figure_widowhood_stacked_eurod.svg" alt="EURO-D: stacked DiD"><figcaption>EURO-D: stacked DiD</figcaption></figure>
+<figure><img src="figures/figure_widowhood_stacked_log_equiv_household_income.svg" alt="Renta equivalente: stacked DiD"><figcaption>Renta equivalente: stacked DiD</figcaption></figure>
+<figure><img src="figures/figure_widowhood_stacked_adl.svg" alt="ADL: stacked DiD"><figcaption>ADL: stacked DiD</figcaption></figure>
+<figure><img src="figures/figure_widowhood_stacked_iadl.svg" alt="IADL: stacked DiD"><figcaption>IADL: stacked DiD</figcaption></figure>
+</div>
+<p>La implementacion dinamica tipo Callaway-Sant&#x27;Anna confirma aumentos en EURO-D en t=+1 (1.081) y en ADL (0.161), aunque varios pretrends son mas exigentes.</p>
+</section>
+
+<section>
+<h2>5. Mecanismos</h2>
+<p>Una forma limpia de presentar mecanismos es comprobar si el efecto mental se reduce al controlar por renta, riqueza y funcionalidad. Esta prueba no debe convertirse en la especificacion principal, sino en evidencia descriptiva sobre canales.</p>
+<table><thead><tr><th>Outcome</th><th>Especificacion</th><th>t=0</th><th>EE</th></tr></thead><tbody><tr><td>EURO-D</td><td>baseline</td><td>0.490***</td><td>0.059</td></tr><tr><td>EURO-D</td><td>plus + income</td><td>0.475***</td><td>0.059</td></tr><tr><td>EURO-D</td><td>plus + income + wealth</td><td>0.475***</td><td>0.059</td></tr><tr><td>EURO-D</td><td>plus + income + wealth + function</td><td>0.468***</td><td>0.059</td></tr><tr><td>CASP-12</td><td>baseline</td><td>-0.787***</td><td>0.106</td></tr><tr><td>CASP-12</td><td>plus + income</td><td>-0.788***</td><td>0.106</td></tr><tr><td>CASP-12</td><td>plus + income + wealth</td><td>-0.794***</td><td>0.106</td></tr><tr><td>CASP-12</td><td>plus + income + wealth + function</td><td>-0.799***</td><td>0.105</td></tr></tbody></table>
+<p>El resultado es importante para la narrativa: el efecto en EURO-D permanece practicamente igual al anadir renta y riqueza. Por tanto, la perdida economica existe, pero no explica mecanicamente el shock de salud mental. Esto refuerza una interpretacion donde duelo, soledad, cuidado previo y reorganizacion social ocupan un lugar central.</p>
+</section>
+
+<section>
+<h2>6. Heterogeneidad</h2>
+<p>La heterogeneidad debe usarse de forma selectiva. Para el cuerpo principal propondria tres bloques, pero presentados de forma compacta: sexo, riqueza inicial y region. Pais y regimen familiar pueden ir al apendice para no fragmentar la narrativa.</p>
+<table><thead><tr><th>Outcome</th><th>Grupo</th><th>t=0</th><th>EE</th><th>p pretrend</th></tr></thead><tbody><tr><td>EURO-D</td><td>Mujeres</td><td>0.843***</td><td>0.139</td><td>0,052</td></tr><tr><td>EURO-D</td><td>Hombres</td><td>0.909***</td><td>0.214</td><td>0,760</td></tr><tr><td>CASP-12</td><td>Mujeres</td><td>-0.941***</td><td>0.243</td><td>0,483</td></tr><tr><td>CASP-12</td><td>Hombres</td><td>-1.102***</td><td>0.415</td><td>0,536</td></tr><tr><td>Log renta equivalente del hogar</td><td>Mujeres</td><td>-0.129</td><td>0.130</td><td>0,063</td></tr><tr><td>Log renta equivalente del hogar</td><td>Hombres</td><td>-0.143</td><td>0.217</td><td>0,384</td></tr></tbody></table>
+<h3>Heterogeneidad regional</h3>
+<p>La region entra como extension sustantiva, no como resultado central separado. La forma mas limpia de mostrarla es una unica figura multipanel para EURO-D, con cuatro paneles regionales. Esto permite ver si el shock mental aparece en los distintos contextos europeos sin convertir la seccion en una bateria de tablas.</p>
+<figure><img src="figures/figure_widowhood_region_panel_eurod.svg" alt="EURO-D por region europea: figura multipanel stacked DiD"><figcaption>EURO-D por region europea: figura multipanel stacked DiD</figcaption></figure>
+<p class="small">Las figuras multipanel de renta equivalente, ADL y CASP quedan generadas para apendice o material suplementario.</p>
+<h3>Heterogeneidad por riqueza inicial</h3>
+<p>La riqueza inicial se define antes de la transicion, separando a las personas por debajo o por encima de la mediana de riqueza neta inicial dentro de su pais. Esta decision evita usar riqueza contemporanea como control post-tratamiento y permite interpretar el resultado como vulnerabilidad economica previa.</p>
+<table><thead><tr><th>Outcome</th><th>Grupo</th><th>t=0</th><th>EE</th><th>t=+1</th><th>EE</th><th>p pretrend</th></tr></thead><tbody><tr><td>EURO-D</td><td>Baja riqueza inicial</td><td>0.853***</td><td>0.168</td><td>1.110***</td><td>0.113</td><td>0,046</td></tr><tr><td>EURO-D</td><td>Alta riqueza inicial</td><td>0.872***</td><td>0.161</td><td>1.087***</td><td>0.105</td><td>0,357</td></tr><tr><td>Log renta equivalente del hogar</td><td>Baja riqueza inicial</td><td>-0.011</td><td>0.141</td><td>-0.153</td><td>0.101</td><td>0,010</td></tr><tr><td>Log renta equivalente del hogar</td><td>Alta riqueza inicial</td><td>-0.294</td><td>0.180</td><td>-0.311***</td><td>0.105</td><td>0,900</td></tr><tr><td>Limitaciones ADL</td><td>Baja riqueza inicial</td><td>0.035</td><td>0.051</td><td>0.072*</td><td>0.038</td><td>0,406</td></tr><tr><td>Limitaciones ADL</td><td>Alta riqueza inicial</td><td>0.065</td><td>0.051</td><td>0.064*</td><td>0.035</td><td>0,327</td></tr><tr><td>CASP-12</td><td>Baja riqueza inicial</td><td>-1.160***</td><td>0.290</td><td>-0.314</td><td>0.203</td><td>0,354</td></tr><tr><td>CASP-12</td><td>Alta riqueza inicial</td><td>-0.770**</td><td>0.303</td><td>-0.439**</td><td>0.210</td><td>0,770</td></tr></tbody></table>
+<figure><img src="figures/figure_widowhood_wealth_panel_eurod.svg" alt="EURO-D por riqueza inicial: stacked DiD"><figcaption>EURO-D por riqueza inicial: stacked DiD</figcaption></figure>
+<p>La lectura preliminar es que el shock mental aparece tanto entre baja como entre alta riqueza inicial. Por tanto, la viudedad no parece ser solo un shock de pobreza. La riqueza debe usarse para matizar vulnerabilidad y capacidad de absorcion material, no para desplazar el resultado principal de salud mental.</p>
+</section>
+
+<section>
+<h2>7. Lectura de robustez por outcome</h2>
+<ul>
+<li><strong>EURO-D:</strong> resultado principal mas fuerte. Magnitud grande, signo estable y robustez razonable en Sun-Abraham y stacked DiD.</li>
+<li><strong>CASP:</strong> sustantivamente relevante, pero debe formularse con cautela por pretrends en Sun-Abraham. Puede mantenerse como bienestar/calidad de vida, no como claim causal central unico.</li>
+<li><strong>Renta equivalente:</strong> resultado material preferido. Mejor que renta total del hogar porque ajusta por tamano del hogar tras la viudedad.</li>
+<li><strong>ADL:</strong> outcome funcional mas defendible: pretrends limpios y efecto retardado.</li>
+<li><strong>IADL:</strong> complementa ADL, aunque con diagnostico menos limpio. Mejor en apendice o como resultado secundario.</li>
+</ul>
+</section>
+
+<section>
+<h2>8. Estructura propuesta del paper</h2>
+<ol>
+<li><strong>Introduccion:</strong> transicion a la viudedad como shock multidimensional en edades avanzadas.</li>
+<li><strong>Contexto y literatura:</strong> bereavement, salud mental, recursos del hogar, redes familiares europeas.</li>
+<li><strong>Datos:</strong> SHARE, definicion de transicion, outcomes y muestra analitica.</li>
+<li><strong>Metodo:</strong> Sun-Abraham principal; stacked DiD y Callaway-Sant'Anna como robustez.</li>
+<li><strong>Resultados:</strong> salud mental, bienestar, renta equivalente y funcionalidad.</li>
+<li><strong>Mecanismos y heterogeneidad:</strong> renta/riqueza como canales; sexo y riqueza inicial como heterogeneidad preferente.</li>
+<li><strong>Discusion:</strong> adaptacion, anticipacion, limitaciones y relevancia para politicas de envejecimiento.</li>
+</ol>
+</section>
+
+<section>
+<h2>9. Pendientes antes de una version Q1</h2>
+<ul>
+<li>Decidir si CASP va en el cuerpo principal o como resultado secundario por los pretrends.</li>
+<li>Anadir efectos fijos pais-ano como especificacion de robustez para el estimador principal si el coste computacional lo permite.</li>
+<li>Consolidar una tabla final unica con Sun-Abraham, stacked DiD y Callaway-Sant'Anna.</li>
+<li>Mantener region como una figura multipanel, no como una bateria de tablas por outcome.</li>
+</ul>
+</section>
+
+<section>
+<h2>Referencias clave</h2>
+<ul>
+<li><a href="https://ideas.repec.org/p/iza/izadps/dp18027.html">Bassoli, Eibich y Zai (2025)</a>, <em>The Mental Health Consequences of Spousal Bereavement</em>, IZA Discussion Paper 18027.</li>
+<li><a href="https://ideas.repec.org/a/eee/ehbiol/v43y2021ics1570677x21000733.html">Peña-Longobardo, Rodriguez-Sanchez y Oliva-Moreno (2021)</a>, <em>The impact of widowhood on wellbeing, health, and care use: A longitudinal analysis across Europe</em>, Economics & Human Biology.</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/27747997/">Siflinger (2017)</a>, <em>The Effect of Widowhood on Mental Health: An Analysis of Anticipation Patterns Surrounding the Death of a Spouse</em>, Health Economics.</li>
+<li><a href="https://ideas.repec.org/a/eee/econom/v225y2021i2p175-199.html">Sun y Abraham (2021)</a>, <em>Estimating dynamic treatment effects in event studies with heterogeneous treatment effects</em>, Journal of Econometrics.</li>
+<li><a href="https://ideas.repec.org/a/eee/econom/v225y2021i2p200-230.html">Callaway y Sant'Anna (2021)</a>, <em>Difference-in-Differences with multiple time periods</em>, Journal of Econometrics.</li>
+</ul>
+</section>
+
+<p class="small">Archivos fuente: resultados CSV en <code>viudedad DiD</code>; figuras en <code>docs/figures</code>. Este HTML es un avance de redaccion, no una version final de envio.</p>
+</main>
+</body>
+</html>

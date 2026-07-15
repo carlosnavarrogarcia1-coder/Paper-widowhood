@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460">
+<style>text{font-family:Georgia, 'Times New Roman', serif;fill:#1f2933}.title{font-size:24px;font-weight:700}.subtitle{font-size:14px;fill:#5b6570}.axis{stroke:#31424f;stroke-width:1.2;shape-rendering:crispEdges}.grid{stroke:#d9e0e8;stroke-width:1;shape-rendering:crispEdges}.zero{stroke:#7e8a96;stroke-width:1.4;shape-rendering:crispEdges}.label{font-size:13px}.tick{font-size:12px;fill:#5b6570}.legend{font-size:13px;fill:#5b6570}.note{font-size:12px;fill:#5b6570}.line{fill:none;stroke:#1f6f8b;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}.ci{stroke:#8ab6c9;stroke-width:2.2;stroke-linecap:round}.dot{fill:#ffffff;stroke:#1f6f8b;stroke-width:2}.bar{fill:#1f6f8b;opacity:.92}.main{fill:#1f6f8b;stroke:#1f2933;stroke-width:1.1}.placebo{fill:#b8552a;stroke:#1f2933;stroke-width:1.1}.band{fill:#f7f9fb;stroke:none}.section{font-size:13px;font-weight:700;fill:#1f2933}</style>
+<rect x="0" y="0" width="760" height="460" fill="#ffffff"/>
+<rect x="94" y="70" width="630" height="326" rx="2" fill="#f7f9fb"/>
+<text class="title" x="94" y="34">First stage: legal eligibility and retirement</text>
+<text class="subtitle" x="94" y="58">Outcome: reported retirement. Dots are coefficients and whiskers show 95% confidence intervals.</text>
+<line class="axis" x1="94" y1="396" x2="724" y2="396"/>
+<line class="axis" x1="94" y1="70" x2="94" y2="396"/>
+<line class="zero" x1="143.0" y1="70" x2="143.0" y2="396"/>
+<line class="grid" x1="143.0" y1="70" x2="143.0" y2="396"/>
+<text class="tick" x="143.0" y="420" text-anchor="middle">0.00</text>
+<line class="grid" x1="306.1" y1="70" x2="306.1" y2="396"/>
+<text class="tick" x="306.1" y="420" text-anchor="middle">0.10</text>
+<line class="grid" x1="469.3" y1="70" x2="469.3" y2="396"/>
+<text class="tick" x="469.3" y="420" text-anchor="middle">0.20</text>
+<line class="grid" x1="632.5" y1="70" x2="632.5" y2="396"/>
+<text class="tick" x="632.5" y="420" text-anchor="middle">0.30</text>
+<line class="ci" x1="289.8" y1="70.0" x2="491.7" y2="70.0"/>
+<line class="ci" x1="289.8" y1="64.0" x2="289.8" y2="76.0"/>
+<line class="ci" x1="491.7" y1="64.0" x2="491.7" y2="76.0"/>
+<circle class="dot" cx="390.7" cy="70.0" r="6"/>
+<text class="tick" x="84" y="74.0" text-anchor="end">Germany</text>
+<text class="tick" x="401.7" y="74.0">0.152</text>
+<line class="ci" x1="373.9" y1="233.0" x2="675.0" y2="233.0"/>
+<line class="ci" x1="373.9" y1="227.0" x2="373.9" y2="239.0"/>
+<line class="ci" x1="675.0" y1="227.0" x2="675.0" y2="239.0"/>
+<circle class="dot" cx="524.5" cy="233.0" r="6"/>
+<text class="tick" x="84" y="237.0" text-anchor="end">Spain</text>
+<text class="tick" x="535.5" y="237.0">0.234</text>
+<line class="ci" x1="483.9" y1="396.0" x2="636.2" y2="396.0"/>
+<line class="ci" x1="483.9" y1="390.0" x2="483.9" y2="402.0"/>
+<line class="ci" x1="636.2" y1="390.0" x2="636.2" y2="402.0"/>
+<circle class="dot" cx="560.1" cy="396.0" r="6"/>
+<text class="tick" x="84" y="400.0" text-anchor="end">France</text>
+<text class="tick" x="571.1" y="400.0">0.256</text>
+<text class="label" x="409.0" y="442" text-anchor="middle">Coefficient on reported retirement</text>
+</svg>

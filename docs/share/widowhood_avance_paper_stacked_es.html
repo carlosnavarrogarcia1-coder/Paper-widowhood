@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Avance de paper: viudedad, salud y condiciones materiales</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 38px;
+      color: #1e1e1e;
+      line-height: 1.48;
+      background: #ffffff;
+    }
+    h1 {
+      font-size: 28px;
+      margin: 0 0 8px 0;
+      letter-spacing: 0;
+    }
+    h2 {
+      font-size: 19px;
+      margin-top: 30px;
+      padding-bottom: 5px;
+      border-bottom: 1px solid #d7d7d7;
+    }
+    h3 {
+      font-size: 15px;
+      margin-top: 22px;
+    }
+    p, li {
+      max-width: 1060px;
+      font-size: 14px;
+    }
+    .subtitle {
+      color: #555;
+      margin-top: 0;
+    }
+    .abstract, .box {
+      max-width: 1060px;
+      background: #f6f6f6;
+      border-left: 4px solid #333;
+      padding: 12px 15px;
+      margin: 18px 0;
+    }
+    .comment {
+      max-width: 1060px;
+      background: #fbfbfb;
+      border-left: 4px solid #777;
+      padding: 10px 14px;
+      margin: 14px 0;
+      color: #333;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      max-width: 1160px;
+    }
+    figure {
+      margin: 0 0 18px 0;
+    }
+    img {
+      width: 100%;
+      border: 1px solid #d6d6d6;
+      background: #fff;
+    }
+    figcaption {
+      font-size: 12px;
+      color: #555;
+      margin-top: 5px;
+    }
+    table {
+      border-collapse: collapse;
+      font-size: 12px;
+      margin: 12px 0 22px 0;
+      max-width: 1120px;
+    }
+    th, td {
+      border: 1px solid #d8d8d8;
+      padding: 6px 8px;
+      vertical-align: top;
+      text-align: right;
+    }
+    th {
+      background: #f0f0f0;
+      font-weight: 700;
+    }
+    th:first-child, td:first-child,
+    th:nth-child(2), td:nth-child(2),
+    th:last-child, td:last-child {
+      text-align: left;
+    }
+    .good { color: #145a32; font-weight: 700; }
+    .medium { color: #7d4f00; font-weight: 700; }
+    .weak { color: #7b241c; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <h1>Viudedad, salud y condiciones materiales en la vejez</h1>
+  <p class="subtitle">Avance de paper con estimador stacked DiD. Datos SHARE, ventana de evento [-3,+3], referencia -1.</p>
+
+  <div class="abstract">
+    <strong>Resumen.</strong>
+    Este avance estudia los efectos de la viudedad sobre salud mental, calidad de vida, salud f&iacute;sica funcional y condiciones materiales en la vejez. Usando SHARE, se construye el evento de viudedad enlazando a cada entrevistado con su pareja mediante <code>mergeidp</code> y recuperando la fecha de fallecimiento del c&oacute;nyuge. La especificaci&oacute;n principal utiliza un stacked difference-in-differences por cohorte de fallecimiento, con efectos fijos individuo-por-stack y a&ntilde;o-por-stack, control cuadr&aacute;tico de edad y errores agrupados por persona. Los resultados muestran un deterioro fuerte y robusto en salud mental y calidad de vida: EURO-D aumenta y CASP cae de forma sustancial tras la muerte de la pareja. La ca&iacute;da de ingresos aparece con mayor claridad al a&ntilde;o siguiente. Adem&aacute;s, el stacked DiD sugiere un deterioro funcional retardado en ADL/IADL que no era tan evidente en las especificaciones TWFE iniciales.
+  </div>
+
+  <h2>1. Motivaci&oacute;n y pregunta de investigaci&oacute;n</h2>
+  <p>La viudedad es uno de los shocks vitales m&aacute;s intensos en edades avanzadas. Puede afectar al bienestar por varias v&iacute;as: duelo, p&eacute;rdida de apoyo cotidiano, reducci&oacute;n de ingresos del hogar, cambios en cuidados recibidos y reorganizaci&oacute;n de la vida diaria. La pregunta central del paper es:</p>
+  <div class="box">
+    <strong>Pregunta.</strong> &iquest;C&oacute;mo afecta la transici&oacute;n a la viudedad a la salud mental, la calidad de vida, la salud f&iacute;sica funcional y las condiciones materiales de las personas mayores en Europa?
+  </div>
+  <p>La contribuci&oacute;n emp&iacute;rica est&aacute; en medir simult&aacute;neamente varias dimensiones del shock. El paper no se limita a documentar un deterioro mental, sino que separa salud mental, calidad de vida, salud autopercibida, limitaciones funcionales e ingreso del hogar.</p>
+
+  <h2>2. Datos y construcci&oacute;n del evento</h2>
+  <p>La base es SHARE. El evento de viudedad se construye enlazando cada entrevistado con su pareja mediante el identificador <code>mergeidp</code> y recuperando la fecha de fallecimiento de la pareja desde el panel consolidado. Esto evita depender exclusivamente de una etiqueta contempor&aacute;nea de estado civil y permite construir tiempo de evento alrededor de la muerte de la pareja.</p>
+  <p>Los outcomes principales son:</p>
+  <ul>
+    <li><strong>EURO-D:</strong> s&iacute;ntomas depresivos; valores m&aacute;s altos indican peor salud mental.</li>
+    <li><strong>CASP:</strong> calidad de vida; valores m&aacute;s altos indican mejor calidad de vida.</li>
+    <li><strong>SPHUS:</strong> salud autopercibida; en la codificaci&oacute;n usada, valores m&aacute;s altos indican peor salud.</li>
+    <li><strong>ADL/IADL:</strong> limitaciones funcionales b&aacute;sicas e instrumentales.</li>
+    <li><strong>Ingreso del hogar:</strong> ingreso bruto y equivalizado, transformado en logaritmos.</li>
+  </ul>
+
+  <h2>3. Estrategia emp&iacute;rica</h2>
+  <p>La especificaci&oacute;n principal usa un stacked DiD. Para cada cohorte de fallecimiento <em>g</em>, se construye un stack con individuos tratados cuya pareja muere en el a&ntilde;o <em>g</em> y controles que a&uacute;n no han sido tratados dentro de la ventana o que nunca son tratados. Esto evita que individuos ya viudos funcionen como controles de cohortes tratadas m&aacute;s tarde, una limitaci&oacute;n conocida del TWFE en tratamientos escalonados.</p>
+  <p>La especificaci&oacute;n estimada es:</p>
+  <p><code>Y_ist = alpha_is + gamma_ts + sum_k beta_k 1[event_time_ist = k] + f(age_it) + error_ist</code></p>
+  <p>donde <code>alpha_is</code> son efectos fijos individuo-por-stack y <code>gamma_ts</code> efectos fijos a&ntilde;o-por-stack. La ventana principal es [-3,+3] y el periodo de referencia es -1. Los errores est&aacute;ndar se agrupan por persona.</p>
+
+  <div class="comment">
+    <strong>Comentario metodol&oacute;gico.</strong>
+    Esta especificaci&oacute;n es m&aacute;s defendible para un paper Q1 que el TWFE inicial, porque fuerza comparaciones limpias dentro de cada cohorte de tratamiento. No resuelve por completo la posible anticipaci&oacute;n por enfermedad terminal o cuidado previo, pero mejora sustancialmente la credibilidad frente a una especificaci&oacute;n TWFE simple.
+  </div>
+
+  <h2>4. Resultados principales: stacked DiD</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Outcome</th>
+        <th>Evento 0</th>
+        <th>Evento +1</th>
+        <th>Pretrend p</th>
+        <th>Interpretaci&oacute;n</th>
+        <th>Robustez</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>EURO-D</td>
+        <td>+0.861 (EE 0.117; t 7.38)</td>
+        <td>+1.100 (EE 0.077; t 14.23)</td>
+        <td>0.062</td>
+        <td>Aumento fuerte de s&iacute;ntomas depresivos en el a&ntilde;o de la viudedad y el a&ntilde;o posterior.</td>
+        <td><span class="good">Alta</span>. El efecto es grande y el diagn&oacute;stico de pre-eventos mejora mucho respecto al TWFE.</td>
+      </tr>
+      <tr>
+        <td>CASP</td>
+        <td>-0.984 (EE 0.210; t -4.69)</td>
+        <td>-0.375 (EE 0.146; t -2.57)</td>
+        <td>0.285</td>
+        <td>Ca&iacute;da clara de calidad de vida, persistente al menos hasta el a&ntilde;o siguiente.</td>
+        <td><span class="good">Muy alta</span>. Es el resultado m&aacute;s limpio del paper.</td>
+      </tr>
+      <tr>
+        <td>Ingreso equivalizado</td>
+        <td>-0.126 (EE 0.112; t -1.13)</td>
+        <td>-0.225 (EE 0.073; t -3.10)</td>
+        <td>0.122</td>
+        <td>La ca&iacute;da de ingresos aparece sobre todo un a&ntilde;o despu&eacute;s de la muerte de la pareja.</td>
+        <td><span class="medium">Media-alta</span>. Mejor que TWFE; pre-eventos razonables.</td>
+      </tr>
+      <tr>
+        <td>Ingreso bruto del hogar</td>
+        <td>-0.206 (EE 0.115; t -1.79)</td>
+        <td>-0.453 (EE 0.074; t -6.10)</td>
+        <td>0.097</td>
+        <td>La ca&iacute;da no depende solo de la equivalizaci&oacute;n por tama&ntilde;o del hogar.</td>
+        <td><span class="medium">Media-alta</span>. Efecto fuerte en +1, pre-eventos aceptables.</td>
+      </tr>
+      <tr>
+        <td>Salud autopercibida</td>
+        <td>-0.014 (EE 0.031; t -0.44)</td>
+        <td>-0.029 (EE 0.021; t -1.40)</td>
+        <td>0.721</td>
+        <td>No hay deterioro claro en salud autopercibida bajo stacked DiD.</td>
+        <td><span class="weak">D&eacute;bil/nulo</span>. No sobrevive como outcome f&iacute;sico principal.</td>
+      </tr>
+      <tr>
+        <td>ADL</td>
+        <td>+0.050 (EE 0.036; t 1.39)</td>
+        <td>+0.068 (EE 0.026; t 2.60)</td>
+        <td>0.133</td>
+        <td>Aparece deterioro funcional retardado, especialmente en el a&ntilde;o +1.</td>
+        <td><span class="medium">Media</span>. Resultado nuevo frente al TWFE, pero plausible y con pre-eventos razonables.</td>
+      </tr>
+      <tr>
+        <td>IADL</td>
+        <td>+0.053 (EE 0.057; t 0.93)</td>
+        <td>+0.148 (EE 0.039; t 3.78)</td>
+        <td>0.260</td>
+        <td>Deterioro instrumental retardado, m&aacute;s claro que en ADL.</td>
+        <td><span class="medium">Media-alta</span>. Relevante como dimensi&oacute;n funcional.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>5. Figuras principales</h2>
+  <div class="grid">
+    <figure>
+      <img src="figures/figure_widowhood_stacked_eurod.svg" alt="EURO-D stacked DiD">
+      <figcaption>EURO-D: aumento fuerte de s&iacute;ntomas depresivos tras la viudedad.</figcaption>
+    </figure>
+    <figure>
+      <img src="figures/figure_widowhood_stacked_casp.svg" alt="CASP stacked DiD">
+      <figcaption>CASP: ca&iacute;da clara de calidad de vida, con pre-eventos limpios.</figcaption>
+    </figure>
+    <figure>
+      <img src="figures/figure_widowhood_stacked_log_equiv_household_income.svg" alt="Ingreso equivalizado stacked DiD">
+      <figcaption>Ingreso equivalizado: ca&iacute;da m&aacute;s visible en el a&ntilde;o posterior.</figcaption>
+    </figure>
+    <figure>
+      <img src="figures/figure_widowhood_stacked_adl.svg" alt="ADL stacked DiD">
+      <figcaption>ADL: deterioro funcional retardado.</figcaption>
+    </figure>
+    <figure>
+      <img src="figures/figure_widowhood_stacked_iadl.svg" alt="IADL stacked DiD">
+      <figcaption>IADL: deterioro instrumental en +1.</figcaption>
+    </figure>
+    <figure>
+      <img src="figures/figure_widowhood_stacked_sphus.svg" alt="Salud autopercibida stacked DiD">
+      <figcaption>Salud autopercibida: no hay deterioro claro bajo stacked DiD.</figcaption>
+    </figure>
+  </div>
+
+  <h2>6. Discusi&oacute;n</h2>
+  <p>El stacked DiD cambia la lectura respecto al TWFE inicial en dos sentidos importantes. Primero, refuerza mucho la credibilidad de los resultados de salud mental y calidad de vida: EURO-D y CASP son grandes, precisos y con diagn&oacute;sticos de pre-eventos mucho m&aacute;s razonables. Segundo, sugiere que el deterioro funcional no es inmediato en el a&ntilde;o de la muerte, sino que emerge en el a&ntilde;o posterior, especialmente para IADL.</p>
+  <p>La ca&iacute;da de ingreso tambi&eacute;n sobrevive mejor que en TWFE. El efecto se concentra en +1, lo que es coherente con una transici&oacute;n administrativa y econ&oacute;mica gradual: pensi&oacute;n de supervivencia, reorganizaci&oacute;n del hogar, cambios de residencia o ajuste de ingresos tras el fallecimiento.</p>
+
+  <div class="box">
+    <strong>Mensaje central actualizado.</strong>
+    La viudedad produce un shock inmediato y robusto en salud mental y calidad de vida. En paralelo, hay una ca&iacute;da material que se manifiesta con mayor claridad al a&ntilde;o siguiente. Adem&aacute;s, el deterioro funcional aparece como efecto retardado, no como impacto contempor&aacute;neo inmediato.
+  </div>
+
+  <h2>7. Implicaciones para un paper Q1</h2>
+  <p>El paper es m&aacute;s fuerte con stacked DiD que con TWFE. La especificaci&oacute;n responde mejor a objeciones metodol&oacute;gicas sobre tratamientos escalonados. La narrativa tambi&eacute;n mejora porque combina tres resultados:</p>
+  <ul>
+    <li><strong>Shock emocional inmediato:</strong> EURO-D y CASP.</li>
+    <li><strong>Shock econ&oacute;mico retardado:</strong> ingreso bruto y equivalizado en +1.</li>
+    <li><strong>Shock funcional retardado:</strong> ADL/IADL, especialmente IADL en +1.</li>
+  </ul>
+  <p>La estrategia de publicaci&oacute;n deber&iacute;a priorizar CASP y EURO-D como outcomes principales, usar ingreso como mecanismo material, y presentar ADL/IADL como evidencia de que algunas consecuencias funcionales aparecen con retraso.</p>
+
+  <h2>8. Limitaciones y siguientes pasos</h2>
+  <ul>
+    <li>Revisar si los resultados cambian al excluir el a&ntilde;o -1 o al usar referencia -2 dentro del stacked DiD.</li>
+    <li>A&ntilde;adir heterogeneidad stacked por sexo, edad al enviudar, hijos cercanos y r&eacute;gimen de bienestar.</li>
+    <li>Explorar si la ca&iacute;da de ingreso explica parte de la evoluci&oacute;n de EURO-D/CASP, trat&aacute;ndolo como mecanismo descriptivo.</li>
+    <li>Preparar tabla final con outcomes principales, errores est&aacute;ndar y p-valores de pre-eventos.</li>
+    <li>Validar la construcci&oacute;n de controles: nunca tratados y no tratados dentro de la ventana.</li>
+  </ul>
+
+  <div class="comment">
+    <strong>Valoraci&oacute;n final.</strong>
+    Con el stacked DiD, el proyecto ya tiene una base emp&iacute;rica seria para avanzar hacia un paper Q1 aplicado. El punto m&aacute;s fuerte es CASP; EURO-D es muy potente; ingreso y funci&oacute;n f&iacute;sica aportan mecanismos y amplitud. La siguiente fase deber&iacute;a centrarse en heterogeneidad y en convertir estos resultados en una narrativa de mecanismos sociales y econ&oacute;micos de la viudedad.
+  </div>
+</body>
+</html>

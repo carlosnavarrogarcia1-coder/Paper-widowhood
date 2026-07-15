@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540">
+<style>text{font-family:Georgia, 'Times New Roman', serif;fill:#1f2933}.title{font-size:24px;font-weight:700}.subtitle{font-size:14px;fill:#5b6570}.axis{stroke:#31424f;stroke-width:1.2;shape-rendering:crispEdges}.grid{stroke:#d9e0e8;stroke-width:1;shape-rendering:crispEdges}.zero{stroke:#7e8a96;stroke-width:1.4;shape-rendering:crispEdges}.label{font-size:13px}.tick{font-size:12px;fill:#5b6570}.legend{font-size:13px;fill:#5b6570}.note{font-size:12px;fill:#5b6570}.line{fill:none;stroke:#1f6f8b;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}.ci{stroke:#8ab6c9;stroke-width:2.2;stroke-linecap:round}.dot{fill:#ffffff;stroke:#1f6f8b;stroke-width:2}.bar{fill:#1f6f8b;opacity:.92}.main{fill:#1f6f8b;stroke:#1f2933;stroke-width:1.1}.placebo{fill:#b8552a;stroke:#1f2933;stroke-width:1.1}.band{fill:#f7f9fb;stroke:none}.section{font-size:13px;font-weight:700;fill:#1f2933}</style>
+<rect x="0" y="0" width="900" height="540" fill="#ffffff"/>
+<rect x="92" y="80" width="712" height="384" rx="2" fill="#f7f9fb"/>
+<text class="title" x="92" y="34">Spain pension reform schedule</text>
+<text class="subtitle" x="92" y="58">Ordinary retirement age and long-career contribution threshold</text>
+<rect x="139.5" y="80" width="664.5" height="384" fill="#edf2f7" opacity="0.5"/>
+<line class="axis" x1="92" y1="464" x2="804" y2="464"/>
+<line class="axis" x1="92" y1="80" x2="92" y2="464"/>
+<line class="axis" x1="804" y1="80" x2="804" y2="464"/>
+<line class="zero" x1="139.5" y1="80" x2="139.5" y2="464" stroke-dasharray="4 4"/>
+<line class="zero" x1="804.0" y1="80" x2="804.0" y2="464" stroke-dasharray="4 4"/>
+<line class="grid" x1="92" y1="464.0" x2="804" y2="464.0"/>
+<text class="tick" x="82" y="468.0" text-anchor="end">65.0</text>
+<line class="grid" x1="92" y1="368.0" x2="804" y2="368.0"/>
+<text class="tick" x="82" y="372.0" text-anchor="end">65.5</text>
+<line class="grid" x1="92" y1="272.0" x2="804" y2="272.0"/>
+<text class="tick" x="82" y="276.0" text-anchor="end">66.0</text>
+<line class="grid" x1="92" y1="176.0" x2="804" y2="176.0"/>
+<text class="tick" x="82" y="180.0" text-anchor="end">66.5</text>
+<line class="grid" x1="92" y1="80.0" x2="804" y2="80.0"/>
+<text class="tick" x="82" y="84.0" text-anchor="end">67.0</text>
+<text class="tick" x="814" y="468.0">35.0</text>
+<text class="tick" x="814" y="358.3">36.0</text>
+<text class="tick" x="814" y="248.6">37.0</text>
+<text class="tick" x="814" y="138.9">38.0</text>
+<text class="tick" x="814" y="84.0">38.5</text>
+<text class="tick" x="92.0" y="488" text-anchor="middle">2012</text>
+<text class="tick" x="186.9" y="488" text-anchor="middle">2014</text>
+<text class="tick" x="281.9" y="488" text-anchor="middle">2016</text>
+<text class="tick" x="376.8" y="488" text-anchor="middle">2018</text>
+<text class="tick" x="471.7" y="488" text-anchor="middle">2020</text>
+<text class="tick" x="566.7" y="488" text-anchor="middle">2022</text>
+<text class="tick" x="661.6" y="488" text-anchor="middle">2024</text>
+<text class="tick" x="756.5" y="488" text-anchor="middle">2026</text>
+<polyline class="age" points="92.0,464.0 139.5,448.0 186.9,432.0 234.4,416.0 281.9,400.0 329.3,384.0 376.8,368.0 424.3,336.0 471.7,304.0 519.2,272.0 566.7,240.0 614.1,208.0 661.6,176.0 709.1,144.0 756.5,112.0 804.0,80.0"/>
+<polyline class="thr" points="92.0,464.0 139.5,436.6 186.9,409.1 234.4,381.7 281.9,354.3 329.3,326.9 376.8,299.4 424.3,272.0 471.7,244.6 519.2,217.1 566.7,189.7 614.1,162.3 661.6,134.9 709.1,107.4 756.5,107.4 804.0,80.0"/>
+<circle class="dot1" cx="92.0" cy="464.0" r="4"/>
+<circle class="dot2" cx="92.0" cy="464.0" r="4"/>
+<circle class="dot1" cx="139.5" cy="448.0" r="4"/>
+<circle class="dot2" cx="139.5" cy="436.6" r="4"/>
+<circle class="dot1" cx="186.9" cy="432.0" r="4"/>
+<circle class="dot2" cx="186.9" cy="409.1" r="4"/>
+<circle class="dot1" cx="234.4" cy="416.0" r="4"/>
+<circle class="dot2" cx="234.4" cy="381.7" r="4"/>
+<circle class="dot1" cx="281.9" cy="400.0" r="4"/>
+<circle class="dot2" cx="281.9" cy="354.3" r="4"/>
+<circle class="dot1" cx="329.3" cy="384.0" r="4"/>
+<circle class="dot2" cx="329.3" cy="326.9" r="4"/>
+<circle class="dot1" cx="376.8" cy="368.0" r="4"/>
+<circle class="dot2" cx="376.8" cy="299.4" r="4"/>
+<circle class="dot1" cx="424.3" cy="336.0" r="4"/>
+<circle class="dot2" cx="424.3" cy="272.0" r="4"/>
+<circle class="dot1" cx="471.7" cy="304.0" r="4"/>
+<circle class="dot2" cx="471.7" cy="244.6" r="4"/>
+<circle class="dot1" cx="519.2" cy="272.0" r="4"/>
+<circle class="dot2" cx="519.2" cy="217.1" r="4"/>
+<circle class="dot1" cx="566.7" cy="240.0" r="4"/>
+<circle class="dot2" cx="566.7" cy="189.7" r="4"/>
+<circle class="dot1" cx="614.1" cy="208.0" r="4"/>
+<circle class="dot2" cx="614.1" cy="162.3" r="4"/>
+<circle class="dot1" cx="661.6" cy="176.0" r="4"/>
+<circle class="dot2" cx="661.6" cy="134.9" r="4"/>
+<circle class="dot1" cx="709.1" cy="144.0" r="4"/>
+<circle class="dot2" cx="709.1" cy="107.4" r="4"/>
+<circle class="dot1" cx="756.5" cy="112.0" r="4"/>
+<circle class="dot2" cx="756.5" cy="107.4" r="4"/>
+<circle class="dot1" cx="804.0" cy="80.0" r="4"/>
+<circle class="dot2" cx="804.0" cy="80.0" r="4"/>
+<text class="label" transform="translate(24 272.0) rotate(-90)" text-anchor="middle">Ordinary retirement age</text>
+<text class="label" transform="translate(858 272.0) rotate(90)" text-anchor="middle">Long-career threshold, years</text>
+<text class="label" x="448.0" y="518" text-anchor="middle">Calendar year</text>
+<line class="age" x1="112" y1="102" x2="150" y2="102"/><text class="legend" x="158" y="107">Ordinary age</text>
+<line class="thr" x1="302" y1="102" x2="340" y2="102"/><text class="legend" x="348" y="107">Long-career threshold</text>
+<text class="note" x="145.5" y="98">Phase-in begins</text>
+<text class="note" x="810.0" y="98">Full phase-in</text>
+</svg>

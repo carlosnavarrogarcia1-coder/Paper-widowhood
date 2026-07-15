@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="735" viewBox="0 0 1240 735">
+<rect x="0" y="0" width="1240" height="735" fill="white"/>
+<text x="50" y="30" font-size="19" font-family="Arial" font-weight="700">España: event study mensual de salud funcional alrededor de la elegibilidad legal</text>
+<text x="50" y="48" font-size="11" font-family="Arial" fill="#444">FE de edad en meses, FE de ola y FE de cohorte. La referencia omitida es [-12,-7].</text>
+<rect x="50" y="65" width="1140" height="185" fill="white" stroke="#d9d9d9"/>
+<text x="60" y="81" font-size="14" font-family="Arial" font-weight="700">ADL</text>
+<line x1="120" y1="151.3" x2="1155" y2="151.3" stroke="#888" stroke-width="1"/>
+<line x1="120" y1="90" x2="120" y2="212" stroke="#999" stroke-width="0.8"/>
+<line x1="120.0" y1="212" x2="120.0" y2="216" stroke="#999" stroke-width="0.8"/>
+<text x="120.0" y="228" font-size="9" text-anchor="middle" font-family="Arial">48-37</text>
+<line x1="249.4" y1="212" x2="249.4" y2="216" stroke="#999" stroke-width="0.8"/>
+<text x="249.4" y="228" font-size="9" text-anchor="middle" font-family="Arial">36-25</text>
+<line x1="378.8" y1="212" x2="378.8" y2="216" stroke="#999" stroke-width="0.8"/>
+<text x="378.8" y="228" font-size="9" text-anchor="middle" font-family="Arial">24-13</text>
+<line x1="508.1" y1="212" x2="508.1" y2="216" stroke="#999" stroke-width="0.8"/>
+<text x="508.1" y="228" font-size="9" text-anchor="middle" font-family="Arial">6-1</text>
+<line x1="637.5" y1="212" x2="637.5" y2="216" stroke="#999" stroke-width="0.8"/>
+<text x="637.5" y="228" font-size="9" text-anchor="middle" font-family="Arial">0</text>
+<line x1="766.9" y1="212" x2="766.9" y2="216" stroke="#999" stroke-width="0.8"/>
+<text x="766.9" y="228" font-size="9" text-anchor="middle" font-family="Arial">1-6</text>
+<line x1="896.2" y1="212" x2="896.2" y2="216" stroke="#999" stroke-width="0.8"/>
+<text x="896.2" y="228" font-size="9" text-anchor="middle" font-family="Arial">7-12</text>
+<line x1="1025.6" y1="212" x2="1025.6" y2="216" stroke="#999" stroke-width="0.8"/>
+<text x="1025.6" y="228" font-size="9" text-anchor="middle" font-family="Arial">13-24</text>
+<line x1="1155.0" y1="212" x2="1155.0" y2="216" stroke="#999" stroke-width="0.8"/>
+<text x="1155.0" y="228" font-size="9" text-anchor="middle" font-family="Arial">25-36</text>
+<line x1="120.0" y1="163.4" x2="120.0" y2="98.5" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="120.0" cy="131.0" r="3.8" fill="#1f5aa6"/>
+<line x1="249.4" y1="172.3" x2="249.4" y2="130.0" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="249.4" cy="151.2" r="3.8" fill="#1f5aa6"/>
+<line x1="378.8" y1="171.2" x2="378.8" y2="134.3" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="378.8" cy="152.7" r="3.8" fill="#1f5aa6"/>
+<line x1="508.1" y1="164.9" x2="508.1" y2="134.5" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="508.1" cy="149.7" r="3.8" fill="#1f5aa6"/>
+<line x1="637.5" y1="181.3" x2="637.5" y2="130.6" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="637.5" cy="155.9" r="3.8" fill="#1f5aa6"/>
+<line x1="766.9" y1="171.0" x2="766.9" y2="129.5" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="766.9" cy="150.2" r="3.8" fill="#1f5aa6"/>
+<line x1="896.2" y1="179.6" x2="896.2" y2="136.6" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="896.2" cy="158.1" r="3.8" fill="#1f5aa6"/>
+<line x1="1025.6" y1="203.5" x2="1025.6" y2="142.5" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="1025.6" cy="173.0" r="3.8" fill="#1f5aa6"/>
+<line x1="1155.0" y1="196.9" x2="1155.0" y2="133.3" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="1155.0" cy="165.1" r="3.8" fill="#1f5aa6"/>
+<line x1="120.0" y1="131.0" x2="249.4" y2="151.2" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<line x1="249.4" y1="151.2" x2="378.8" y2="152.7" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<line x1="378.8" y1="152.7" x2="508.1" y2="149.7" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<line x1="508.1" y1="149.7" x2="637.5" y2="155.9" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<line x1="637.5" y1="155.9" x2="766.9" y2="150.2" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<line x1="766.9" y1="150.2" x2="896.2" y2="158.1" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<line x1="896.2" y1="158.1" x2="1025.6" y2="173.0" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<line x1="1025.6" y1="173.0" x2="1155.0" y2="165.1" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<text x="1172" y="81" font-size="11" font-family="Arial" fill="#555" text-anchor="end">IC 95%</text><rect x="50" y="275" width="1140" height="185" fill="white" stroke="#d9d9d9"/>
+<text x="60" y="291" font-size="14" font-family="Arial" font-weight="700">IADL</text>
+<line x1="120" y1="351.2" x2="1155" y2="351.2" stroke="#888" stroke-width="1"/>
+<line x1="120" y1="300" x2="120" y2="422" stroke="#999" stroke-width="0.8"/>
+<line x1="120.0" y1="422" x2="120.0" y2="426" stroke="#999" stroke-width="0.8"/>
+<text x="120.0" y="438" font-size="9" text-anchor="middle" font-family="Arial">48-37</text>
+<line x1="249.4" y1="422" x2="249.4" y2="426" stroke="#999" stroke-width="0.8"/>
+<text x="249.4" y="438" font-size="9" text-anchor="middle" font-family="Arial">36-25</text>
+<line x1="378.8" y1="422" x2="378.8" y2="426" stroke="#999" stroke-width="0.8"/>
+<text x="378.8" y="438" font-size="9" text-anchor="middle" font-family="Arial">24-13</text>
+<line x1="508.1" y1="422" x2="508.1" y2="426" stroke="#999" stroke-width="0.8"/>
+<text x="508.1" y="438" font-size="9" text-anchor="middle" font-family="Arial">6-1</text>
+<line x1="637.5" y1="422" x2="637.5" y2="426" stroke="#999" stroke-width="0.8"/>
+<text x="637.5" y="438" font-size="9" text-anchor="middle" font-family="Arial">0</text>
+<line x1="766.9" y1="422" x2="766.9" y2="426" stroke="#999" stroke-width="0.8"/>
+<text x="766.9" y="438" font-size="9" text-anchor="middle" font-family="Arial">1-6</text>
+<line x1="896.2" y1="422" x2="896.2" y2="426" stroke="#999" stroke-width="0.8"/>
+<text x="896.2" y="438" font-size="9" text-anchor="middle" font-family="Arial">7-12</text>
+<line x1="1025.6" y1="422" x2="1025.6" y2="426" stroke="#999" stroke-width="0.8"/>
+<text x="1025.6" y="438" font-size="9" text-anchor="middle" font-family="Arial">13-24</text>
+<line x1="1155.0" y1="422" x2="1155.0" y2="426" stroke="#999" stroke-width="0.8"/>
+<text x="1155.0" y="438" font-size="9" text-anchor="middle" font-family="Arial">25-36</text>
+<line x1="120.0" y1="369.1" x2="120.0" y2="304.7" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="120.0" cy="336.9" r="3.8" fill="#1f5aa6"/>
+<line x1="249.4" y1="374.4" x2="249.4" y2="328.1" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="249.4" cy="351.2" r="3.8" fill="#1f5aa6"/>
+<line x1="378.8" y1="366.7" x2="378.8" y2="336.8" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="378.8" cy="351.8" r="3.8" fill="#1f5aa6"/>
+<line x1="508.1" y1="364.9" x2="508.1" y2="337.7" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="508.1" cy="351.3" r="3.8" fill="#1f5aa6"/>
+<line x1="637.5" y1="393.3" x2="637.5" y2="343.7" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="637.5" cy="368.5" r="3.8" fill="#1f5aa6"/>
+<line x1="766.9" y1="382.4" x2="766.9" y2="334.0" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="766.9" cy="358.2" r="3.8" fill="#1f5aa6"/>
+<line x1="896.2" y1="392.2" x2="896.2" y2="342.6" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="896.2" cy="367.4" r="3.8" fill="#1f5aa6"/>
+<line x1="1025.6" y1="414.2" x2="1025.6" y2="352.9" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="1025.6" cy="383.5" r="3.8" fill="#1f5aa6"/>
+<line x1="1155.0" y1="417.3" x2="1155.0" y2="351.1" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="1155.0" cy="384.2" r="3.8" fill="#1f5aa6"/>
+<line x1="120.0" y1="336.9" x2="249.4" y2="351.2" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<line x1="249.4" y1="351.2" x2="378.8" y2="351.8" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<line x1="378.8" y1="351.8" x2="508.1" y2="351.3" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<line x1="508.1" y1="351.3" x2="637.5" y2="368.5" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<line x1="637.5" y1="368.5" x2="766.9" y2="358.2" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<line x1="766.9" y1="358.2" x2="896.2" y2="367.4" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<line x1="896.2" y1="367.4" x2="1025.6" y2="383.5" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<line x1="1025.6" y1="383.5" x2="1155.0" y2="384.2" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<text x="1172" y="291" font-size="11" font-family="Arial" fill="#555" text-anchor="end">IC 95%</text><rect x="50" y="485" width="1140" height="185" fill="white" stroke="#d9d9d9"/>
+<text x="60" y="501" font-size="14" font-family="Arial" font-weight="700">Salud percibida</text>
+<line x1="120" y1="581.3" x2="1155" y2="581.3" stroke="#888" stroke-width="1"/>
+<line x1="120" y1="510" x2="120" y2="632" stroke="#999" stroke-width="0.8"/>
+<line x1="120.0" y1="632" x2="120.0" y2="636" stroke="#999" stroke-width="0.8"/>
+<text x="120.0" y="648" font-size="9" text-anchor="middle" font-family="Arial">48-37</text>
+<line x1="249.4" y1="632" x2="249.4" y2="636" stroke="#999" stroke-width="0.8"/>
+<text x="249.4" y="648" font-size="9" text-anchor="middle" font-family="Arial">36-25</text>
+<line x1="378.8" y1="632" x2="378.8" y2="636" stroke="#999" stroke-width="0.8"/>
+<text x="378.8" y="648" font-size="9" text-anchor="middle" font-family="Arial">24-13</text>
+<line x1="508.1" y1="632" x2="508.1" y2="636" stroke="#999" stroke-width="0.8"/>
+<text x="508.1" y="648" font-size="9" text-anchor="middle" font-family="Arial">6-1</text>
+<line x1="637.5" y1="632" x2="637.5" y2="636" stroke="#999" stroke-width="0.8"/>
+<text x="637.5" y="648" font-size="9" text-anchor="middle" font-family="Arial">0</text>
+<line x1="766.9" y1="632" x2="766.9" y2="636" stroke="#999" stroke-width="0.8"/>
+<text x="766.9" y="648" font-size="9" text-anchor="middle" font-family="Arial">1-6</text>
+<line x1="896.2" y1="632" x2="896.2" y2="636" stroke="#999" stroke-width="0.8"/>
+<text x="896.2" y="648" font-size="9" text-anchor="middle" font-family="Arial">7-12</text>
+<line x1="1025.6" y1="632" x2="1025.6" y2="636" stroke="#999" stroke-width="0.8"/>
+<text x="1025.6" y="648" font-size="9" text-anchor="middle" font-family="Arial">13-24</text>
+<line x1="1155.0" y1="632" x2="1155.0" y2="636" stroke="#999" stroke-width="0.8"/>
+<text x="1155.0" y="648" font-size="9" text-anchor="middle" font-family="Arial">25-36</text>
+<line x1="120.0" y1="579.4" x2="120.0" y2="514.4" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="120.0" cy="546.9" r="3.8" fill="#1f5aa6"/>
+<line x1="249.4" y1="591.8" x2="249.4" y2="540.0" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="249.4" cy="565.9" r="3.8" fill="#1f5aa6"/>
+<line x1="378.8" y1="591.1" x2="378.8" y2="555.8" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="378.8" cy="573.5" r="3.8" fill="#1f5aa6"/>
+<line x1="508.1" y1="587.5" x2="508.1" y2="562.9" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="508.1" cy="575.2" r="3.8" fill="#1f5aa6"/>
+<line x1="637.5" y1="622.7" x2="637.5" y2="567.1" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="637.5" cy="594.9" r="3.8" fill="#1f5aa6"/>
+<line x1="766.9" y1="587.8" x2="766.9" y2="547.3" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="766.9" cy="567.5" r="3.8" fill="#1f5aa6"/>
+<line x1="896.2" y1="602.6" x2="896.2" y2="560.6" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="896.2" cy="581.6" r="3.8" fill="#1f5aa6"/>
+<line x1="1025.6" y1="617.5" x2="1025.6" y2="565.2" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="1025.6" cy="591.4" r="3.8" fill="#1f5aa6"/>
+<line x1="1155.0" y1="627.6" x2="1155.0" y2="561.7" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="1155.0" cy="594.6" r="3.8" fill="#1f5aa6"/>
+<line x1="120.0" y1="546.9" x2="249.4" y2="565.9" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<line x1="249.4" y1="565.9" x2="378.8" y2="573.5" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<line x1="378.8" y1="573.5" x2="508.1" y2="575.2" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<line x1="508.1" y1="575.2" x2="637.5" y2="594.9" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<line x1="637.5" y1="594.9" x2="766.9" y2="567.5" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<line x1="766.9" y1="567.5" x2="896.2" y2="581.6" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<line x1="896.2" y1="581.6" x2="1025.6" y2="591.4" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<line x1="1025.6" y1="591.4" x2="1155.0" y2="594.6" stroke="#1f5aa6" stroke-width="0.9" opacity="0.8"/>
+<text x="1172" y="501" font-size="11" font-family="Arial" fill="#555" text-anchor="end">IC 95%</text>
+<text x="620" y="725" text-anchor="middle" font-size="12" font-family="Arial">Meses respecto a la elegibilidad legal</text>
+</svg>

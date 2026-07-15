@@ -1,0 +1,15 @@
+# Data should stay local and must not be pushed to GitHub.
+data/
+
+# Python/R/PowerShell generated files
+__pycache__/
+*.py[cod]
+.Rhistory
+.RData
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+

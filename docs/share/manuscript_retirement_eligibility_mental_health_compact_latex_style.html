@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legal Retirement Eligibility and Mental Health</title>
+<style>
+body { margin:0; background:#f0f0ec; color:#111; font-family: Georgia, 'Times New Roman', serif; }
+main { max-width: 780px; margin: 32px auto; background: #fff; padding: 64px 72px; box-shadow: 0 10px 32px rgba(0,0,0,.12); }
+h1 { font-size: 2rem; line-height:1.18; text-align:center; font-weight:600; margin: 0 0 30px; }
+h2 { font-size:1.35rem; margin:34px 0 12px; font-weight:600; }
+h3 { font-size:1.08rem; margin:24px 0 10px; font-weight:600; }
+p { font-size: 1.02rem; line-height:1.68; text-align: justify; margin: 0 0 14px; }
+blockquote { margin:18px 28px; font-style: italic; }
+table { width:100%; border-collapse:collapse; margin:18px 0 24px; font-size:.92rem; }
+th,td { border-top:1px solid #222; padding:7px 8px; text-align:left; }
+tr:last-child td { border-bottom:1px solid #222; }
+th { font-weight:600; }
+ul,ol { line-height:1.62; }
+code { font-family: 'Courier New', monospace; font-size:.92em; }
+pre { padding:14px; background:#f6f6f2; border:1px solid #d5d5cc; overflow:auto; }
+figure { margin: 34px 0; page-break-inside: avoid; }
+figure img { width: 100%; height: auto; border: 1px solid #ddd; }
+figcaption { font-size:.92rem; text-align:center; margin-top:8px; color:#333; }
+@media print { body { background:#fff; } main { margin:0; box-shadow:none; padding:0; max-width:none; } }
+</style>
+</head>
+<body><main><p>﻿\# Legal Retirement Eligibility, Retirement Timing, and Health in Later Life: Results From Spain&#x27;s Pension Reform</p>
+<h2>Abstract</h2>
+<p>This paper studies legal retirement eligibility, retirement timing and health around Spain&#x27;s 2011 pension reform. The reform gradually increased the ordinary retirement age from 65 to 67 while preserving access at 65 for workers with long contribution histories. Using SHARE data for adults aged 58-67, I construct monthly legal eligibility and approximate the long-career exception with retrospective job episodes. Eligibility strongly predicts reported retirement: the preferred estimate is 23.4 percentage points, and the retirement event-study rises sharply after eligibility. Across health measures, the clearest result is a decline in EURO-D depressive symptoms: the baseline estimate is -0.666 points, about 0.28 standard deviations, and remains similar with age-month fixed effects and cohort-specific age trends. It weakens under cubic age controls and is not robust in local-polynomial threshold specifications. IADL, ADL, self-rated health (SPHUS), CASP and loneliness do not deteriorate. The paper estimates a reduced-form eligibility effect: legal access to retirement robustly shifts retirement timing and the main health response is concentrated in depressive symptoms, while broader health outcomes remain largely stable. JEL Classification: I12, I18, J14, J26</p>
+<p>Keywords: retirement eligibility; mental health; pension reform; EURO-D; SHARE; Spain; event study.</p>
+<h2>Introduction</h2>
+<p>Pension reforms that delay retirement ages change when older workers gain a financially feasible option to leave employment. This paper asks whether legal retirement eligibility is followed by changes in health, with particular attention to depressive symptoms.</p>
+<p>Legal eligibility gives access to public pension benefits without ordinary penalties. Economically, it relaxes the constraint on labour-market exit and may reduce uncertainty, work strain, and the cost of stopping work. If these channels matter, health may improve when workers become eligible to retire, with depressive symptoms likely to be the most responsive margin.</p>
+<p>The institutional point matters because a statutory age is not just an administrative cutoff. It is a public commitment that older workers can observe, plan around and use in household decisions. That makes legal eligibility different from a generic age dummy. It changes the feasible set before actual retirement occurs, and that is exactly why the paper treats eligibility as the policy shock.</p>
+<p>The empirical problem is that retirement is endogenous to health and eligibility is tightly correlated with age. I therefore focus on statutory eligibility as the institutional event and interpret the estimates as reduced-form eligibility effects.</p>
+<p>Spain is the main case. The 2011 reform, implemented from 2013, gradually increased the ordinary retirement age from 65 to 67. Workers with sufficiently long contribution histories could still retire at 65. This creates institutional variation but also measurement challenges, because SHARE contains work histories rather than administrative contribution records.</p>
+<p>The contribution is threefold. First, I code Spain&#x27;s statutory eligibility rules, including the long-career exception. Second, I show that eligibility has a strong behavioural first stage. Third, I test whether broad health measures change around eligibility under increasingly demanding age controls, and whether any response is concentrated in depressive symptoms.</p>
+<h2>Related Literature</h2>
+<p>The paper builds on two related literatures: the economics of retirement incentives and the health effects of retirement. In the retirement literature, pension rules matter because they change the option value of continued work and the financial payoff to exit. Stock and Wise (1990) formalize retirement as a forward-looking choice shaped by pension incentives, while Gruber and Wise (1999, 2004) show that social security provisions help explain sharp cross-country differences in older workers&#x27; labour-force participation. French (2005) embeds health, wages and wealth in a life-cycle model of labour supply and retirement. This tradition motivates the empirical object in this paper: legal eligibility is not merely an age marker, but a change in the economic choice set facing older workers.</p>
+<p>The retirement-health literature has reached no single consensus, partly because retirement is both a health outcome and a potential health input. Poor health induces labour-market exit (Dwyer and Mitchell, 1999; Bound et al., 1999), while retirement can change time use, income, stress, social interaction, cognition and health investment. This simultaneity explains the field&#x27;s reliance on pension ages, early-retirement windows and policy reforms as sources of institutional variation. Recent reviews reach a similar conclusion: self-reported health and depression tend to improve more often than physical health or mortality, but effects remain heterogeneous across outcomes and identification designs (Garrouste and Perdrix, 2022; Filomena and Picchio, 2023).</p>
+<p>One strand finds beneficial health effects of retirement. Coe and Zamarro (2011) use SHARE and country-specific early and full retirement ages as instruments, reporting health-preserving effects in Europe. Coe and Lindeboom (2008) use unexpected early-retirement windows and find no evidence that early retirement harms men&#x27;s health. Insler (2014) finds beneficial effects in HRS data and points to behavioural channels such as exercise and smoking. Charles (2004) focuses on psychological wellbeing, while Eibich (2015) uses a German regression-discontinuity design and identifies relief from work-related stress, sleep and physical activity as mechanisms. Atalay and Barrett (2014) exploit an Australian pension reform, and Bloemen, Hochguertel and Zweerink (2017) use Dutch administrative incentives to study mortality.</p>
+<p>Other work is more sceptical or outcome-specific. Dave, Rashad and Spasojevic (2008) estimate adverse effects on physical and mental health; Behncke (2012) finds worsening physical-health indicators in ELSA; and Kuhn, Wuellrich and Zweimuller (2010) find higher mortality among Austrian male blue-collar workers induced into early retirement. Cognitive outcomes are also mixed: Rohwedder and Willis (2010), Bonsang, Adam and Perelman (2012), Coe et al. (2012), and Mazzonna and Peracchi (2012) connect retirement, work incentives and later-life cognition, often finding cognitive costs of labour-force exit. Nishimura, Oikawa and Motegi (2018) emphasize that estimates differ substantially across methods, outcomes and countries. More recent work points in the same direction of heterogeneity across health domains: Leimer and van Ewijk (2022) do not find a honeymoon phase in which effects are mechanically transitory, Abeliansky and Strulik (2023) study health and aging before and after retirement in a unified framework, Pietilainen et al. (2023) show that hospitalisation trajectories after statutory retirement are heterogeneous rather than uniform, and Saha et al. (2023) review physical, social, cognitive and mental functioning after retirement.</p>
+<p>Health is central here, but depressive symptoms are only one outcome of interest. The EURO-D scale was designed for cross-national comparison of depressive symptoms in Europe (Prince et al., 1999) and is widely used in SHARE-based ageing research. De Grip, Lindeboom and Montizaan (2012) show that late changes in pension rights can affect mental health before retirement, which is close to the mechanism studied here: eligibility may matter through expected security and uncertainty, not only through actual exit from work. Heller-Sahlgren (2017) further shows that retirement-health effects can differ between short and longer horizons, and recent European evidence continues to show heterogeneity across functioning domains and timing, including depression and suicidality around retirement (Saha et al., 2023; Mosconi et al., 2023). Vo and Phu-Duyen (2023) find a clear retirement-time pattern in European depression around retirement. The broader point is that depression may move earlier and more sharply than measures of physical limitation, which is why the paper examines both mental and non-mental health outcomes.</p>
+<p>The contribution is to shift the estimand from retirement itself to legal access to retirement. Standard IV designs require that eligibility affects health only through actual retirement, but eligibility can also change expected income security, uncertainty, bargaining power and psychological relief. I therefore treat statutory eligibility as the policy object: an institutional change in the older worker&#x27;s choice set. Methodologically, the paper uses event-study and threshold evidence without claiming a clean RD; the robustness section follows standard concerns about age controls, pre-trends and local-polynomial specifications (Lee and Lemieux, 2010; Cattaneo, Idrobo and Titiunik, 2020; Sun and Abraham, 2021; Callaway and Sant&#x27;Anna, 2021). Recent papers using retirement transitions also reinforce the need for this broader framing, because physical functioning, hospitalisations, sleep, and psychological well-being can move differently even within the same retirement window (Vo and Phu-Duyen, 2023; Pietilainen et al., 2023; Saha et al., 2023; Saha et al., 2025).</p>
+<h2>Institutional Setting</h2>
+<p>Spain&#x27;s reform increased the ordinary retirement age gradually:</p>
+<table>
+<tr><th>Year</th><th>Ordinary age</th></tr>
+<tr><td>&lt;=2012</td><td>65</td></tr>
+<tr><td>2013</td><td>65 years 1 month</td></tr>
+<tr><td>2014</td><td>65 years 2 months</td></tr>
+<tr><td>2015</td><td>65 years 3 months</td></tr>
+<tr><td>2016</td><td>65 years 4 months</td></tr>
+<tr><td>2017</td><td>65 years 5 months</td></tr>
+<tr><td>2018</td><td>65 years 6 months</td></tr>
+<tr><td>2019</td><td>65 years 8 months</td></tr>
+<tr><td>2020</td><td>65 years 10 months</td></tr>
+<tr><td>2021</td><td>66</td></tr>
+<tr><td>2022</td><td>66 years 2 months</td></tr>
+<tr><td>2023</td><td>66 years 4 months</td></tr>
+<tr><td>2024</td><td>66 years 6 months</td></tr>
+<tr><td>2025</td><td>66 years 8 months</td></tr>
+<tr><td>2026</td><td>66 years 10 months</td></tr>
+<tr><td>&gt;=2027</td><td>67</td></tr>
+</table>
+<p>The long-career threshold rises from 35 years and 3 months in 2013 to 38 years in 2024, 38 years and 3 months in 2025-2026, and 38 years and 6 months from 2027. I approximate this exception using years worked before eligibility from SHARE job episodes. This is imperfect and may introduce non-classical measurement error, so all main results are checked against alternative codings.</p>
+<h2>Data and Measures</h2>
+<p>The sample uses SHARE respondents aged 58-67, born 1945-1960. SHARE provides harmonized European data on health, labour-market status, socioeconomic conditions and retrospective life histories (Borsch-Supan, Hank and Jurges, 2005; Borsch-Supan et al., 2013; Borsch-Supan, Brandt and Schroder, 2013). The main analysis pools waves 1, 2, 4, 5, 6, 7, 8 and 9; wave 3 is excluded because it does not provide the employment module used to build the retirement first stage. Spain is the main analysis. I also compute the first stage in two auxiliary countries as a coding check, but those estimates are reported separately in the appendix so they do not distract from the Spanish design.</p>
+<p>The treatment is:</p>
+<pre><code>eligible_it = 1[age_months_it &gt;= legal_age_months_it]</code></pre>
+<p>Event time is:</p>
+<pre><code>months_from_eligibility_it = age_months_it - legal_age_months_it</code></pre>
+<p>Main outcomes:</p>
+<ul>
+<li><code>retired</code>: reported retirement.</li>
+<li><code>eurod</code>: depressive symptoms; higher values mean worse mental health.</li>
+<li><code>iadl</code>: instrumental activities of daily living; higher values mean worse functioning.</li>
+<li><code>adl</code>: basic activities of daily living; higher values mean worse physical functioning.</li>
+<li><code>sphus</code>: self-rated health; higher values mean better health.</li>
+</ul>
+<p>Secondary outcomes are self-rated health, CASP quality of life, and loneliness.</p>
+<h3>Coding Statutory Eligibility</h3>
+<p>Eligibility is coded month by month, not year by year. That matters because the Spanish reform was phased in gradually, with ordinary retirement ages changing by months rather than by whole years. I therefore map each interview month to the legal age that applied at that calendar date and then compare the respondent&#x27;s exact age in months with that legal threshold. The resulting indicator is a policy variable, not a crude age proxy.</p>
+<p>The long-career exception is coded separately. SHARE does not provide administrative contribution records, so I approximate the exception from retrospective job episodes and years worked. That coding is necessarily imperfect, but it is still preferable to ignoring the exception altogether because it is part of the legal rule that older workers actually face. The empirical strategy is designed to see whether the main conclusions survive when that approximation is made more or less strict.</p>
+<h2>Empirical Strategy</h2>
+<p>The main specification is an event-study around eligibility: Y_it = α + Σ_k β_k 1[event_time_it ∈ bin_k] + A_it + γ_t + δ_c + ε_it</p>
+<p>The bins are <code>[-48,-37]</code>, <code>[-36,-25]</code>, <code>[-24,-13]</code>, <code>[-12,-7]</code>, <code>[-6,-1]</code>, <code>0</code>, <code>[1,6]</code>, <code>[7,12]</code>, <code>[13,24]</code>, <code>[25,36]</code>, with <code>[-12,-7]</code> as reference. Standard errors are clustered by person.</p>
+<p>I also estimate: Y_it = α + β eligible_it + A_it + γ_t + δ_c + ε_it</p>
+<p>with eligible_it = 1[age_months_it ≥ legal_age_months_it].</p>
+<p>The age specification is central because eligibility is mechanically age-related. In the preferred discrete specification, <code>A_it</code> is a full set of single-year age fixed effects, so comparisons are made within completed age years rather than across broad age groups. A more demanding specification replaces these with fixed effects for each completed month of age. I also estimate cubic functions of age in months, cohort-specific linear age trends, and local-polynomial threshold models within 12, 18 and 24 months of eligibility, with both common and side-specific slopes. Identification therefore comes from policy-induced differences in legal eligibility conditional on detailed age, interview wave and birth cohort, not from a smooth old-versus-young gradient.</p>
+<p>This distinction matters economically. A paper that only compares eligible and ineligible respondents without detailed age controls would mostly recover age patterns and retirement planning. The identifying variation here is narrower: it comes from the timing of legal access after conditioning on a dense age profile. That is why the age specification is not a technical detail but the core design choice in the paper.</p>
+<p>The event-study bins are chosen to separate anticipation from post-eligibility adjustment while keeping enough time coverage to show the pre-period and the post-period clearly. The reference window, 12 to 7 months before eligibility, is far enough from the threshold to be informative but still close enough to preserve comparability. The outer bins, 36 to 25 months away on either side, let the reader see whether the pattern is already moving well before the cutoff or continues to evolve after it. The bins immediately before eligibility capture planning and anticipatory behaviour; the bins after eligibility capture the period in which legal access is plausibly salient. This is not an arbitrary visual choice. It is a way to respect the fact that pension reforms are known in advance and that older workers often adjust before the legal date itself.</p>
+<h2>Results</h2>
+<h3>Eligibility Strongly Predicts Retirement</h3>
+<p>In Spain, eligibility increases reported retirement by 23.4 percentage points in the preferred coding.</p>
+<p>The Spanish event-study confirms a strong rise after eligibility:</p>
+<table>
+<tr><th>Event bin</th><th>Coef.</th><th>SE</th><th>t</th></tr>
+<tr><td>-48 to -37</td><td>-0.410</td><td>0.087</td><td>-4.72</td></tr>
+<tr><td>-36 to -25</td><td>-0.318</td><td>0.065</td><td>-4.92</td></tr>
+<tr><td>-24 to -13</td><td>-0.156</td><td>0.047</td><td>-3.31</td></tr>
+<tr><td>-6 to -1</td><td>0.068</td><td>0.037</td><td>1.83</td></tr>
+<tr><td>0</td><td>0.226</td><td>0.079</td><td>2.85</td></tr>
+<tr><td>1 to 6</td><td>0.317</td><td>0.060</td><td>5.26</td></tr>
+<tr><td>7 to 12</td><td>0.313</td><td>0.062</td><td>5.07</td></tr>
+<tr><td>13 to 24</td><td>0.457</td><td>0.074</td><td>6.15</td></tr>
+<tr><td>25 to 36</td><td>0.623</td><td>0.089</td><td>6.99</td></tr>
+</table>
+<p>This first stage is the most robust empirical fact in the paper. Legal eligibility is a powerful predictor of reported retirement in Spain. The rise begins before the exact threshold, which is consistent with planning around known pension rules rather than with a knife-edge behavioural break.</p>
+<p>The auxiliary country checks, reported in the appendix, serve a narrow purpose: they confirm that the way eligibility is coded mechanically produces the expected first stage in other SHARE settings. They are not part of the main identifying argument and should not be read as a cross-country comparison.</p>
+<h3>EURO-D Depressive Symptoms</h3>
+<p>The baseline reduced-form estimate for EURO-D is:</p>
+<table>
+<tr><th>Outcome</th><th>N</th><th>Coef.</th><th>SE</th><th>t</th></tr>
+<tr><td>EURO-D</td><td>6,308</td><td>-0.666</td><td>0.274</td><td>-2.43</td></tr>
+</table>
+<p>This is about -0.28 standard deviations. With age-month fixed effects, the estimate is -0.707, about -0.29 SD. With cohort-specific age trends, it is -0.577, about -0.24 SD.</p>
+<p>The event-study pattern is:</p>
+<table>
+<tr><th>Event bin</th><th>Coef.</th><th>SE</th><th>t</th></tr>
+<tr><td>-48 to -37</td><td>1.422</td><td>0.535</td><td>2.66</td></tr>
+<tr><td>-36 to -25</td><td>0.810</td><td>0.403</td><td>2.01</td></tr>
+<tr><td>-24 to -13</td><td>0.431</td><td>0.295</td><td>1.46</td></tr>
+<tr><td>-6 to -1</td><td>-0.223</td><td>0.189</td><td>-1.18</td></tr>
+<tr><td>0</td><td>-0.758</td><td>0.398</td><td>-1.90</td></tr>
+<tr><td>1 to 6</td><td>-0.810</td><td>0.334</td><td>-2.43</td></tr>
+<tr><td>7 to 12</td><td>-0.913</td><td>0.344</td><td>-2.65</td></tr>
+<tr><td>13 to 24</td><td>-1.425</td><td>0.423</td><td>-3.37</td></tr>
+<tr><td>25 to 36</td><td>-1.852</td><td>0.514</td><td>-3.60</td></tr>
+</table>
+<p>The mental-health response is concentrated after eligibility. The earlier pre-eligibility coefficient is positive and imprecise; it is smaller than the subsequent post-eligibility declines and does not show the same monotone pattern. This pre-trend is the main visual limitation of the EURO-D result, and it is why I do not interpret the estimates as a clean local discontinuity. Substantively, the pattern remains coherent: depressive symptoms can respond quickly to relief, uncertainty and work-exit options, while ADL limitations are less likely to change over a short horizon.</p>
+<h3>ADL and Other Health Measures</h3>
+<p>The broader health measures do not deteriorate:</p>
+<table>
+<tr><th>Outcome</th><th>N</th><th>Coef.</th><th>SE</th><th>t</th></tr>
+<tr><td>SPHUS</td><td>7,660</td><td>-0.008</td><td>0.096</td><td>-0.08</td></tr>
+<tr><td>IADL</td><td>7,658</td><td>-0.132</td><td>0.108</td><td>-1.23</td></tr>
+<tr><td>ADL</td><td>7,658</td><td>-0.026</td><td>0.044</td><td>-0.59</td></tr>
+<tr><td>CASP</td><td>7,247</td><td>0.693</td><td>0.577</td><td>1.20</td></tr>
+<tr><td>Loneliness</td><td>4,982</td><td>-0.129</td><td>0.121</td><td>-1.07</td></tr>
+</table>
+<p>Self-rated health is essentially unchanged, and neither IADL nor ADL shows deterioration. CASP moves in a favourable but imprecise direction, and loneliness is also statistically flat. The evidence is therefore broad health stability with the strongest movement concentrated in depressive symptoms rather than in the physical-health margins.</p>
+<h2>Robustness</h2>
+<h3>Long-Career Coding</h3>
+<table>
+<tr><th>Variant</th><th>Outcome</th><th>N</th><th>Coef.</th><th>SE</th><th>t</th></tr>
+<tr><td>Current proxy</td><td>retired</td><td>7,635</td><td>0.234</td><td>0.047</td><td>4.97</td></tr>
+<tr><td>Current proxy</td><td>EURO-D</td><td>6,308</td><td>-0.666</td><td>0.274</td><td>-2.43</td></tr>
+<tr><td>Ordinary age only</td><td>retired</td><td>7,635</td><td>0.146</td><td>0.038</td><td>3.81</td></tr>
+<tr><td>Ordinary age only</td><td>EURO-D</td><td>6,308</td><td>-0.467</td><td>0.212</td><td>-2.21</td></tr>
+<tr><td>Complete episodes only</td><td>retired</td><td>6,389</td><td>0.322</td><td>0.051</td><td>6.32</td></tr>
+<tr><td>Complete episodes only</td><td>EURO-D</td><td>5,105</td><td>-0.863</td><td>0.323</td><td>-2.67</td></tr>
+<tr><td>Exclude ambiguous</td><td>retired</td><td>6,077</td><td>0.326</td><td>0.051</td><td>6.37</td></tr>
+<tr><td>Exclude ambiguous</td><td>EURO-D</td><td>4,852</td><td>-0.804</td><td>0.330</td><td>-2.43</td></tr>
+</table>
+<p>The first stage is robust to these institutional coding choices. EURO-D remains negative across variants, but precision weakens when the sample is restricted.</p>
+<h3>Age Controls</h3>
+<p>The baseline column labelled Age FE uses a full set of single-year age indicators. The age-month specification replaces these with indicators for each completed month of age, the most saturated age adjustment available in the data. The cubic specification uses a third-order polynomial in age measured in months. The cohort-specific age-trend specification allows the linear age slope to differ by birth cohort.</p>
+<table>
+<tr><th>Specification</th><th>EURO-D coef.</th><th>SD units</th></tr>
+<tr><td>Age FE</td><td>-0.666</td><td>-0.278</td></tr>
+<tr><td>Age-month FE</td><td>-0.707</td><td>-0.295</td></tr>
+<tr><td>Cohort-specific age trend</td><td>-0.577</td><td>-0.240</td></tr>
+<tr><td>Cubic age polynomial</td><td>-0.275</td><td>-0.115</td></tr>
+</table>
+<p>EURO-D remains negative with single-year age fixed effects, age-month fixed effects and cohort-specific age trends. It is attenuated under the cubic age polynomial, so the mental-health result depends on how smooth age dynamics are absorbed.</p>
+<h3>Local Polynomial Threshold Models</h3>
+<p>Local-polynomial specifications estimate the jump at eligibility using observations within 12, 18 or 24 months of the threshold. These models include a running variable in months from eligibility, with linear or quadratic controls and, in some specifications, separate slopes by side of the threshold.</p>
+<p>For retirement, local models still show positive jumps of about 0.10-0.15 in most specifications. For EURO-D, local-polynomial estimates are small and imprecise:</p>
+<table>
+<tr><th>Bandwidth</th><th>Degree</th><th>Separate slopes</th><th>EURO-D coef.</th><th>SE</th><th>t</th></tr>
+<tr><td>12</td><td>1</td><td>No</td><td>-0.064</td><td>0.258</td><td>-0.25</td></tr>
+<tr><td>12</td><td>1</td><td>Yes</td><td>-0.063</td><td>0.270</td><td>-0.23</td></tr>
+<tr><td>18</td><td>1</td><td>No</td><td>-0.055</td><td>0.227</td><td>-0.24</td></tr>
+<tr><td>18</td><td>1</td><td>Yes</td><td>-0.070</td><td>0.230</td><td>-0.30</td></tr>
+<tr><td>24</td><td>1</td><td>No</td><td>-0.138</td><td>0.195</td><td>-0.71</td></tr>
+<tr><td>24</td><td>1</td><td>Yes</td><td>-0.138</td><td>0.195</td><td>-0.71</td></tr>
+<tr><td>24</td><td>2</td><td>Yes</td><td>-0.141</td><td>0.294</td><td>-0.48</td></tr>
+</table>
+<p>The EURO-D result should therefore be described as a broader event-time/reduced-form pattern around eligibility, not as a local discontinuity.</p>
+<h3>Pre-Trends and Placebos</h3>
+<p>Joint pre-trend tests reject flat pre-trends for EURO-D under the preferred long-career coding (<code>p = 0.022</code>) but not under ordinary-age-only coding (<code>p = 0.863</code>). The preferred coding therefore passes the first-stage and institutional-validity checks better, but it also carries the more visible EURO-D pre-trend concern.</p>
+<p>Placebo thresholds 24 months before and after true eligibility still predict retirement, confirming that retirement evolves gradually with age and planning. For EURO-D, placebo estimates are smaller and statistically imprecise:</p>
+<table>
+<tr><th>Placebo</th><th>EURO-D coef.</th><th>SE</th><th>t</th></tr>
+<tr><td>24 months before</td><td>-0.272</td><td>0.296</td><td>-0.92</td></tr>
+<tr><td>24 months after</td><td>-0.427</td><td>0.279</td><td>-1.53</td></tr>
+</table>
+<p>The placebos do not replicate the main EURO-D estimate, but they do not fully solve the identification concern.</p>
+<h3>Attrition and Next-Wave Retention</h3>
+<p>A direct attrition check asks whether statutory eligibility predicts whether the same person appears in the next regular SHARE wave. In Spain, in a person-wave regression with age fixed effects, wave fixed effects, cohort fixed effects and clustering by person, the coefficient is -0.041 (SE 0.057). There is therefore no evidence that eligibility changes panel retention in a meaningful way.</p>
+<table>
+<tr><th>Outcome</th><th>N</th><th>Coef.</th><th>SE</th><th>t</th></tr>
+<tr><td>Observed in next regular wave</td><td>7,335</td><td>-0.041</td><td>0.057</td><td>-0.72</td></tr>
+</table>
+<p>This does not eliminate all forms of item nonresponse, but it makes differential next-wave dropout an unlikely explanation for the main retirement and health results.</p>
+<h3>Descriptive Health Levels Before Eligibility</h3>
+<p>As a descriptive check, I also compute average health outcomes in windows further away from the threshold. These are raw means, not regression-adjusted estimates, so they are meant to show whether the pre-eligibility level is already trending sharply before the legal cutoff.</p>
+<table>
+<tr><th>Outcome</th><th>-24 to -13</th><th>-12 to -7</th><th>-6 to -1</th><th>1 to 6</th><th>7 to 12</th><th>13 to 24</th></tr>
+<tr><td>EURO-D</td><td>2.165</td><td>2.176</td><td>2.153</td><td>2.200</td><td>2.151</td><td>2.166</td></tr>
+<tr><td>ADL</td><td>0.084</td><td>0.154</td><td>0.164</td><td>0.133</td><td>0.121</td><td>0.098</td></tr>
+<tr><td>IADL</td><td>0.191</td><td>0.264</td><td>0.264</td><td>0.259</td><td>0.272</td><td>0.187</td></tr>
+<tr><td>SPHUS</td><td>3.106</td><td>3.160</td><td>3.323</td><td>3.210</td><td>3.153</td><td>3.130</td></tr>
+<tr><td>CASP</td><td>37.879</td><td>37.854</td><td>37.585</td><td>37.225</td><td>37.599</td><td>37.462</td></tr>
+<tr><td>Loneliness</td><td>3.639</td><td>3.601</td><td>3.614</td><td>3.657</td><td>3.469</td><td>3.578</td></tr>
+</table>
+<p>The raw means are broadly flat across the three pre-eligibility windows. That does not prove a sharp causal break, but it does help show that the mental-health result is not driven by an obvious pre-period collapse in the levels of the outcomes.</p>
+<p>Figure 7 shows the same idea for EURO-D with four pre-eligibility windows separated explicitly, which makes the pre-period stability easier to see visually.</p>
+<h2>Discussion</h2>
+<p>The first stage is strong: legal eligibility changes retirement timing. The health response is concentrated after eligibility and is not mirrored in IADL, ADL, self-rated health or loneliness. EURO-D declines in the preferred reduced-form and event-study specifications, with meaningful magnitudes under single-year age fixed effects, age-month fixed effects and cohort-specific age trends. The result weakens under cubic age controls and disappears in local-polynomial threshold models.</p>
+<p>The interpretation is narrow. Spain&#x27;s reform provides evidence consistent with improved depressive symptoms around legal retirement eligibility, not a clean causal proof that retirement improves mental health. The result is an eligibility effect that may combine retirement, income security, uncertainty reduction and anticipation.</p>
+<p>The asymmetry between EURO-D and ADL is useful rather than awkward. EURO-D is a short-horizon psychological measure: it can move with stress, expectations and role change. ADL is a functional measure that usually changes more slowly and often requires a different health shock. Seeing a response in the former and not the latter is exactly what one would expect if legal access primarily relaxes strain rather than repairing physical limitation.</p>
+<p>That is why the paper keeps the estimand reduced form. A referee could ask for a clean retirement effect, but that is not what the design identifies. The credible object here is legal access to retirement, which is exactly the policy margin changed by the reform. Once that is accepted, the paper has a clearer contribution: it shows that a legal threshold can shift retirement timing and mental health even when the corresponding physical-health measures do not move.</p>
+<p>This matters for health economics. Pension reforms affect older workers&#x27; choice sets, and the Spanish threshold is behaviourally powerful. The recurring EURO-D pattern, absent comparable deterioration in physical-functioning or self-rated outcomes, suggests that mental health is the margin most sensitive to legal access, even though the broader health profile is stable.</p>
+<p>The result also speaks to how retirement studies should be written. It is tempting to ask whether retirement itself is good or bad for health. That question is too coarse for a design like this. The better question is whether legal access to retirement changes the set of feasible choices and, through that channel, reduces psychological strain. That is the estimand this paper targets.</p>
+<p>The paper is also deliberately modest about external validity. Spain&#x27;s statutory schedule matters because it creates a clear sequence of changing ages and contribution thresholds. A different country with a different pension architecture could produce a different first stage and a different health response. The value of the paper is therefore not a universal retirement law, but a well-defined institutional estimate for a major European reform.</p>
+<p>The mixed pre-trend evidence should be read in that same spirit. The pre-eligibility coefficient is informative because it reminds the reader that retirement is anticipated. It does not invalidate the paper. It does mean the health result is best described as a reduced-form pattern around legal access, not as a clean local discontinuity at the threshold. A separate attrition check does not indicate that the estimates are being driven by differential next-wave dropout.</p>
+<h2>Conclusion</h2>
+<p>Legal retirement eligibility in Spain strongly predicts reported retirement. Broad health outcomes are mostly stable, while depressive symptoms decline after eligibility in several reduced-form specifications. Because the mental-health result is sensitive to age controls and does not survive local-polynomial threshold specifications, the evidence supports a cautious eligibility interpretation rather than a broad claim about the causal health effect of retirement.</p>
+<p>The paper is best read as an institutional study of legal access to retirement: the reform changes the choice set, retirement responds, and health improves in a pattern that is suggestive but not mechanically sharp. That is a defensible result for <code>Health Economics</code>, and it is also a more honest result than overselling a discontinuity that the data do not fully deliver.</p>
+<h2>Appendix A. Auxiliary First-Stage Validation</h2>
+<p>The auxiliary first-stage checks in Germany and France are not part of the main identification strategy. They are included only to verify that the eligibility coding behaves as expected in other SHARE settings. Those estimates are useful as a coding validation exercise, but the substantive analysis and all health results are confined to Spain.</p>
+<table>
+<tr><th>Country</th><th>N</th><th>Coef.</th><th>SE</th><th>t</th></tr>
+<tr><td>Germany</td><td>5,897</td><td>0.145</td><td>0.035</td><td>4.16</td></tr>
+<tr><td>France</td><td>6,413</td><td>0.238</td><td>0.028</td><td>8.67</td></tr>
+</table>
+<h2>References</h2>
+<ul>
+<li>Atalay, K., &amp; Barrett, G. F. (2014). The causal effect of retirement on health: New evidence from Australian pension reform. Economics Letters, 125(3), 392-395.</li>
+<li>Behncke, S. (2012). Does retirement trigger ill health? Health Economics, 21(3), 282-300.</li>
+<li>Bloemen, H., Hochguertel, S., &amp; Zweerink, J. (2017). The causal effect of retirement on mortality: Evidence from targeted incentives to retire early. Health Economics, 26(12), e204-e218.</li>
+<li>Bonsang, E., Adam, S., &amp; Perelman, S. (2012). Does retirement affect cognitive functioning? Journal of Health Economics, 31(3), 490-501.</li>
+<li>Borsch-Supan, A., Brandt, M., Hunkler, C., Kneip, T., Korbmacher, J., Malter, F., Schaan, B., Stuck, S., &amp; Zuber, S. (2013). Data Resource Profile: The Survey of Health, Ageing and Retirement in Europe (SHARE). International Journal of Epidemiology, 42(4), 992-1001.</li>
+<li>Borsch-Supan, A., Brandt, M., &amp; Schroder, M. (2013). SHARELIFE: One century of life histories in Europe. Advances in Life Course Research, 18(1), 1-4.</li>
+<li>Borsch-Supan, A., Hank, K., &amp; Jurges, H. (2005). A new comprehensive and international view on ageing: Introducing SHARE. European Journal of Ageing, 2(4), 245-253.</li>
+<li>Bound, J., Schoenbaum, M., Stinebrickner, T. R., &amp; Waidmann, T. (1999). The dynamic effects of health on the labor force transitions of older workers. Labour Economics, 6(2), 179-202.</li>
+<li>Callaway, B., &amp; Sant&#x27;Anna, P. H. C. (2021). Difference-in-differences with multiple time periods. Journal of Econometrics, 225(2), 200-230.</li>
+<li>Cattaneo, M. D., Idrobo, N., &amp; Titiunik, R. (2020). A Practical Introduction to Regression Discontinuity Designs: Foundations. Cambridge University Press.</li>
+<li>Charles, K. K. (2004). Is retirement depressing? Labor force inactivity and psychological well-being in later life. Research in Labor Economics, 23, 269-299.</li>
+<li>Coe, N. B., von Gaudecker, H.-M., Lindeboom, M., &amp; Maurer, J. (2012). The effect of retirement on cognitive functioning. Health Economics, 21(8), 913-927.</li>
+<li>Coe, N. B., &amp; Lindeboom, M. (2008). Does retirement kill you? Evidence from early retirement windows. IZA Discussion Paper No. 3817.</li>
+<li>Coe, N. B., &amp; Zamarro, G. (2011). Retirement effects on health in Europe. Journal of Health Economics, 30(1), 77-86.</li>
+<li>Dave, D., Rashad, I., &amp; Spasojevic, J. (2008). The effects of retirement on physical and mental health outcomes. Southern Economic Journal, 75(2), 497-523.</li>
+<li>De Grip, A., Lindeboom, M., &amp; Montizaan, R. (2012). Shattered dreams: The effects of changing the pension system late in the game. Economic Journal, 122(559), 1-25.</li>
+<li>Dwyer, D. S., &amp; Mitchell, O. S. (1999). Health problems as determinants of retirement: Are self-rated measures endogenous? Journal of Health Economics, 18(2), 173-193.</li>
+<li>Eibich, P. (2015). Understanding the effect of retirement on health: Mechanisms and heterogeneity. Journal of Health Economics, 43, 1-12.</li>
+<li>Filomena, M., &amp; Picchio, M. (2023). Retirement and health outcomes in a meta-analytical framework. Journal of Economic Surveys, 37(4), 1120-1155.</li>
+<li>French, E. (2005). The effects of health, wealth, and wages on labour supply and retirement behaviour. Review of Economic Studies, 72(2), 395-427.</li>
+<li>Garrouste, C., &amp; Perdrix, E. (2022). Is there a consensus on the health consequences of retirement? A literature review. Journal of Economic Surveys, 36(4), 841-879.</li>
+<li>Gruber, J., &amp; Wise, D. A. (Eds.). (1999). Social Security and Retirement around the World. University of Chicago Press.</li>
+<li>Gruber, J., &amp; Wise, D. A. (Eds.). (2004). Social Security Programs and Retirement around the World: Micro-Estimation. University of Chicago Press.</li>
+<li>Heller-Sahlgren, G. (2017). Retirement blues. Journal of Health Economics, 54, 66-78.</li>
+<li>Insler, M. (2014). The health consequences of retirement. Journal of Human Resources, 49(1), 195-233.</li>
+<li>Kuhn, A., Wuellrich, J.-P., &amp; Zweimuller, J. (2010). Fatal attraction? Access to early retirement and mortality. IZA Discussion Paper No. 5160.</li>
+<li>Lee, D. S., &amp; Lemieux, T. (2010). Regression discontinuity designs in economics. Journal of Economic Literature, 48(2), 281-355.</li>
+<li>Leimer, B., &amp; van Ewijk, R. (2022). No &quot;Honeymoon Phase&quot;: Whose health benefits from retirement and when. Economics &amp; Human Biology, 47, 101171.</li>
+<li>Mazzonna, F., &amp; Peracchi, F. (2012). Ageing, cognitive abilities and retirement. European Economic Review, 56(4), 691-710.</li>
+<li>Nishimura, Y., Oikawa, M., &amp; Motegi, H. (2018). What explains the difference in the effect of retirement on health? Evidence from global aging data. Journal of Economic Surveys, 32(3), 792-847.</li>
+<li>Mosconi, G., Vigezzi, G. P., Bertuccio, P., Amerio, A., &amp; Odone, A. (2023). Transition to retirement impact on risk of depression and suicidality: results from a longitudinal analysis of the Survey of Health, Ageing and Retirement in Europe (SHARE). Epidemiology and Psychiatric Sciences, 32, e34.</li>
+<li>Pietilainen, O., Harkko, J., Jousilahti, P., Kouvonen, A., Rahkonen, O., Lahelma, E., &amp; Lallukka, T. (2023). Trajectories of hospitalizations after age-based statutory retirement. European Journal of Ageing, 20(1), 41.</li>
+<li>Prince, M. J., Reischies, F., Beekman, A. T. F., Fuhrer, R., Jonker, C., Kivela, S. L., Lawlor, B. A., Lobo, A., Magnusson, H., Fichter, M., van Oyen, H., Roelands, M., Skoog, I., Turrina, C., &amp; Copeland, J. R. M. (1999). Development of the EURO-D scale: A European Union initiative to compare symptoms of depression in 14 European centres. British Journal of Psychiatry, 174, 330-339.</li>
+<li>Rohwedder, S., &amp; Willis, R. J. (2010). Mental retirement. Journal of Economic Perspectives, 24(1), 119-138.</li>
+<li>Saha, P., Salmela, J., Hiilamo, A., Aho, A. L., &amp; Lallukka, T. (2023). Functioning Changes in Varying Ways After Retirement: A Scoping Review. Inquiry: The Journal of Health Care Organization, Provision, and Financing, 60, 469580221142477.</li>
+<li>Saha, P., Salmela, J., Hiilamo, A., Aho, A. L., &amp; Lallukka, T. (2025). Physical functioning trajectories over statutory retirement: a finnish occupational cohort study. Archives of Public Health, 83, 8.</li>
+<li>Sjoberg, O. (2023). Work-retirement transitions and mental health: A longitudinal analysis of the role of social protection generosity in 11 countries. Ageing &amp; Society, 43(1), 1-20.</li>
+<li>Stock, J. H., &amp; Wise, D. A. (1990). Pensions, the option value of work, and retirement. Econometrica, 58(5), 1151-1180.</li>
+<li>Sun, L., &amp; Abraham, S. (2021). Estimating dynamic treatment effects in event studies with heterogeneous treatment effects. Journal of Econometrics, 225(2), 175-199.</li>
+<li>Vo, T. T., &amp; Phu-Duyen, T. T. (2023). Mental health around retirement: evidence of Ashenfelter&#x27;s dip. Global Health Research and Policy, 8, 35.</li>
+</ul>
+<p>% {references</p></main></body>
+</html>

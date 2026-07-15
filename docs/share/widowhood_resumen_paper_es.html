@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Resumen del paper: viudedad, salud y condiciones materiales</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #1f1f1f;
+      margin: 38px;
+      line-height: 1.48;
+      background: #ffffff;
+    }
+    h1 {
+      font-size: 28px;
+      margin: 0 0 6px 0;
+      letter-spacing: 0;
+    }
+    h2 {
+      font-size: 19px;
+      margin-top: 30px;
+      padding-bottom: 5px;
+      border-bottom: 1px solid #d8d8d8;
+    }
+    h3 {
+      font-size: 15px;
+      margin-top: 22px;
+    }
+    p, li {
+      font-size: 14px;
+      max-width: 1050px;
+    }
+    .sub {
+      color: #555;
+      margin-top: 0;
+    }
+    .box {
+      max-width: 1050px;
+      border-left: 4px solid #333;
+      background: #f6f6f6;
+      padding: 12px 15px;
+      margin: 18px 0;
+    }
+    .comment {
+      max-width: 1050px;
+      border-left: 4px solid #777;
+      background: #fbfbfb;
+      padding: 10px 14px;
+      margin: 14px 0;
+      color: #333;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      max-width: 1160px;
+    }
+    figure {
+      margin: 0 0 18px 0;
+    }
+    img {
+      width: 100%;
+      border: 1px solid #d6d6d6;
+      background: white;
+    }
+    figcaption {
+      font-size: 12px;
+      color: #555;
+      margin-top: 5px;
+    }
+    table {
+      border-collapse: collapse;
+      font-size: 12px;
+      margin: 12px 0 22px 0;
+      max-width: 1120px;
+    }
+    th, td {
+      border: 1px solid #d8d8d8;
+      padding: 6px 8px;
+      text-align: right;
+      vertical-align: top;
+    }
+    th {
+      background: #f0f0f0;
+      font-weight: 700;
+    }
+    td:first-child, th:first-child,
+    td:nth-child(2), th:nth-child(2),
+    td:last-child, th:last-child {
+      text-align: left;
+    }
+    .ok { color: #145a32; font-weight: 700; }
+    .mid { color: #7d4f00; font-weight: 700; }
+    .weak { color: #7b241c; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <h1>Viudedad, salud y condiciones materiales en la vejez</h1>
+  <p class="sub">Resumen comentado de resultados para un paper con SHARE. Especificación preferida: ventana de evento [-3,+3], efectos fijos de individuo, efectos fijos de año, control cuadrático de edad centrado y errores estándar agrupados por persona. El periodo de referencia es el año -1 antes de la muerte de la pareja.</p>
+
+  <div class="box">
+    <strong>Resumen ejecutivo.</strong>
+    La evidencia apunta a un deterioro inmediato y sustantivo en salud mental y calidad de vida tras la viudedad. El resultado más limpio es CASP: cae de forma fuerte en el año de la muerte de la pareja y pasa los diagnósticos de pre-tendencia en la ventana preferida. EURO-D también aumenta de forma clara y persistente, aunque con pre-tendencias problemáticas. En la dimensión material, el ingreso del hogar cae, tanto bruto como equivalizado, pero también con pre-tendencias, por lo que conviene interpretarlo con cautela. No hay evidencia de deterioro funcional inmediato en ADL/IADL.
+  </div>
+
+  <h2>1. Pregunta y contribución</h2>
+  <p>El paper estudia cómo la transición a la viudedad afecta a la salud mental, la calidad de vida, la salud física, la situación funcional y los recursos materiales de las personas mayores en Europa. La ventaja empírica es que SHARE permite construir el evento de viudedad enlazando al entrevistado con la pareja mediante <code>mergeidp</code> y recuperando la fecha de fallecimiento de la pareja.</p>
+  <p>La contribución no debe venderse solo como "la viudedad afecta a la salud mental", porque esa idea ya existe en la literatura. La contribución más fuerte es mostrar simultáneamente cuatro dimensiones: bienestar mental, calidad de vida, salud física general, y condiciones materiales, junto con heterogeneidad por sexo, hijos cercanos, edad al enviudar y régimen de bienestar.</p>
+
+  <h2>2. Diseño empírico</h2>
+  <p>La especificación principal compara la trayectoria de los individuos alrededor de la muerte de la pareja:</p>
+  <p><code>Y_it = alpha_i + gamma_t + sum_k beta_k 1[event_time = k] + f(age_it) + error_it</code></p>
+  <p>El modelo usa efectos fijos de individuo y de año. La ventana preferida es [-3,+3] porque reduce problemas de composición y anticipación respecto a ventanas más amplias. Se estiman variantes con efectos fijos país-año, referencia alternativa en -2, heterogeneidad por sexo, hijos cercanos, régimen de bienestar y edad al enviudar.</p>
+
+  <div class="comment">
+    <strong>Comentario metodológico.</strong>
+    Este diseño es adecuado como paquete inicial de paper aplicado. Para una revista Q1 exigente, el siguiente paso técnico debería ser implementar un estimador moderno de event-study para tratamientos escalonados, por ejemplo Sun-Abraham, Callaway-Sant'Anna, Borusyak-Jaravel-Spiess o un stacked DiD. El TWFE actual es útil y transparente, pero no debería ser la única especificación final.
+  </div>
+
+  <h2>3. Resultados principales</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Outcome</th>
+        <th>Evento 0</th>
+        <th>Evento +1</th>
+        <th>Pretrend p</th>
+        <th>Lectura</th>
+        <th>Robustez</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>EURO-D</td>
+        <td>+0.490 (EE 0.059; t 8.29)</td>
+        <td>+0.871 (EE 0.075; t 11.59)</td>
+        <td>&lt;0.001</td>
+        <td>Aumentan los síntomas depresivos en el año de viudedad y el año posterior.</td>
+        <td><span class="mid">Media-alta</span>: efecto fuerte y estable, pero con pre-tendencias.</td>
+      </tr>
+      <tr>
+        <td>CASP</td>
+        <td>-0.787 (EE 0.106; t -7.45)</td>
+        <td>-0.023 (EE 0.150; t -0.15)</td>
+        <td>0.436</td>
+        <td>Cae claramente la calidad de vida en el año de la muerte de la pareja.</td>
+        <td><span class="ok">Alta</span>: mejor resultado principal por magnitud y pre-tendencias limpias.</td>
+      </tr>
+      <tr>
+        <td>Salud autopercibida</td>
+        <td>+0.012 (EE 0.016; t 0.78)</td>
+        <td>+0.015 (EE 0.023; t 0.68)</td>
+        <td>0.473</td>
+        <td>En la ventana [-3,+3] el efecto medio no es claro. En ventanas [-4,+4] y [-5,+5] sí aparecía deterioro moderado.</td>
+        <td><span class="mid">Media</span>: pre-tendencias limpias, pero sensible a la ventana.</td>
+      </tr>
+      <tr>
+        <td>Ingreso equivalizado del hogar</td>
+        <td>-0.144 (EE 0.057; t -2.52)</td>
+        <td>-0.224 (EE 0.066; t -3.40)</td>
+        <td>&lt;0.001</td>
+        <td>Cae el ingreso equivalizado tras la viudedad.</td>
+        <td><span class="mid">Media</span>: efecto estable, pero pre-tendencias problemáticas.</td>
+      </tr>
+      <tr>
+        <td>Ingreso bruto del hogar</td>
+        <td>-0.093 (EE 0.059; t -1.57)</td>
+        <td>-0.341 (EE 0.067; t -5.07)</td>
+        <td>&lt;0.001</td>
+        <td>La caída no es solo una consecuencia de equivalizar por tamaño del hogar.</td>
+        <td><span class="mid">Media</span>: útil como dimensión material, pero no completamente limpia.</td>
+      </tr>
+      <tr>
+        <td>ADL</td>
+        <td>+0.009 (EE 0.018; t 0.49)</td>
+        <td>-0.037 (EE 0.025; t -1.47)</td>
+        <td>0.225</td>
+        <td>No hay evidencia de deterioro funcional inmediato.</td>
+        <td><span class="ok">Alta como nulo</span>: coeficientes pequeños y pre-tendencias aceptables.</td>
+      </tr>
+      <tr>
+        <td>IADL</td>
+        <td>+0.012 (EE 0.028; t 0.44)</td>
+        <td>-0.012 (EE 0.039; t -0.31)</td>
+        <td>0.188</td>
+        <td>No hay evidencia de deterioro funcional instrumental inmediato.</td>
+        <td><span class="ok">Alta como nulo</span>: consistente con ADL.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="comment">
+    <strong>Comentario de interpretación.</strong>
+    La historia empírica más defendible es que la viudedad genera un shock inmediato de bienestar mental y calidad de vida, acompañado por una caída de recursos del hogar. No parece haber un deterioro funcional inmediato en ADL/IADL. Esto permite distinguir entre consecuencias psicológicas/materiales de corto plazo y consecuencias físicas funcionales más lentas o inexistentes.
+  </div>
+
+  <h2>4. Figuras event-study principales</h2>
+  <div class="grid">
+    <figure>
+      <img src="figures/figure_widowhood_q1_eurod.svg" alt="Event study EURO-D">
+      <figcaption>EURO-D: aumento fuerte tras la viudedad, aunque con pre-tendencias.</figcaption>
+    </figure>
+    <figure>
+      <img src="figures/figure_widowhood_q1_casp.svg" alt="Event study CASP">
+      <figcaption>CASP: caída clara en el año de viudedad; resultado más limpio.</figcaption>
+    </figure>
+    <figure>
+      <img src="figures/figure_widowhood_q1_log_equiv_household_income.svg" alt="Event study ingreso equivalizado">
+      <figcaption>Ingreso equivalizado: caída material tras la viudedad, con cautela por pre-tendencias.</figcaption>
+    </figure>
+    <figure>
+      <img src="figures/figure_widowhood_q1_sphus.svg" alt="Event study salud autopercibida">
+      <figcaption>Salud autopercibida: evidencia más sensible a la ventana.</figcaption>
+    </figure>
+    <figure>
+      <img src="figures/figure_widowhood_q1_adl.svg" alt="Event study ADL">
+      <figcaption>ADL: sin deterioro funcional inmediato.</figcaption>
+    </figure>
+    <figure>
+      <img src="figures/figure_widowhood_q1_iadl.svg" alt="Event study IADL">
+      <figcaption>IADL: resultado nulo, coherente con ADL.</figcaption>
+    </figure>
+  </div>
+
+  <h2>5. Robustez y checks</h2>
+  <h3>5.1 Efectos fijos país-año</h3>
+  <p>Al añadir efectos fijos país-año, los resultados principales apenas cambian: EURO-D en evento 0 pasa de +0.490 a +0.472; CASP de -0.787 a -0.769; ingreso equivalizado de -0.144 a -0.107. Esto sugiere que la historia no está completamente explicada por shocks agregados específicos de país y año.</p>
+
+  <h3>5.2 Anticipación: referencia alternativa en -2</h3>
+  <p>Usar el año -2 como referencia reduce la preocupación de que el año -1 esté contaminado por enfermedad terminal o cuidados previos a la muerte. CASP sigue siendo fuerte: -0.877 en evento 0. EURO-D sigue positivo: +0.312 en evento 0 y +0.653 en +1. El ingreso equivalizado ya no cae en evento 0, pero cae en +1 (-0.249). Esto indica que la interpretación material debe ser más cautelosa.</p>
+
+  <h3>5.3 Ingreso bruto versus ingreso equivalizado</h3>
+  <p>La caída aparece tanto en el ingreso equivalizado como en el ingreso bruto del hogar. En la especificación preferida, el ingreso equivalizado cae -0.144 en evento 0 y -0.224 en +1; el ingreso bruto cae -0.093 en evento 0 y -0.341 en +1. Por tanto, el resultado no depende exclusivamente de la corrección por tamaño del hogar.</p>
+
+  <h3>5.4 Heterogeneidad por sexo</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Grupo</th>
+        <th>EURO-D evento 0</th>
+        <th>CASP evento 0</th>
+        <th>Ingreso equivalizado evento 0</th>
+        <th>Comentario</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Mujeres</td>
+        <td>+0.493 (EE 0.069)</td>
+        <td>-0.833 (EE 0.123)</td>
+        <td>-0.184 (EE 0.066)</td>
+        <td>Shock mental y material claro.</td>
+      </tr>
+      <tr>
+        <td>Hombres</td>
+        <td>+0.475 (EE 0.112)</td>
+        <td>-0.664 (EE 0.206)</td>
+        <td>-0.029 (EE 0.115)</td>
+        <td>Shock mental claro; caída material menos evidente en evento 0.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>La heterogeneidad por sexo refuerza una lectura importante para el paper: la viudedad afecta mentalmente a hombres y mujeres, pero la dimensión económica parece concentrarse más en mujeres.</p>
+
+  <h3>5.5 Mecanismo: controlar por ingreso</h3>
+  <p>Al añadir ingreso equivalizado como control, EURO-D apenas se atenúa: de +0.490 a +0.475 en evento 0. CASP prácticamente no cambia: de -0.787 a -0.788. Esto sugiere que la caída de bienestar mental no se explica mecánicamente por la caída de ingreso. La interpretación correcta es descriptiva, no una mediación causal cerrada.</p>
+
+  <h2>6. Valoración de robustez por resultado</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Resultado</th>
+        <th>Valoración</th>
+        <th>Por qué</th>
+        <th>Uso recomendado en el paper</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>CASP</td>
+        <td><span class="ok">Muy robusto</span></td>
+        <td>Coeficiente grande, estable, pasa pre-tendencias en [-3,+3] y sobrevive a FE país-año y referencia -2.</td>
+        <td>Outcome principal.</td>
+      </tr>
+      <tr>
+        <td>EURO-D</td>
+        <td><span class="mid">Fuerte pero con cautela</span></td>
+        <td>Efecto muy grande y estable, pero pre-tendencias significativas.</td>
+        <td>Outcome principal, con discusión explícita de anticipación/pre-trends.</td>
+      </tr>
+      <tr>
+        <td>Ingreso del hogar</td>
+        <td><span class="mid">Prometedor pero no limpio</span></td>
+        <td>Cae en bruto y equivalizado, pero hay pre-tendencias y sensibilidad al cambio de referencia.</td>
+        <td>Mecanismo/material correlate, no headline causal aislado.</td>
+      </tr>
+      <tr>
+        <td>Salud autopercibida</td>
+        <td><span class="mid">Secundario</span></td>
+        <td>Pre-tendencias limpias, pero el efecto depende de la ventana.</td>
+        <td>Outcome físico secundario.</td>
+      </tr>
+      <tr>
+        <td>ADL/IADL</td>
+        <td><span class="ok">Nulo robusto</span></td>
+        <td>No se observan cambios inmediatos y los pre-trends son razonables.</td>
+        <td>Resultado nulo importante: no hay deterioro funcional inmediato.</td>
+      </tr>
+      <tr>
+        <td>Soledad</td>
+        <td><span class="weak">Débil</span></td>
+        <td>La especificación limpia la vuelve imprecisa.</td>
+        <td>No usar como resultado central.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>7. Mensaje central del paper</h2>
+  <div class="box">
+    La viudedad en edades avanzadas genera un deterioro inmediato en salud mental y calidad de vida. Este deterioro no se traduce en una pérdida funcional inmediata medida por ADL/IADL, pero sí se acompaña de una reducción de los recursos del hogar, especialmente entre mujeres. La evidencia sugiere que la viudedad es simultáneamente un shock emocional y económico, más que un shock funcional de corto plazo.
+  </div>
+
+  <h2>8. Cómo venderlo para una revista Q1</h2>
+  <p>La mejor estrategia es centrar el paper en tres ideas:</p>
+  <ul>
+    <li><strong>Multidimensionalidad:</strong> la viudedad afecta salud mental, calidad de vida e ingresos, pero no ADL/IADL en el corto plazo.</li>
+    <li><strong>Género:</strong> hombres y mujeres sufren deterioro mental, pero la vulnerabilidad material parece más marcada entre mujeres.</li>
+    <li><strong>Mecanismos:</strong> el ingreso cae, pero no explica completamente el deterioro mental; esto apunta a canales emocionales, sociales y de rol familiar.</li>
+  </ul>
+
+  <div class="comment">
+    <strong>Recomendación final.</strong>
+    Para enviarlo a una Q1, conviene que la especificación final no dependa solo de TWFE. El siguiente paso debería ser implementar un stacked DiD o un estimador moderno de event-study escalonado. Si los efectos de CASP, EURO-D e ingreso sobreviven ahí, el paper tendría una base empírica bastante seria.
+  </div>
+</body>
+</html>

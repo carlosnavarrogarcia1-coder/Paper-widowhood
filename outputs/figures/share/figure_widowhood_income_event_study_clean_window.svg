@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="300" viewBox="0 0 1180 300">
+<rect x="0" y="0" width="1180" height="300" fill="white"/>
+<rect x="70" y="10" width="1100" height="280" fill="white" stroke="#d9d9d9"/>
+<text x="78" y="28" font-size="16" font-family="Arial" font-weight="700">Widowhood and household income</text>
+<text x="78" y="44" font-size="11" font-family="Arial" fill="#555">Clean window -5 to +5; individual FE, year FE, age-squared control; reference bin: -1.</text>
+<line x1="130" y1="143.3" x2="1130" y2="143.3" stroke="#888" stroke-width="1"/>
+<line x1="130" y1="55" x2="130" y2="225" stroke="#999" stroke-width="0.8"/>
+<line x1="130.0" y1="225" x2="130.0" y2="229" stroke="#999" stroke-width="0.8"/>
+<text x="130.0" y="242" font-size="10" text-anchor="middle" font-family="Arial">-5</text>
+<line x1="241.1" y1="225" x2="241.1" y2="229" stroke="#999" stroke-width="0.8"/>
+<text x="241.1" y="242" font-size="10" text-anchor="middle" font-family="Arial">-4</text>
+<line x1="352.2" y1="225" x2="352.2" y2="229" stroke="#999" stroke-width="0.8"/>
+<text x="352.2" y="242" font-size="10" text-anchor="middle" font-family="Arial">-3</text>
+<line x1="463.3" y1="225" x2="463.3" y2="229" stroke="#999" stroke-width="0.8"/>
+<text x="463.3" y="242" font-size="10" text-anchor="middle" font-family="Arial">-2</text>
+<line x1="574.4" y1="225" x2="574.4" y2="229" stroke="#999" stroke-width="0.8"/>
+<text x="574.4" y="242" font-size="10" text-anchor="middle" font-family="Arial">0</text>
+<line x1="685.6" y1="225" x2="685.6" y2="229" stroke="#999" stroke-width="0.8"/>
+<text x="685.6" y="242" font-size="10" text-anchor="middle" font-family="Arial">1</text>
+<line x1="796.7" y1="225" x2="796.7" y2="229" stroke="#999" stroke-width="0.8"/>
+<text x="796.7" y="242" font-size="10" text-anchor="middle" font-family="Arial">2</text>
+<line x1="907.8" y1="225" x2="907.8" y2="229" stroke="#999" stroke-width="0.8"/>
+<text x="907.8" y="242" font-size="10" text-anchor="middle" font-family="Arial">3</text>
+<line x1="1018.9" y1="225" x2="1018.9" y2="229" stroke="#999" stroke-width="0.8"/>
+<text x="1018.9" y="242" font-size="10" text-anchor="middle" font-family="Arial">4</text>
+<line x1="1130.0" y1="225" x2="1130.0" y2="229" stroke="#999" stroke-width="0.8"/>
+<text x="1130.0" y="242" font-size="10" text-anchor="middle" font-family="Arial">5</text>
+<line x1="130.0" y1="173.7" x2="130.0" y2="56.8" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="130.0" cy="115.3" r="3.8" fill="#1f5aa6"/>
+<line x1="241.1" y1="157.1" x2="241.1" y2="63.6" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="241.1" cy="110.4" r="3.8" fill="#1f5aa6"/>
+<line x1="352.2" y1="158.9" x2="352.2" y2="86.7" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="352.2" cy="122.8" r="3.8" fill="#1f5aa6"/>
+<line x1="463.3" y1="151.7" x2="463.3" y2="102.8" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="463.3" cy="127.2" r="3.8" fill="#1f5aa6"/>
+<line x1="574.4" y1="152.4" x2="574.4" y2="145.0" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="574.4" cy="148.7" r="3.8" fill="#1f5aa6"/>
+<line x1="685.6" y1="164.2" x2="685.6" y2="141.4" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="685.6" cy="152.8" r="3.8" fill="#1f5aa6"/>
+<line x1="796.7" y1="183.3" x2="796.7" y2="139.6" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="796.7" cy="161.4" r="3.8" fill="#1f5aa6"/>
+<line x1="907.8" y1="191.4" x2="907.8" y2="124.6" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="907.8" cy="158.0" r="3.8" fill="#1f5aa6"/>
+<line x1="1018.9" y1="214.3" x2="1018.9" y2="125.1" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="1018.9" cy="169.7" r="3.8" fill="#1f5aa6"/>
+<line x1="1130.0" y1="223.2" x2="1130.0" y2="109.6" stroke="#1f5aa6" stroke-width="1.4"/>
+<circle cx="1130.0" cy="166.4" r="3.8" fill="#1f5aa6"/>
+<line x1="130.0" y1="115.3" x2="241.1" y2="110.4" stroke="#1f5aa6" stroke-width="0.9" opacity="0.75"/>
+<line x1="241.1" y1="110.4" x2="352.2" y2="122.8" stroke="#1f5aa6" stroke-width="0.9" opacity="0.75"/>
+<line x1="352.2" y1="122.8" x2="463.3" y2="127.2" stroke="#1f5aa6" stroke-width="0.9" opacity="0.75"/>
+<line x1="463.3" y1="127.2" x2="574.4" y2="148.7" stroke="#1f5aa6" stroke-width="0.9" opacity="0.75"/>
+<line x1="574.4" y1="148.7" x2="685.6" y2="152.8" stroke="#1f5aa6" stroke-width="0.9" opacity="0.75"/>
+<line x1="685.6" y1="152.8" x2="796.7" y2="161.4" stroke="#1f5aa6" stroke-width="0.9" opacity="0.75"/>
+<line x1="796.7" y1="161.4" x2="907.8" y2="158.0" stroke="#1f5aa6" stroke-width="0.9" opacity="0.75"/>
+<line x1="907.8" y1="158.0" x2="1018.9" y2="169.7" stroke="#1f5aa6" stroke-width="0.9" opacity="0.75"/>
+<line x1="1018.9" y1="169.7" x2="1130.0" y2="166.4" stroke="#1f5aa6" stroke-width="0.9" opacity="0.75"/>
+<text x="1140" y="264" text-anchor="end" font-size="11" font-family="Arial" fill="#555">Reference bin: -1</text>
+</svg>

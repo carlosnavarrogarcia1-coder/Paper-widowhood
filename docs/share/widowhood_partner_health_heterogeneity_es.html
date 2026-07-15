@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Viudedad: salud previa del conyuge fallecido</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;margin:38px;line-height:1.45;color:#1f1f1f}
+h1{font-size:27px} h2{font-size:19px;margin-top:30px;border-bottom:1px solid #ddd;padding-bottom:4px}
+table{border-collapse:collapse;font-size:12px;margin:12px 0 24px;max-width:1150px} th,td{border:1px solid #ddd;padding:5px 7px;text-align:right} th{background:#f2f2f2} td:first-child,th:first-child,td:nth-child(2),th:nth-child(2){text-align:left}
+.box{background:#f7f7f7;border-left:4px solid #333;padding:12px 14px;max-width:1050px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:1150px} img{width:100%;border:1px solid #ddd} figure{margin:0 0 18px} figcaption{font-size:12px;color:#555}
+</style></head><body>
+<h1>Heterogeneidad por salud previa del conyuge fallecido</h1>
+<div class="box">La muerte se clasifica como anticipable cuando la ultima entrevista disponible del conyuge antes de morir, dentro de los cinco anos previos, muestra mala salud autopercibida, ADL/IADL, EURO-D alto o uso de cuidados. Si hay medicion reciente sin esos indicadores, se clasifica como menos anticipable. Casos sin medicion reciente quedan fuera de esta comparacion.</div>
+<h2>Composicion</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>partner_death_anticipability_group</th>
+      <th>persons</th>
+      <th>ever_widowed_persons</th>
+      <th>median_partner_last_health_gap_years</th>
+      <th>mean_partner_predeath_health_score</th>
+      <th>share_poor_sphus</th>
+      <th>share_adl_limited</th>
+      <th>share_iadl_limited</th>
+      <th>share_high_eurod</th>
+      <th>share_uses_care</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>anticipable_health_decline</td>
+      <td>9200</td>
+      <td>9200</td>
+      <td>2.000</td>
+      <td>2.428</td>
+      <td>0.880</td>
+      <td>0.413</td>
+      <td>0.569</td>
+      <td>0.359</td>
+      <td>0.207</td>
+    </tr>
+    <tr>
+      <td>less_anticipable</td>
+      <td>2353</td>
+      <td>2353</td>
+      <td>2.000</td>
+      <td>0.000</td>
+      <td>0.000</td>
+      <td>0.000</td>
+      <td>0.000</td>
+      <td>0.000</td>
+      <td>0.000</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>147307</td>
+      <td>1611</td>
+      <td>7.000</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+<h2>Resultados principales: Sun-Abraham, t=0 y t=+1</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>group_value</th>
+      <th>outcome</th>
+      <th>event_time</th>
+      <th>coef</th>
+      <th>se_cluster_person</th>
+      <th>t_stat</th>
+      <th>pretrend_p</th>
+      <th>n_treated_group</th>
+      <th>n_persons</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Anticipable por salud previa</td>
+      <td>Limitaciones ADL</td>
+      <td>0</td>
+      <td>0.017</td>
+      <td>0.033</td>
+      <td>0.534</td>
+      <td>0.804</td>
+      <td>9200</td>
+      <td>152029</td>
+    </tr>
+    <tr>
+      <td>Anticipable por salud previa</td>
+      <td>Limitaciones ADL</td>
+      <td>1</td>
+      <td>0.081</td>
+      <td>0.026</td>
+      <td>3.059</td>
+      <td>0.804</td>
+      <td>9200</td>
+      <td>152029</td>
+    </tr>
+    <tr>
+      <td>Anticipable por salud previa</td>
+      <td>CASP-12</td>
+      <td>0</td>
+      <td>-1.159</td>
+      <td>0.166</td>
+      <td>-6.971</td>
+      <td>0.000</td>
+      <td>9200</td>
+      <td>144316</td>
+    </tr>
+    <tr>
+      <td>Anticipable por salud previa</td>
+      <td>CASP-12</td>
+      <td>1</td>
+      <td>-0.692</td>
+      <td>0.133</td>
+      <td>-5.202</td>
+      <td>0.000</td>
+      <td>9200</td>
+      <td>144316</td>
+    </tr>
+    <tr>
+      <td>Anticipable por salud previa</td>
+      <td>EURO-D</td>
+      <td>0</td>
+      <td>1.167</td>
+      <td>0.084</td>
+      <td>13.885</td>
+      <td>0.002</td>
+      <td>9200</td>
+      <td>143198</td>
+    </tr>
+    <tr>
+      <td>Anticipable por salud previa</td>
+      <td>EURO-D</td>
+      <td>1</td>
+      <td>1.226</td>
+      <td>0.068</td>
+      <td>18.058</td>
+      <td>0.002</td>
+      <td>9200</td>
+      <td>143198</td>
+    </tr>
+    <tr>
+      <td>Anticipable por salud previa</td>
+      <td>Log renta equivalente</td>
+      <td>0</td>
+      <td>-0.340</td>
+      <td>0.078</td>
+      <td>-4.341</td>
+      <td>0.104</td>
+      <td>9200</td>
+      <td>152658</td>
+    </tr>
+    <tr>
+      <td>Anticipable por salud previa</td>
+      <td>Log renta equivalente</td>
+      <td>1</td>
+      <td>-0.154</td>
+      <td>0.064</td>
+      <td>-2.416</td>
+      <td>0.104</td>
+      <td>9200</td>
+      <td>152658</td>
+    </tr>
+    <tr>
+      <td>Menos anticipable</td>
+      <td>Limitaciones ADL</td>
+      <td>0</td>
+      <td>0.018</td>
+      <td>0.044</td>
+      <td>0.408</td>
+      <td>0.520</td>
+      <td>2353</td>
+      <td>146743</td>
+    </tr>
+    <tr>
+      <td>Menos anticipable</td>
+      <td>Limitaciones ADL</td>
+      <td>1</td>
+      <td>0.007</td>
+      <td>0.039</td>
+      <td>0.181</td>
+      <td>0.520</td>
+      <td>2353</td>
+      <td>146743</td>
+    </tr>
+    <tr>
+      <td>Menos anticipable</td>
+      <td>CASP-12</td>
+      <td>0</td>
+      <td>-1.801</td>
+      <td>0.292</td>
+      <td>-6.171</td>
+      <td>0.010</td>
+      <td>2353</td>
+      <td>139310</td>
+    </tr>
+    <tr>
+      <td>Menos anticipable</td>
+      <td>CASP-12</td>
+      <td>1</td>
+      <td>-1.067</td>
+      <td>0.261</td>
+      <td>-4.090</td>
+      <td>0.010</td>
+      <td>2353</td>
+      <td>139310</td>
+    </tr>
+    <tr>
+      <td>Menos anticipable</td>
+      <td>EURO-D</td>
+      <td>0</td>
+      <td>1.179</td>
+      <td>0.149</td>
+      <td>7.911</td>
+      <td>0.004</td>
+      <td>2353</td>
+      <td>138107</td>
+    </tr>
+    <tr>
+      <td>Menos anticipable</td>
+      <td>EURO-D</td>
+      <td>1</td>
+      <td>1.776</td>
+      <td>0.126</td>
+      <td>14.053</td>
+      <td>0.004</td>
+      <td>2353</td>
+      <td>138107</td>
+    </tr>
+    <tr>
+      <td>Menos anticipable</td>
+      <td>Log renta equivalente</td>
+      <td>0</td>
+      <td>-0.209</td>
+      <td>0.146</td>
+      <td>-1.434</td>
+      <td>0.614</td>
+      <td>2353</td>
+      <td>147362</td>
+    </tr>
+    <tr>
+      <td>Menos anticipable</td>
+      <td>Log renta equivalente</td>
+      <td>1</td>
+      <td>-0.426</td>
+      <td>0.125</td>
+      <td>-3.419</td>
+      <td>0.614</td>
+      <td>2353</td>
+      <td>147362</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Diagnostico auxiliar dentro de viudos/as: t=-1, t=0 y t=+1</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>group_value</th>
+      <th>outcome</th>
+      <th>event_time</th>
+      <th>coef</th>
+      <th>se_cluster_person</th>
+      <th>t_stat</th>
+      <th>pretrend_p</th>
+      <th>n_treated_group</th>
+      <th>n_persons</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Anticipable por salud previa</td>
+      <td>Limitaciones ADL</td>
+      <td>-1</td>
+      <td>0.021</td>
+      <td>0.141</td>
+      <td>0.148</td>
+      <td>0.139</td>
+      <td>8818</td>
+      <td>8127</td>
+    </tr>
+    <tr>
+      <td>Anticipable por salud previa</td>
+      <td>Limitaciones ADL</td>
+      <td>0</td>
+      <td>0.011</td>
+      <td>0.034</td>
+      <td>0.314</td>
+      <td>0.139</td>
+      <td>8818</td>
+      <td>8127</td>
+    </tr>
+    <tr>
+      <td>Anticipable por salud previa</td>
+      <td>Limitaciones ADL</td>
+      <td>1</td>
+      <td>0.014</td>
+      <td>0.095</td>
+      <td>0.151</td>
+      <td>0.139</td>
+      <td>8818</td>
+      <td>8127</td>
+    </tr>
+    <tr>
+      <td>Anticipable por salud previa</td>
+      <td>CASP-12</td>
+      <td>-1</td>
+      <td>-0.452</td>
+      <td>0.789</td>
+      <td>-0.573</td>
+      <td>0.002</td>
+      <td>8818</td>
+      <td>7620</td>
+    </tr>
+    <tr>
+      <td>Anticipable por salud previa</td>
+      <td>CASP-12</td>
+      <td>0</td>
+      <td>-0.872</td>
+      <td>0.182</td>
+      <td>-4.782</td>
+      <td>0.002</td>
+      <td>8818</td>
+      <td>7620</td>
+    </tr>
+    <tr>
+      <td>Anticipable por salud previa</td>
+      <td>CASP-12</td>
+      <td>1</td>
+      <td>-0.294</td>
+      <td>0.532</td>
+      <td>-0.552</td>
+      <td>0.002</td>
+      <td>8818</td>
+      <td>7620</td>
+    </tr>
+    <tr>
+      <td>Anticipable por salud previa</td>
+      <td>EURO-D</td>
+      <td>-1</td>
+      <td>-0.055</td>
+      <td>0.227</td>
+      <td>-0.240</td>
+      <td>0.726</td>
+      <td>8818</td>
+      <td>7522</td>
+    </tr>
+    <tr>
+      <td>Anticipable por salud previa</td>
+      <td>EURO-D</td>
+      <td>0</td>
+      <td>0.595</td>
+      <td>0.081</td>
+      <td>7.340</td>
+      <td>0.726</td>
+      <td>8818</td>
+      <td>7522</td>
+    </tr>
+    <tr>
+      <td>Anticipable por salud previa</td>
+      <td>EURO-D</td>
+      <td>1</td>
+      <td>0.930</td>
+      <td>0.161</td>
+      <td>5.783</td>
+      <td>0.726</td>
+      <td>8818</td>
+      <td>7522</td>
+    </tr>
+    <tr>
+      <td>Anticipable por salud previa</td>
+      <td>Log renta equivalente</td>
+      <td>-1</td>
+      <td>0.213</td>
+      <td>0.253</td>
+      <td>0.840</td>
+      <td>0.228</td>
+      <td>8818</td>
+      <td>8145</td>
+    </tr>
+    <tr>
+      <td>Anticipable por salud previa</td>
+      <td>Log renta equivalente</td>
+      <td>0</td>
+      <td>-0.108</td>
+      <td>0.080</td>
+      <td>-1.346</td>
+      <td>0.228</td>
+      <td>8818</td>
+      <td>8145</td>
+    </tr>
+    <tr>
+      <td>Anticipable por salud previa</td>
+      <td>Log renta equivalente</td>
+      <td>1</td>
+      <td>-0.349</td>
+      <td>0.173</td>
+      <td>-2.024</td>
+      <td>0.228</td>
+      <td>8818</td>
+      <td>8145</td>
+    </tr>
+    <tr>
+      <td>Menos anticipable</td>
+      <td>Limitaciones ADL</td>
+      <td>-1</td>
+      <td>-0.041</td>
+      <td>0.162</td>
+      <td>-0.252</td>
+      <td>0.028</td>
+      <td>2279</td>
+      <td>2147</td>
+    </tr>
+    <tr>
+      <td>Menos anticipable</td>
+      <td>Limitaciones ADL</td>
+      <td>0</td>
+      <td>0.100</td>
+      <td>0.043</td>
+      <td>2.319</td>
+      <td>0.028</td>
+      <td>2279</td>
+      <td>2147</td>
+    </tr>
+    <tr>
+      <td>Menos anticipable</td>
+      <td>Limitaciones ADL</td>
+      <td>1</td>
+      <td>0.008</td>
+      <td>0.110</td>
+      <td>0.072</td>
+      <td>0.028</td>
+      <td>2279</td>
+      <td>2147</td>
+    </tr>
+    <tr>
+      <td>Menos anticipable</td>
+      <td>CASP-12</td>
+      <td>-1</td>
+      <td>0.860</td>
+      <td>1.027</td>
+      <td>0.838</td>
+      <td>0.002</td>
+      <td>2279</td>
+      <td>2068</td>
+    </tr>
+    <tr>
+      <td>Menos anticipable</td>
+      <td>CASP-12</td>
+      <td>0</td>
+      <td>-1.379</td>
+      <td>0.293</td>
+      <td>-4.700</td>
+      <td>0.002</td>
+      <td>2279</td>
+      <td>2068</td>
+    </tr>
+    <tr>
+      <td>Menos anticipable</td>
+      <td>CASP-12</td>
+      <td>1</td>
+      <td>-0.616</td>
+      <td>0.713</td>
+      <td>-0.864</td>
+      <td>0.002</td>
+      <td>2279</td>
+      <td>2068</td>
+    </tr>
+    <tr>
+      <td>Menos anticipable</td>
+      <td>EURO-D</td>
+      <td>-1</td>
+      <td>-0.614</td>
+      <td>0.350</td>
+      <td>-1.753</td>
+      <td>0.000</td>
+      <td>2279</td>
+      <td>2047</td>
+    </tr>
+    <tr>
+      <td>Menos anticipable</td>
+      <td>EURO-D</td>
+      <td>0</td>
+      <td>0.573</td>
+      <td>0.131</td>
+      <td>4.361</td>
+      <td>0.000</td>
+      <td>2279</td>
+      <td>2047</td>
+    </tr>
+    <tr>
+      <td>Menos anticipable</td>
+      <td>EURO-D</td>
+      <td>1</td>
+      <td>1.292</td>
+      <td>0.251</td>
+      <td>5.157</td>
+      <td>0.000</td>
+      <td>2279</td>
+      <td>2047</td>
+    </tr>
+    <tr>
+      <td>Menos anticipable</td>
+      <td>Log renta equivalente</td>
+      <td>-1</td>
+      <td>0.339</td>
+      <td>0.390</td>
+      <td>0.870</td>
+      <td>0.552</td>
+      <td>2279</td>
+      <td>2153</td>
+    </tr>
+    <tr>
+      <td>Menos anticipable</td>
+      <td>Log renta equivalente</td>
+      <td>0</td>
+      <td>-0.084</td>
+      <td>0.145</td>
+      <td>-0.579</td>
+      <td>0.552</td>
+      <td>2279</td>
+      <td>2153</td>
+    </tr>
+    <tr>
+      <td>Menos anticipable</td>
+      <td>Log renta equivalente</td>
+      <td>1</td>
+      <td>-0.442</td>
+      <td>0.267</td>
+      <td>-1.656</td>
+      <td>0.552</td>
+      <td>2279</td>
+      <td>2153</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Figuras</h2><div class="grid"><figure><img src="figures/figure_widowhood_partner_health_sa_eurod_less_anticipable.svg"><figcaption>EURO-D, Menos anticipable.</figcaption></figure><figure><img src="figures/figure_widowhood_partner_health_sa_eurod_anticipable_health_decline.svg"><figcaption>EURO-D, Anticipable por salud previa.</figcaption></figure><figure><img src="figures/figure_widowhood_partner_health_sa_log_equiv_household_income_less_anticipable.svg"><figcaption>Log renta equivalente, Menos anticipable.</figcaption></figure><figure><img src="figures/figure_widowhood_partner_health_sa_log_equiv_household_income_anticipable_health_decline.svg"><figcaption>Log renta equivalente, Anticipable por salud previa.</figcaption></figure><figure><img src="figures/figure_widowhood_partner_health_sa_adl_less_anticipable.svg"><figcaption>Limitaciones ADL, Menos anticipable.</figcaption></figure><figure><img src="figures/figure_widowhood_partner_health_sa_adl_anticipable_health_decline.svg"><figcaption>Limitaciones ADL, Anticipable por salud previa.</figcaption></figure><figure><img src="figures/figure_widowhood_partner_health_sa_casp_less_anticipable.svg"><figcaption>CASP-12, Menos anticipable.</figcaption></figure><figure><img src="figures/figure_widowhood_partner_health_sa_casp_anticipable_health_decline.svg"><figcaption>CASP-12, Anticipable por salud previa.</figcaption></figure></div>
+</body></html>

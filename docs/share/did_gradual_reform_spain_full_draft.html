@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borrador - Reforma gradual de pensiones y salud en España</title>
+<style>
+  :root {
+    color: #1f2933;
+    background: #f6f7f9;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.55;
+  }
+  body { margin: 0; }
+  main {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 48px 28px 72px;
+    background: #fff;
+    min-height: 100vh;
+  }
+  h1 { font-size: 2.05rem; line-height: 1.2; margin: 0 0 10px; color: #111827; }
+  .subtitle { color: #56616d; margin: 0 0 20px; font-size: 1.02rem; }
+  h2 { font-size: 1.4rem; margin: 34px 0 12px; color: #111827; border-top: 1px solid #e5e7eb; padding-top: 22px; }
+  h3 { font-size: 1.08rem; margin: 22px 0 8px; color: #111827; }
+  p { margin: 0 0 14px; }
+  ul, ol { margin: 0 0 16px 24px; padding: 0; }
+  li { margin: 4px 0; }
+  .callout {
+    background: #f3f7fb;
+    border-left: 4px solid #4f7fa8;
+    padding: 12px 16px;
+    margin: 16px 0 20px;
+  }
+  .figure {
+    margin: 18px 0 26px;
+    padding: 14px;
+    border: 1px solid #e2e8f0;
+    background: #fbfcfd;
+  }
+  .figure img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .figure figcaption {
+    margin-top: 10px;
+    color: #4b5563;
+    font-size: 0.93rem;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 24px;
+    font-size: 0.94rem;
+  }
+  th, td {
+    border: 1px solid #d7dde3;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th { background: #edf1f5; font-weight: 600; }
+  tr:nth-child(even) td { background: #fafbfc; }
+  code {
+    font-family: Consolas, "Courier New", monospace;
+    background: #eef2f5;
+    padding: 1px 4px;
+    border-radius: 4px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
+  .small {
+    font-size: 0.92rem;
+    color: #4b5563;
+  }
+  @media (max-width: 900px) {
+    .grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>¿Cómo afecta el aumento gradual de la edad legal de jubilación a la salud en España?</h1>
+  <p class="subtitle">Borrador de trabajo. Diseño principal: retraso institucional de la jubilación, panel FE, event studies por bins de exposición y heterogeneidad por sexo.</p>
+
+  <div class="callout">
+    <p><strong>Idea central.</strong> La reforma española no cambia la jubilación de golpe: retrasa la edad legal mes a mes. Eso altera el horizonte esperado de retiro, la planificación y la transición vital. El papel explota esa intensidad institucional, no una división binaria simple entre “tratados” y “controles”.</p>
+  </div>
+
+  <h2>1. Pregunta e identificación</h2>
+  <p>La pregunta es si la subida gradual de la edad legal de jubilación altera el retiro, las expectativas de retiro y el bienestar mental. El tratamiento no es jubilarse o no jubilarse. El tratamiento es la <em>exposición al retraso legal</em>, medida como <code>reform_delay_years</code>.</p>
+  <p>La especificación principal es un panel con efectos fijos y tratamiento continuo:</p>
+  <div class="callout"><p><code>Y_it = α + β·reform_delay_years_it + FE_edad + FE_ola + FE_cohorte + ε_it</code></p></div>
+  <p>En la muestra conjunta se añade <code>FE_pais</code>. Como robustez se usan efectos fijos de edad en meses, tendencias específicas por cohorte y controles predeterminados.</p>
+  
+    <div class="callout">
+      <p><strong>Aclaración de estimandos.</strong> El primer stage <code>eligibility → retired</code> no es el mismo objeto que la especificación de exposición continua <code>reform_delay_years</code>. El primero valida que la edad legal mueva el retiro; el segundo estima el efecto medio de una mayor exposición al retraso legal. No deben compararse sus signos como si fueran la misma regresión.</p>
+    </div>
+    
+  <h3>Supuesto identificador</h3>
+  
+    <ul>
+      <li><strong>Supuesto identificador.</strong> Condicional en edad, ola, cohorte y controles predeterminados, la variación residual en el retraso legal no está correlacionada con shocks no observados de salud.</li>
+      <li><strong>Qué protege el diseño.</strong> La reforma viene dada por calendario institucional; no la elige el individuo.</li>
+      <li><strong>Qué sigue siendo vulnerable.</strong> Anticipación, composición por cohortes y tendencias suaves de edad. Por eso la especificación ajustada de EURO-D es la principal, no la base.</li>
+      <li><strong>Qué queda como diagnóstico.</strong> El gráfico binario por exención de carrera larga ayuda a leer trayectorias, pero no es la base causal.</li>
+    </ul>
+    
+
+  <h2>2. Datos y outcomes</h2>
+  <p>La muestra principal es SHARE España. Alemania y Francia sirven como soporte de validez externa. Los outcomes principales son retiro, salud mental, salud funcional y bienestar:</p>
+  <ul>
+    <li><code>retired</code></li>
+    <li><code>eurod</code></li>
+    <li><code>adl</code></li>
+    <li><code>iadl</code></li>
+    <li><code>sphus</code></li>
+    <li><code>casp</code></li>
+    <li><code>loneliness</code></li>
+  </ul>
+
+  <h2>3. Resultados principales</h2>
+  <div class="grid">
+    <div>
+      <h3>España-only: first stage y validación institucional</h3>
+      <table><thead><tr><th>outcome</th><th>n</th><th>coef</th><th>se</th><th>t_stat</th></tr></thead><tbody><tr><td>retired</td><td>7635</td><td>0.234</td><td>0.047</td><td>4.967</td></tr><tr><td>employed</td><td>7635</td><td>-0.026</td><td>0.034</td><td>-0.751</td></tr><tr><td>paid_work_last4w</td><td>4615</td><td>0.129</td><td>0.039</td><td>3.313</td></tr></tbody></table>
+    </div>
+    <div>
+      <h3>Muestra conjunta: exposición continua</h3>
+      <table><thead><tr><th>outcome</th><th>coef</th><th>se</th><th>n</th></tr></thead><tbody><tr><td>retired</td><td>-0.095</td><td>0.009</td><td>23445</td></tr><tr><td>eurod</td><td>0.151</td><td>0.060</td><td>20103</td></tr><tr><td>adl</td><td>0.024</td><td>0.012</td><td>23481</td></tr><tr><td>iadl</td><td>0.047</td><td>0.017</td><td>23481</td></tr><tr><td>sphus</td><td>0.043</td><td>0.026</td><td>23529</td></tr><tr><td>casp</td><td>-0.457</td><td>0.154</td><td>22361</td></tr><tr><td>loneliness</td><td>0.006</td><td>0.035</td><td>15687</td></tr></tbody></table>
+    </div>
+  </div>
+  <p class="small">Lectura: el primer stage muestra que la elegibilidad legal mueve el retiro; la especificación de exposición continua muestra que más retraso legal reduce el retiro y empeora sobre todo <code>eurod</code>. No son el mismo estimando y no deben leerse como si lo fueran.</p>
+
+  <h2>4. Figuras principales</h2>
+  
+    <figure class="figure">
+      <img src="figures/figure_spain_retired_event_study.svg" alt="Event study del retiro en España alrededor de la elegibilidad legal.">
+      <figcaption>Event study del retiro en España alrededor de la elegibilidad legal.</figcaption>
+    </figure>
+    
+  
+    <figure class="figure">
+      <img src="figures/figure_spain_eurod_event_study_adjusted.svg" alt="EURO-D en España: especificación base y ajustada con covariables predeterminadas.">
+      <figcaption>EURO-D en España: especificación base y ajustada con covariables predeterminadas.</figcaption>
+    </figure>
+    
+  
+    <figure class="figure">
+      <img src="figures/figure_spain_monthly_health_event_study_mental.svg" alt="Event study mensual de salud mental en España: EURO-D, CASP y soledad.">
+      <figcaption>Event study mensual de salud mental en España: EURO-D, CASP y soledad.</figcaption>
+    </figure>
+    
+  
+    <figure class="figure">
+      <img src="figures/figure_spain_monthly_health_event_study_functional.svg" alt="Event study mensual de salud funcional en España: ADL, IADL y salud percibida.">
+      <figcaption>Event study mensual de salud funcional en España: ADL, IADL y salud percibida.</figcaption>
+    </figure>
+    
+  
+    <figure class="figure">
+      <img src="figures/figure_did_gradual_reform_exposure_bins_spain.svg" alt="Dosis-respuesta por intensidad de retraso legal en España.">
+      <figcaption>Dosis-respuesta por intensidad de retraso legal en España.</figcaption>
+    </figure>
+    
+
+  <h2>5. Qué muestran los resultados</h2>
+  <ol>
+    <li>La elegibilidad legal mueve el retiro: ese es el primer stage y sirve como validación institucional.</li>
+    <li>La exposición continua al retraso legal reduce el retiro y empeora sobre todo <code>EURO-D</code>.</li>
+    <li>La especificación ajustada de <code>EURO-D</code> es la más creíble: aplana mucho el pre-trend y mantiene la caída post.</li>
+    <li>La salud funcional cambia menos y con más ruido; debe leerse como resultado secundario.</li>
+    <li>El gráfico binario por exención de carrera larga es exploratorio y no sostiene la identificación principal.</li>
+  </ol>
+
+  <h2>6. Robustez</h2>
+  <ul>
+    <li>Controles de edad flexibles: FE de edad y FE de edad en meses.</li>
+    <li>Tendencias específicas por cohorte.</li>
+    <li>Controles predeterminados: sexo, riqueza, educación, historial ocupacional.</li>
+    <li>Comparación España-only vs muestra conjunta.</li>
+    <li>Event study por bins de exposición.</li>
+  </ul>
+  <p>El gráfico de tendencias paralelas con exención por carrera larga queda como diagnóstico exploratorio, no como soporte principal de identificación. La inferencia causal descansa en la especificación ajustada y en la exposición gradual, no en un parallel trends perfecto.</p>
+  
+    <figure class="figure">
+      <img src="figures/figure_spain_parallel_trends_long_career_es.svg" alt="Diagnóstico exploratorio de trayectorias pre-reforma por exención de carrera larga.">
+      <figcaption>Diagnóstico exploratorio de trayectorias pre-reforma por exención de carrera larga.</figcaption>
+    </figure>
+    
+
+  <h3>Balance por exposici?n</h3>
+  <p class="small">Comparaci?n entre personas nunca expuestas al retraso legal y personas alguna vez expuestas. La comparaci?n es descriptiva y usa la primera observaci?n por persona en Espa?a.</p>
+  <table><thead><tr><th>var</th><th>never_exposed_mean</th><th>ever_exposed_mean</th><th>diff</th><th>std_diff</th><th>n</th></tr></thead><tbody><tr><td>female</td><td>0.349</td><td>0.664</td><td>0.316</td><td>0.632</td><td>3282</td></tr><tr><td>age</td><td>60.217</td><td>61.008</td><td>0.792</td><td>0.305</td><td>3282</td></tr><tr><td>years_edu</td><td>9.950</td><td>9.915</td><td>-0.036</td><td>-0.008</td><td>3282</td></tr><tr><td>income</td><td>21814.016</td><td>20724.613</td><td>-1089.402</td><td>-0.042</td><td>3282</td></tr><tr><td>net_worth</td><td>248356.239</td><td>265150.597</td><td>16794.357</td><td>0.038</td><td>3265</td></tr><tr><td>low_education</td><td>0.697</td><td>0.734</td><td>0.037</td><td>0.082</td><td>3282</td></tr><tr><td>low_years_education</td><td>0.495</td><td>0.506</td><td>0.011</td><td>0.022</td><td>3282</td></tr><tr><td>low_wealth</td><td>0.501</td><td>0.500</td><td>-0.000</td><td>-0.001</td><td>3265</td></tr><tr><td>poor_initial_health</td><td>0.750</td><td>0.777</td><td>0.027</td><td>0.064</td><td>3275</td></tr><tr><td>initial_adl_any</td><td>0.045</td><td>0.050</td><td>0.005</td><td>0.023</td><td>3275</td></tr><tr><td>initial_iadl_any</td><td>0.057</td><td>0.099</td><td>0.042</td><td>0.155</td><td>3275</td></tr><tr><td>ever_physical_job</td><td>0.540</td><td>0.514</td><td>-0.025</td><td>-0.051</td><td>965</td></tr><tr><td>manual_pre_jobepisodes</td><td>0.513</td><td>0.446</td><td>-0.067</td><td>-0.134</td><td>2018</td></tr><tr><td>physical_industry_pre</td><td>0.478</td><td>0.339</td><td>-0.139</td><td>-0.281</td><td>2048</td></tr><tr><td>unstable_career_pre</td><td>0.082</td><td>0.125</td><td>0.043</td><td>0.144</td><td>2303</td></tr></tbody></table>
+
+  <h3>Placebos y pretrends</h3>
+  <p class="small">Los placebos desplazan 24 meses el umbral verdadero. Sirven para leer la sensibilidad del resultado al punto de corte; no sustituyen la especificaci?n principal de exposici?n continua.</p>
+  <div class="grid">
+    <div>
+      <h4>Placebos</h4>
+      <table><thead><tr><th>placebo</th><th>outcome</th><th>n</th><th>coef</th><th>se</th><th>t</th></tr></thead><tbody><tr><td>placebo_24m_before_true_eligibility</td><td>retired</td><td>4766</td><td>0.182</td><td>0.046</td><td>3.970</td></tr><tr><td>placebo_24m_before_true_eligibility</td><td>eurod</td><td>3971</td><td>-0.361</td><td>0.304</td><td>-1.191</td></tr><tr><td>placebo_24m_before_true_eligibility</td><td>adl</td><td>4780</td><td>0.034</td><td>0.043</td><td>0.796</td></tr><tr><td>placebo_24m_after_true_eligibility</td><td>retired</td><td>1956</td><td>0.211</td><td>0.052</td><td>4.058</td></tr><tr><td>placebo_24m_after_true_eligibility</td><td>eurod</td><td>1601</td><td>-0.353</td><td>0.288</td><td>-1.222</td></tr><tr><td>placebo_24m_after_true_eligibility</td><td>adl</td><td>1962</td><td>-0.003</td><td>0.031</td><td>-0.109</td></tr></tbody></table>
+    </div>
+    <div>
+      <h4>Pretrends</h4>
+      <table><thead><tr><th>variant</th><th>control_spec</th><th>outcome</th><th>n</th><th>pretrend_wald</th><th>pretrend_p</th></tr></thead><tbody><tr><td>current_long_career_proxy</td><td>age_floor_fe</td><td>retired</td><td>5186</td><td>19.412</td><td>0.000</td></tr><tr><td>current_long_career_proxy</td><td>age_floor_fe</td><td>eurod</td><td>4305</td><td>5.014</td><td>0.082</td></tr><tr><td>current_long_career_proxy</td><td>age_floor_fe</td><td>adl</td><td>5204</td><td>0.095</td><td>0.953</td></tr><tr><td>current_long_career_proxy</td><td>age_month_fe</td><td>retired</td><td>5186</td><td>25.984</td><td>0.000</td></tr><tr><td>current_long_career_proxy</td><td>age_month_fe</td><td>eurod</td><td>4305</td><td>2.517</td><td>0.284</td></tr><tr><td>current_long_career_proxy</td><td>age_month_fe</td><td>adl</td><td>5204</td><td>0.672</td><td>0.714</td></tr><tr><td>ordinary_age_only</td><td>age_floor_fe</td><td>retired</td><td>5096</td><td>0.710</td><td>0.701</td></tr><tr><td>ordinary_age_only</td><td>age_floor_fe</td><td>eurod</td><td>4244</td><td>0.005</td><td>0.998</td></tr><tr><td>ordinary_age_only</td><td>age_floor_fe</td><td>adl</td><td>5114</td><td>0.232</td><td>0.891</td></tr><tr><td>ordinary_age_only</td><td>age_month_fe</td><td>retired</td><td>5096</td><td>0.288</td><td>0.866</td></tr><tr><td>ordinary_age_only</td><td>age_month_fe</td><td>eurod</td><td>4244</td><td>1.534</td><td>0.464</td></tr><tr><td>ordinary_age_only</td><td>age_month_fe</td><td>adl</td><td>5114</td><td>0.357</td><td>0.837</td></tr><tr><td>complete_jobepisodes_only</td><td>age_floor_fe</td><td>retired</td><td>4399</td><td>35.345</td><td>0.000</td></tr><tr><td>complete_jobepisodes_only</td><td>age_floor_fe</td><td>eurod</td><td>3546</td><td>4.710</td><td>0.095</td></tr><tr><td>complete_jobepisodes_only</td><td>age_floor_fe</td><td>adl</td><td>4410</td><td>0.110</td><td>0.947</td></tr><tr><td>complete_jobepisodes_only</td><td>age_month_fe</td><td>retired</td><td>4399</td><td>35.587</td><td>0.000</td></tr><tr><td>complete_jobepisodes_only</td><td>age_month_fe</td><td>eurod</td><td>3546</td><td>3.180</td><td>0.204</td></tr><tr><td>complete_jobepisodes_only</td><td>age_month_fe</td><td>adl</td><td>4410</td><td>0.108</td><td>0.947</td></tr><tr><td>exclude_within_1yr_threshold</td><td>age_floor_fe</td><td>retired</td><td>4202</td><td>33.031</td><td>0.000</td></tr><tr><td>exclude_within_1yr_threshold</td><td>age_floor_fe</td><td>eurod</td><td>3380</td><td>4.468</td><td>0.107</td></tr><tr><td>exclude_within_1yr_threshold</td><td>age_floor_fe</td><td>adl</td><td>4212</td><td>0.352</td><td>0.838</td></tr><tr><td>exclude_within_1yr_threshold</td><td>age_month_fe</td><td>retired</td><td>4202</td><td>36.080</td><td>0.000</td></tr><tr><td>exclude_within_1yr_threshold</td><td>age_month_fe</td><td>eurod</td><td>3380</td><td>3.141</td><td>0.208</td></tr><tr><td>exclude_within_1yr_threshold</td><td>age_month_fe</td><td>adl</td><td>4212</td><td>0.090</td><td>0.956</td></tr></tbody></table>
+    </div>
+  </div>
+
+  <h3>Lectura de las comprobaciones</h3>
+  <p class="small">Estas comprobaciones no destruyen el diseño, pero sí descartan una lectura demasiado fuerte como si hubiera un corte limpio. El balance muestra desbalances moderados en edad y sexo, pero diferencias pequeñas en educación, renta y riqueza. Los placebos confirman que el retiro responde de forma gradual alrededor de la jubilación, lo que es coherente con planificación y no con un umbral sharp. Los pretrends de EURO-D se atenúan de forma clara cuando se añaden controles predeterminados, por lo que la versión ajustada debe llevar el peso principal de la inferencia.</p>
+  <p class="small">Conclusión práctica: el paper se mantiene si se presenta como exposición gradual a la reforma, con EURO-D ajustado como evidencia principal y los resultados funcionales como secundarios. Lo que no se sostiene es una narrativa de discontinuidad perfecta o parallel trends limpios en todas las especificaciones.</p>
+
+  <h3>Heterogeneidad por sexo</h3>
+  <p class="small">La composición por sexo es suficientemente distinta como para tratarla como heterogeneidad sustantiva, no como una nota al pie. En España, la exposición continua al retraso legal se asocia con una caída más fuerte en el retiro entre mujeres, mientras que la señal mental de EURO-D es más clara entre hombres. Esto refuerza la idea de que el mecanismo no es uniforme y que el promedio oculta trayectorias distintas por género. La interpretación más razonable es que la reforma reordena expectativas y márgenes de salida de forma distinta según trayectoria laboral y rol de género.</p>
+  <table><thead><tr><th>group</th><th>outcome</th><th>n</th><th>coef</th><th>se</th><th>t</th></tr></thead><tbody><tr><td>male</td><td>retired</td><td>3630</td><td>-0.061</td><td>0.045</td><td>-1.349</td></tr><tr><td>male</td><td>eurod</td><td>2968</td><td>0.755</td><td>0.266</td><td>2.838</td></tr><tr><td>male</td><td>adl</td><td>3637</td><td>0.177</td><td>0.064</td><td>2.777</td></tr><tr><td>male</td><td>iadl</td><td>3637</td><td>0.450</td><td>0.133</td><td>3.385</td></tr><tr><td>male</td><td>sphus</td><td>3635</td><td>0.317</td><td>0.117</td><td>2.719</td></tr><tr><td>male</td><td>casp</td><td>3423</td><td>-2.304</td><td>0.754</td><td>-3.056</td></tr><tr><td>male</td><td>loneliness</td><td>2328</td><td>0.155</td><td>0.151</td><td>1.026</td></tr><tr><td>female</td><td>retired</td><td>4005</td><td>-0.276</td><td>0.044</td><td>-6.307</td></tr><tr><td>female</td><td>eurod</td><td>3340</td><td>0.392</td><td>0.264</td><td>1.482</td></tr><tr><td>female</td><td>adl</td><td>4021</td><td>0.060</td><td>0.046</td><td>1.289</td></tr><tr><td>female</td><td>iadl</td><td>4021</td><td>0.216</td><td>0.079</td><td>2.720</td></tr><tr><td>female</td><td>sphus</td><td>4025</td><td>0.212</td><td>0.107</td><td>1.977</td></tr><tr><td>female</td><td>casp</td><td>3824</td><td>-1.233</td><td>0.635</td><td>-1.941</td></tr><tr><td>female</td><td>loneliness</td><td>2654</td><td>-0.001</td><td>0.127</td><td>-0.009</td></tr></tbody></table>
+
+  <h2>7. Lectura metodológica</h2>
+  <p>La forma más honesta de leer el diseño es como un estudio observacional de dosis-respuesta con una fuente institucional clara. No es un experimento, pero tampoco una asociación suelta: la reforma cambia exógenamente el horizonte legal de retiro, y esa exposición varía por cohorte y calendario. La lectura más fuerte es institucional: la reforma altera expectativas y planificación del retiro, y eso puede traducirse en bienestar mental antes que en cambios físicos.</p>
+  <p>El mecanismo plausible es psicológico: más retraso legal implica menos control sobre la transición al retiro, más estrés e incertidumbre, y peor salud mental. La parte física no tiene por qué responder con la misma velocidad. Pero el paper debe venderse como un efecto sobre bienestar y expectativas, no como un efecto uniforme sobre salud en general.</p>
+  <h3>Mecanismo</h3>
+  
+    <ol>
+      <li>El retraso legal reduce la salida del mercado laboral.</li>
+      <li>La salud mental puede cambiar antes que la física porque responde a estrés, incertidumbre y control percibido.</li>
+      <li>La salud funcional es más lenta y por eso aquí aparece más débil.</li>
+    </ol>
+    
+
+  <h2>8. Nota técnica</h2>
+  <p class="small">Se probó la traducción a <code>contdid</code> para tratamiento continuo, pero el panel individual español no está balanceado y el paquete no lo acepta en esta forma. Por eso el estimador principal se queda en FE panel continuo + event study por bins.</p>
+
+  <h2>9. Tabla de bins de salud mental</h2>
+  <div class="grid">
+    <div>
+      <h3>EURO-D: base</h3>
+      <table><thead><tr><th>event_bin</th><th>coef</th><th>se</th><th>t_stat</th><th>n</th></tr></thead><tbody><tr><td>[-48,-37]</td><td>1.422</td><td>0.535</td><td>2.660</td><td>4305</td></tr><tr><td>[-36,-25]</td><td>0.810</td><td>0.403</td><td>2.012</td><td>4305</td></tr><tr><td>[-24,-13]</td><td>0.431</td><td>0.295</td><td>1.462</td><td>4305</td></tr><tr><td>[-6,-1]</td><td>-0.223</td><td>0.189</td><td>-1.179</td><td>4305</td></tr><tr><td>0</td><td>-0.758</td><td>0.398</td><td>-1.903</td><td>4305</td></tr><tr><td>[1,6]</td><td>-0.810</td><td>0.334</td><td>-2.428</td><td>4305</td></tr><tr><td>[7,12]</td><td>-0.913</td><td>0.344</td><td>-2.651</td><td>4305</td></tr><tr><td>[13,24]</td><td>-1.425</td><td>0.423</td><td>-3.366</td><td>4305</td></tr><tr><td>[25,36]</td><td>-1.852</td><td>0.514</td><td>-3.603</td><td>4305</td></tr></tbody></table>
+    </div>
+    <div>
+      <h3>EURO-D: ajustado</h3>
+      <table><thead><tr><th>event_bin</th><th>coef</th><th>se</th><th>t_stat</th><th>n</th></tr></thead><tbody><tr><td>[-48,-37]</td><td>0.529</td><td>0.524</td><td>1.010</td><td>4305</td></tr><tr><td>[-36,-25]</td><td>0.227</td><td>0.395</td><td>0.573</td><td>4305</td></tr><tr><td>[-24,-13]</td><td>0.075</td><td>0.290</td><td>0.260</td><td>4305</td></tr><tr><td>[-6,-1]</td><td>-0.131</td><td>0.186</td><td>-0.706</td><td>4305</td></tr><tr><td>0</td><td>-0.606</td><td>0.387</td><td>-1.567</td><td>4305</td></tr><tr><td>[1,6]</td><td>-0.458</td><td>0.330</td><td>-1.385</td><td>4305</td></tr><tr><td>[7,12]</td><td>-0.589</td><td>0.342</td><td>-1.721</td><td>4305</td></tr><tr><td>[13,24]</td><td>-0.843</td><td>0.420</td><td>-2.006</td><td>4305</td></tr><tr><td>[25,36]</td><td>-1.074</td><td>0.511</td><td>-2.100</td><td>4305</td></tr></tbody></table>
+    </div>
+  </div>
+
+  <h2>10. Dosis-respuesta por bins</h2>
+  <p>Esta tabla resume el estimando principal de exposición continua. El signo sobre <code>EURO-D</code> no debe compararse mecánicamente con el first stage, porque aquí el tratamiento es el retraso legal y no la elegibilidad puntual.</p>
+  <table><thead><tr><th>outcome</th><th>delay_bin</th><th>coef</th><th>se</th></tr></thead><tbody><tr><td>retired</td><td>(0,0.25]</td><td>-0.109</td><td>0.015</td></tr><tr><td>retired</td><td>(0.25,0.5]</td><td>-0.199</td><td>0.022</td></tr><tr><td>retired</td><td>(0.5,0.75]</td><td>-0.220</td><td>0.043</td></tr><tr><td>retired</td><td>(0.75,1.0]</td><td>-0.190</td><td>0.035</td></tr><tr><td>retired</td><td>(1.0,1.5]</td><td>-0.148</td><td>0.056</td></tr><tr><td>eurod</td><td>(0,0.25]</td><td>0.619</td><td>0.086</td></tr><tr><td>eurod</td><td>(0.25,0.5]</td><td>1.176</td><td>0.252</td></tr><tr><td>eurod</td><td>(0.5,0.75]</td><td>0.690</td><td>0.247</td></tr><tr><td>eurod</td><td>(0.75,1.0]</td><td>0.620</td><td>0.198</td></tr><tr><td>eurod</td><td>(1.0,1.5]</td><td>0.600</td><td>0.318</td></tr><tr><td>adl</td><td>(0,0.25]</td><td>0.061</td><td>0.017</td></tr><tr><td>adl</td><td>(0.25,0.5]</td><td>0.075</td><td>0.029</td></tr><tr><td>adl</td><td>(0.5,0.75]</td><td>0.033</td><td>0.060</td></tr><tr><td>adl</td><td>(0.75,1.0]</td><td>0.026</td><td>0.041</td></tr><tr><td>adl</td><td>(1.0,1.5]</td><td>0.049</td><td>0.063</td></tr><tr><td>iadl</td><td>(0,0.25]</td><td>0.137</td><td>0.025</td></tr><tr><td>iadl</td><td>(0.25,0.5]</td><td>0.184</td><td>0.049</td></tr><tr><td>iadl</td><td>(0.5,0.75]</td><td>0.169</td><td>0.122</td></tr></tbody></table>
+
+</main>
+</body>
+</html>
