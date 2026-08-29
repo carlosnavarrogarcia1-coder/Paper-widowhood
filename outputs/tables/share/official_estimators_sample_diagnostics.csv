@@ -1,0 +1,11 @@
+outcome,label,family,n_obs,n_ids,n_treated_ids,min_year,max_year
+eurod,EURO-D depression score,Mental health and social well-being,260270,81538,5226,2011,2022
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,260270,81538,5226,2011,2022
+casp,CASP quality of life,Mental health and social well-being,310775,87764,5739,2011,2022
+loneliness,Loneliness,Mental health and social well-being,210082,72760,4121,2013,2022
+sphus,Self-rated health,Physical health and care use,336877,93740,6392,2011,2022
+adl,ADL limitations,Physical health and care use,336095,93624,6375,2011,2022
+iadl,IADL limitations,Physical health and care use,336095,93624,6375,2011,2022
+formal_home_care,Formal home care,Physical health and care use,278308,84266,5062,2013,2022
+any_formal_care,Any formal care,Physical health and care use,333335,93033,6254,2011,2022
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,332751,92805,6238,2011,2022

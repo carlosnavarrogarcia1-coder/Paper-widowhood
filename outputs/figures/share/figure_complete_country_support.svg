@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="70" y="26" font-family="Arial" font-size="18" font-weight="700">Soporte por event time: paises completos</text>
+<line x1="70" y1="290" x2="735" y2="290" stroke="#333"/>
+<line x1="70" y1="45" x2="70" y2="290" stroke="#333"/>
+<rect x="85.2" y="70.2" width="64.6" height="219.8" fill="#2f6f8f"/>
+<text x="117.5" y="310" font-family="Arial" font-size="12" text-anchor="middle">-3.0</text>
+<text x="117.5" y="64.2" font-family="Arial" font-size="11" text-anchor="middle">2,662</text>
+<rect x="180.2" y="69.8" width="64.6" height="220.2" fill="#2f6f8f"/>
+<text x="212.5" y="310" font-family="Arial" font-size="12" text-anchor="middle">-2.0</text>
+<text x="212.5" y="63.8" font-family="Arial" font-size="11" text-anchor="middle">2,667</text>
+<rect x="275.2" y="45.0" width="64.6" height="245.0" fill="#2f6f8f"/>
+<text x="307.5" y="310" font-family="Arial" font-size="12" text-anchor="middle">-1.0</text>
+<text x="307.5" y="39.0" font-family="Arial" font-size="11" text-anchor="middle">2,967</text>
+<rect x="370.2" y="97.6" width="64.6" height="192.4" fill="#2f6f8f"/>
+<text x="402.5" y="310" font-family="Arial" font-size="12" text-anchor="middle">0.0</text>
+<text x="402.5" y="91.6" font-family="Arial" font-size="11" text-anchor="middle">2,330</text>
+<rect x="465.2" y="68.7" width="64.6" height="221.3" fill="#2f6f8f"/>
+<text x="497.5" y="310" font-family="Arial" font-size="12" text-anchor="middle">1.0</text>
+<text x="497.5" y="62.7" font-family="Arial" font-size="11" text-anchor="middle">2,680</text>
+<rect x="560.2" y="107.8" width="64.6" height="182.2" fill="#2f6f8f"/>
+<text x="592.5" y="310" font-family="Arial" font-size="12" text-anchor="middle">2.0</text>
+<text x="592.5" y="101.8" font-family="Arial" font-size="11" text-anchor="middle">2,207</text>
+<rect x="655.2" y="136.5" width="64.6" height="153.5" fill="#2f6f8f"/>
+<text x="687.5" y="310" font-family="Arial" font-size="12" text-anchor="middle">3.0</text>
+<text x="687.5" y="130.5" font-family="Arial" font-size="11" text-anchor="middle">1,859</text>
+<line x1="66" y1="290.0" x2="70" y2="290.0" stroke="#333"/>
+<text x="62" y="294.0" font-family="Arial" font-size="11" text-anchor="end">0</text>
+<line x1="66" y1="228.8" x2="70" y2="228.8" stroke="#333"/>
+<text x="62" y="232.8" font-family="Arial" font-size="11" text-anchor="end">742</text>
+<line x1="66" y1="167.5" x2="70" y2="167.5" stroke="#333"/>
+<text x="62" y="171.5" font-family="Arial" font-size="11" text-anchor="end">1484</text>
+<line x1="66" y1="106.2" x2="70" y2="106.2" stroke="#333"/>
+<text x="62" y="110.2" font-family="Arial" font-size="11" text-anchor="end">2225</text>
+<line x1="66" y1="45.0" x2="70" y2="45.0" stroke="#333"/>
+<text x="62" y="49.0" font-family="Arial" font-size="11" text-anchor="end">2,967</text>
+</svg>

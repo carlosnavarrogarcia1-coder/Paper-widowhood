@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="420" viewBox="0 0 820 420">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="75" y="26" font-family="Arial" font-size="18" font-weight="700">Event study Self-rated health: general vs paises completos</text>
+<line x1="75" y1="360" x2="665" y2="360" stroke="#333"/>
+<line x1="75" y1="45" x2="75" y2="360" stroke="#333"/>
+<line x1="75" y1="275.7" x2="665" y2="275.7" stroke="#888" stroke-dasharray="4 4"/>
+<line x1="75.0" y1="261.8" x2="75.0" y2="170.7" stroke="#2f6f8f" stroke-width="1.4" opacity="0.65"/>
+<circle cx="75.0" cy="216.2" r="4.5" fill="#2f6f8f"/>
+<line x1="173.3" y1="278.6" x2="173.3" y2="192.7" stroke="#2f6f8f" stroke-width="1.4" opacity="0.65"/>
+<circle cx="173.3" cy="235.7" r="4.5" fill="#2f6f8f"/>
+<line x1="271.7" y1="275.7" x2="271.7" y2="275.7" stroke="#2f6f8f" stroke-width="1.4" opacity="0.65"/>
+<circle cx="271.7" cy="275.7" r="4.5" fill="#2f6f8f"/>
+<line x1="370.0" y1="198.1" x2="370.0" y2="100.3" stroke="#2f6f8f" stroke-width="1.4" opacity="0.65"/>
+<circle cx="370.0" cy="149.2" r="4.5" fill="#2f6f8f"/>
+<line x1="468.3" y1="298.9" x2="468.3" y2="211.2" stroke="#2f6f8f" stroke-width="1.4" opacity="0.65"/>
+<circle cx="468.3" cy="255.1" r="4.5" fill="#2f6f8f"/>
+<line x1="566.7" y1="252.1" x2="566.7" y2="157.5" stroke="#2f6f8f" stroke-width="1.4" opacity="0.65"/>
+<circle cx="566.7" cy="204.8" r="4.5" fill="#2f6f8f"/>
+<line x1="665.0" y1="329.5" x2="665.0" y2="237.2" stroke="#2f6f8f" stroke-width="1.4" opacity="0.65"/>
+<circle cx="665.0" cy="283.3" r="4.5" fill="#2f6f8f"/>
+<polyline points="75.0,216.2 173.3,235.7 271.7,275.7 370.0,149.2 468.3,255.1 566.7,204.8 665.0,283.3" fill="none" stroke="#2f6f8f" stroke-width="3"/>
+<line x1="75.0" y1="274.7" x2="75.0" y2="176.1" stroke="#8a4f2a" stroke-width="1.4" opacity="0.65"/>
+<circle cx="75.0" cy="225.4" r="4.5" fill="#8a4f2a"/>
+<line x1="173.3" y1="269.9" x2="173.3" y2="175.5" stroke="#8a4f2a" stroke-width="1.4" opacity="0.65"/>
+<circle cx="173.3" cy="222.7" r="4.5" fill="#8a4f2a"/>
+<line x1="271.7" y1="275.7" x2="271.7" y2="275.7" stroke="#8a4f2a" stroke-width="1.4" opacity="0.65"/>
+<circle cx="271.7" cy="275.7" r="4.5" fill="#8a4f2a"/>
+<line x1="370.0" y1="181.7" x2="370.0" y2="75.5" stroke="#8a4f2a" stroke-width="1.4" opacity="0.65"/>
+<circle cx="370.0" cy="128.6" r="4.5" fill="#8a4f2a"/>
+<line x1="468.3" y1="303.5" x2="468.3" y2="204.1" stroke="#8a4f2a" stroke-width="1.4" opacity="0.65"/>
+<circle cx="468.3" cy="253.8" r="4.5" fill="#8a4f2a"/>
+<line x1="566.7" y1="245.6" x2="566.7" y2="139.2" stroke="#8a4f2a" stroke-width="1.4" opacity="0.65"/>
+<circle cx="566.7" cy="192.4" r="4.5" fill="#8a4f2a"/>
+<line x1="665.0" y1="320.6" x2="665.0" y2="216.6" stroke="#8a4f2a" stroke-width="1.4" opacity="0.65"/>
+<circle cx="665.0" cy="268.6" r="4.5" fill="#8a4f2a"/>
+<polyline points="75.0,225.4 173.3,222.7 271.7,275.7 370.0,128.6 468.3,253.8 566.7,192.4 665.0,268.6" fill="none" stroke="#8a4f2a" stroke-width="3"/>
+<text x="75.0" y="382" font-family="Arial" font-size="12" text-anchor="middle">-3</text>
+<text x="173.3" y="382" font-family="Arial" font-size="12" text-anchor="middle">-2</text>
+<text x="271.7" y="382" font-family="Arial" font-size="12" text-anchor="middle">-1</text>
+<text x="370.0" y="382" font-family="Arial" font-size="12" text-anchor="middle">0</text>
+<text x="468.3" y="382" font-family="Arial" font-size="12" text-anchor="middle">1</text>
+<text x="566.7" y="382" font-family="Arial" font-size="12" text-anchor="middle">2</text>
+<text x="665.0" y="382" font-family="Arial" font-size="12" text-anchor="middle">3</text>
+<line x1="71" y1="360.0" x2="75" y2="360.0" stroke="#333"/>
+<text x="67" y="364.0" font-family="Arial" font-size="11" text-anchor="end">-0.06</text>
+<line x1="71" y1="281.2" x2="75" y2="281.2" stroke="#333"/>
+<text x="67" y="285.2" font-family="Arial" font-size="11" text-anchor="end">-0.00</text>
+<line x1="71" y1="202.5" x2="75" y2="202.5" stroke="#333"/>
+<text x="67" y="206.5" font-family="Arial" font-size="11" text-anchor="end">0.05</text>
+<line x1="71" y1="123.8" x2="75" y2="123.8" stroke="#333"/>
+<text x="67" y="127.8" font-family="Arial" font-size="11" text-anchor="end">0.11</text>
+<line x1="71" y1="45.0" x2="75" y2="45.0" stroke="#333"/>
+<text x="67" y="49.0" font-family="Arial" font-size="11" text-anchor="end">0.17</text>
+<line x1="690" y1="48" x2="705" y2="48" stroke="#2f6f8f" stroke-width="3"/>
+<circle cx="697.5" cy="48" r="4" fill="#2f6f8f"/>
+<text x="713" y="53" font-family="Arial" font-size="12">Todos los paises</text>
+<line x1="690" y1="70" x2="705" y2="70" stroke="#8a4f2a" stroke-width="3"/>
+<circle cx="697.5" cy="70" r="4" fill="#8a4f2a"/>
+<text x="713" y="75" font-family="Arial" font-size="12">Paises completos 2011-2022</text>
+</svg>

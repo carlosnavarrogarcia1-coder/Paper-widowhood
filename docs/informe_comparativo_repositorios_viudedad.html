@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Informe comparativo de los repositorios de viudedad</title>
+  <style>
+    :root {
+      color: #20262d;
+      background: #eef1f3;
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.58;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main {
+      max-width: 1080px;
+      min-height: 100vh;
+      margin: 0 auto;
+      padding: 54px 58px 80px;
+      background: #fff;
+    }
+    h1, h2, h3 { color: #15202b; }
+    h1 { margin: 0 0 8px; font-size: 2.15rem; line-height: 1.2; }
+    h2 {
+      margin: 42px 0 16px;
+      padding-top: 22px;
+      border-top: 1px solid #dce2e7;
+      font-size: 1.45rem;
+    }
+    h3 { margin: 28px 0 10px; font-size: 1.12rem; }
+    p { margin: 0 0 14px; }
+    .subtitle { margin-bottom: 28px; color: #56636f; font-size: 1.03rem; }
+    .verdict {
+      margin: 24px 0 30px;
+      padding: 17px 20px;
+      border-left: 5px solid #197278;
+      background: #edf7f5;
+      font-size: 1.04rem;
+    }
+    .warning {
+      margin: 18px 0;
+      padding: 14px 17px;
+      border-left: 4px solid #b35c2e;
+      background: #fff5ed;
+    }
+    table {
+      width: 100%;
+      margin: 16px 0 26px;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+    th, td {
+      padding: 9px 10px;
+      border: 1px solid #d8dfe5;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: #edf2f5; font-weight: 650; }
+    tr:nth-child(even) td { background: #fafbfc; }
+    ul, ol { margin: 8px 0 18px 24px; padding: 0; }
+    li { margin: 6px 0; }
+    code {
+      padding: 1px 4px;
+      border-radius: 3px;
+      background: #edf1f4;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 0.92em;
+    }
+    a { color: #12656c; }
+    .small { color: #596672; font-size: 0.88rem; }
+    .priority { font-weight: 650; color: #8a3d22; }
+    @media (max-width: 760px) {
+      main { padding: 32px 20px 56px; }
+      h1 { font-size: 1.72rem; }
+      table { display: block; overflow-x: auto; white-space: normal; }
+    }
+    @media print {
+      :root { background: #fff; }
+      main { max-width: none; padding: 0; }
+      h2, h3 { break-after: avoid; }
+      table, .verdict, .warning { break-inside: avoid; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Dos repositorios, un solo paper</h1>
+  <p class="subtitle">Comparación de <code>Paper-widowhood</code> y <code>viudedad</code>: enfoque, metodología, resultados, reproducibilidad y estrategia de síntesis. Revisión realizada el 4 de agosto de 2026.</p>
+
+  <div class="verdict">
+    <strong>Conclusión ejecutiva.</strong> El mejor punto de partida para un paper publicable es el manuscrito de <code>viudedad</code>, porque tiene una pregunta más nítida, un flujo reproducible y una discusión seria de timing, mortalidad y selección. <code>Paper-widowhood</code> es mejor como banco de pruebas: aporta triangulación con Sun-Abraham y stacked DiD, resultados materiales, diagnósticos sobre la irregularidad de SHARE, la restricción a países con cobertura completa y una posible validación con SOEP. La estrategia óptima no es fusionar todo, sino conservar el esqueleto de <code>viudedad</code> e incorporar de forma selectiva las mejores comprobaciones del repositorio amplio.
+  </div>
+
+  <h2>1. Qué contiene realmente cada repositorio</h2>
+
+  <p><code>Paper-widowhood</code> es un repositorio de investigación acumulativa. Contiene dos estudios separados, SHARE y SOEP, varios estimadores, numerosos análisis de heterogeneidad y documentos intermedios. Su documento SHARE más completo es el <a href="share/widowhood_master_paper_summary_es.html">resumen maestro</a>; su posicionamiento más reciente está en el <a href="share/widowhood_work_summary_es.html">resumen de trabajo</a>. También contiene un <a href="soep/soep_widowhood_paper_draft.html">borrador SOEP</a> y el diagnóstico reciente de <a href="share/widowhood_complete_country_robustness.html">países con cobertura completa</a>.</p>
+
+  <p><code>viudedad</code> es un proyecto más compacto. Tiene un <a href="../../viudedad/paper/widowhood_health_care_share.pdf">manuscrito LaTeX/PDF único</a>, trece scripts R ordenados, un <a href="../../viudedad/R/99_run_all.R">ejecutor completo</a>, logs y tablas agregadas. El paper se titula <em>Widowhood as a Household Health Production Shock: Mental Health, Functional Decline, and Care Use in Europe</em>. Su aportación se articula alrededor de dos vías: una reacción aguda de duelo y aislamiento, y una transición más lenta de deterioro funcional y uso de cuidados.</p>
+
+  <table>
+    <thead><tr><th>Dimensión</th><th><code>Paper-widowhood</code></th><th><code>viudedad</code></th></tr></thead>
+    <tbody>
+      <tr><td>Función actual</td><td>Archivo amplio de exploración, estimación y documentación SHARE/SOEP.</td><td>Paquete de replicación y manuscrito concentrado en SHARE.</td></tr>
+      <tr><td>Pregunta dominante</td><td>Shock multidimensional: salud mental, calidad de vida, recursos y funcionalidad.</td><td>Pérdida de producción doméstica de salud: salud mental, funcionamiento y cuidados.</td></tr>
+      <tr><td>Documento principal</td><td>Varios HTML y borradores; no hay una única fuente canónica plenamente integrada.</td><td>Un manuscrito LaTeX de unas 30 páginas más apéndices.</td></tr>
+      <tr><td>Datos</td><td>SHARE 2004-2022 y SOEP anual.</td><td>SHARE; parte de los mismos dos CSV analíticos usados por el repositorio amplio.</td></tr>
+      <tr><td>Muestra descriptiva SHARE</td><td>158.860 personas, 477.612 persona-olas, 29 países y 13.164 transiciones declaradas.</td><td>158.860 personas, 477.612 persona-olas, 29 países y 13.154 muertes válidas de pareja; 9.620 tratados con alguna observación pre y post.</td></tr>
+      <tr><td>Estimador principal</td><td>Sun-Abraham interaction-weighted con controles nunca tratados.</td><td>Event study por imputación inspirado en Borusyak-Jaravel-Spiess.</td></tr>
+      <tr><td>Ventana principal</td><td><code>[-3,+3]</code>, referencia <code>-1</code>, coeficientes por año.</td><td><code>[-4,+4]</code>, referencia <code>-1</code>, con medias en ventanas <code>-4:-2</code>, <code>0:2</code> y <code>3:4</code>.</td></tr>
+      <tr><td>Efectos fijos y controles</td><td>Individuo, año de encuesta y edad cuadrática centrada.</td><td>Individuo y país-ola en la primera etapa, edad y edad cuadrática, pesos SHARE.</td></tr>
+      <tr><td>Heterogeneidad central</td><td>Salud previa del cónyuge mediante indicadores; además riqueza, sexo, región y red filial.</td><td>Riesgo predicho de muerte del cónyuge a tres años; familia, sexo y régimen en segundo plano.</td></tr>
+      <tr><td>Selección</td><td>Discusión y diagnósticos parciales; recientemente se añadió cobertura individual y por país.</td><td>Mortalidad, no observación, outcomes compuestos e IPCW integrados en el paper.</td></tr>
+      <tr><td>Validación externa</td><td>SOEP anual para bienestar, afectos, renta y pensiones.</td><td>No tiene una segunda base de datos.</td></tr>
+      <tr><td>Reproducibilidad</td><td>Amplia, pero fragmentada; varias rutas quedaron obsoletas tras reorganizar las carpetas.</td><td>Alta: <code>R/99_run_all.R</code>, logs, resultados y manuscrito. Falta congelar el entorno de paquetes.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>2. Diferencias metodológicas</h2>
+
+  <h3>2.1 Evento, calendario y panel incompleto</h3>
+
+  <p>Ambos repositorios definen el tiempo de evento como año de encuesta menos año de fallecimiento del cónyuge. Por tanto, <code>t=-1</code> es el año natural anterior a la muerte, no necesariamente la entrevista anterior. Como SHARE es aproximadamente bienal y tiene entradas, salidas y olas irregulares, los coeficientes anuales se construyen con personas distintas en muchas celdas. Ninguno de los dos diseños convierte SHARE en un panel anual.</p>
+
+  <p><code>viudedad</code> afronta mejor esta limitación en la presentación: acorta la ventana, agrupa los efectos en intervalos y utiliza mes de entrevista y mes de muerte como sensibilidad. El 56,3 % de las entrevistas clasificadas en el año de evento 0 se realizaron antes del fallecimiento dentro de ese mismo año. Al excluirlas, EURO-D pasa de 1,050 a 1,290 en la ventana 0-2; con tiempo decimal llega a 1,303. Esto demuestra que la clasificación anual atenúa el impacto inmediato.</p>
+
+  <p><code>Paper-widowhood</code> aporta un diagnóstico complementario muy valioso. En la ventana <code>[-3,+3]</code>, solo el 35,5 % de las personas tratadas tiene observación en <code>-1</code> y el 61,2 % tiene alguna observación pre y post. Restringir a doce países presentes en todas las olas principales mejora este último porcentaje al 65,2 %, pero no elimina la falta de observación anual. El resultado EURO-D apenas cambia: aproximadamente 1,088 frente a 1,068 en <code>t=0</code>, y 1,316 frente a 1,270 en <code>t=+1</code>. La composición de países no parece explicar el efecto principal.</p>
+
+  <div class="warning"><strong>Inconsistencia que debe corregirse.</strong> El manuscrito de <code>viudedad</code> presenta el periodo como 2004-2022, pero el código principal exige <code>regular_wave_for_main_analysis == TRUE</code>. En los CSV disponibles, esa variable selecciona 2011, 2013, 2015, 2017, 2020 y 2022. Los años 2004 y 2007 forman parte del panel descriptivo, no de la estimación principal. El paper debe decir con precisión “panel 2004-2022; muestra principal 2011-2022”, o revisar deliberadamente el filtro.</div>
+
+  <h3>2.2 Estimador y contrafactual</h3>
+
+  <p>El enfoque de <code>Paper-widowhood</code> estima interacciones cohorte por tiempo de evento y las agrega con pesos de tamaño de cohorte. Usa personas nunca tratadas como controles y evita la contaminación del TWFE convencional cuando hay efectos heterogéneos. Es una elección natural para mostrar una trayectoria anual y comparar cohortes.</p>
+
+  <p><code>viudedad</code> estima primero el outcome no tratado usando observaciones nunca tratadas y todavía no tratadas, con efectos fijos individuales y país-ola. Después calcula el residual observado menos contrafactual y lo agrega por tiempo de evento. Esta especificación aprovecha bien los controles y absorbe shocks específicos de cada país y ola. Además, la coincidencia con TWFE anual y Callaway-Sant'Anna anual para los outcomes centrales es razonablemente buena.</p>
+
+  <p>Los estimandos no son idénticos. Cambian los pesos, el conjunto de comparación, la muestra por outcome, el tratamiento de la edad y la forma de agregar el tiempo. Por eso no debe juzgarse la replicación comparando directamente un coeficiente de <code>t=0</code> con una media de los años 0-2.</p>
+
+  <h3>2.3 Anticipabilidad</h3>
+
+  <p><code>Paper-widowhood</code> clasifica una muerte como más anticipable si la última observación reciente del cónyuge muestra mala salud, ADL/IADL, EURO-D alto o cuidados. Es transparente y fácil de interpretar, pero el umbral es discrecional y mezcla varias dimensiones.</p>
+
+  <p><code>viudedad</code> estima una probabilidad de muerte en tres años usando edad, salud, funcionamiento, depresión, cuidados, país, ola y régimen de bienestar. El AUC de validación es 0,870 y la clasificación en terciles separa con claridad hogares sanos de hogares con enfermedad y cuidados previos. Esta versión es metodológicamente más rica, pero sus resultados obligan a ser prudentes: la diferencia aguda entre muertes de alto y bajo riesgo es de -0,595 puntos en EURO-D y -0,271 en soledad; después de ajustar por salud previa del superviviente y del cónyuge, pasa a 0,701 y 0,011, respectivamente. La aparente “sorpresa” no sobrevive como efecto independiente.</p>
+
+  <p>La mejor lectura es la que finalmente adopta <code>viudedad</code>: el riesgo predicho describe contextos previos de enfermedad, edad y cuidados; no identifica causalmente el efecto de una muerte inesperada. Antes de publicar convendría producir predicciones fuera de muestra para todos los cónyuges mediante cross-fitting y tratar explícitamente la censura del modelo de mortalidad. Actualmente, parte de las predicciones son in-sample y las personas sin muerte registrada pueden quedar etiquetadas como no fallecidas aunque no tengan tres años completos de seguimiento.</p>
+
+  <h3>2.4 Selección, mortalidad e inferencia</h3>
+
+  <p>Ésta es la mayor superioridad de <code>viudedad</code>. El paper muestra que la mortalidad registrada del superviviente aumenta 7,4 puntos porcentuales en 0-2 y 12,6 puntos en 3-4. Los outcomes “muerto o deprimido”, “muerto o con IADL” y “muerto o con cuidados formales” incorporan la muerte al desenlace, y las estimaciones IPCW son próximas a las principales. De este modo, la selección deja de ser una nota defensiva y pasa a formar parte del fenómeno económico y sanitario.</p>
+
+  <p>Persisten dos asuntos técnicos. Primero, el estimador de imputación es una implementación manual “BJS-style”: la segunda etapa usa errores agrupados sobre los residuos imputados, pero el código no implementa de forma visible toda la corrección de inferencia por la primera etapa propuesta en el método original. Debe verificarse con una implementación canónica o con bootstrap por individuo. Segundo, los pesos <code>dw</code> cambian por ola y los faltantes se sustituyen por uno. Conviene mostrar resultados sin ponderar y con una estrategia longitudinal/baseline claramente justificada.</p>
+
+  <p>En <code>Paper-widowhood</code>, los estimadores principales también son implementaciones propias. El test de pretrends de Sun-Abraham suma cuadrados de estadísticos individuales sin utilizar la covarianza completa entre efectos agregados, y la versión “Callaway-Sant'Anna simple” no sustituye a la implementación oficial con inferencia conjunta. Son herramientas útiles de exploración, pero antes de someter el paper deben armonizarse con paquetes contrastados o validarse por simulación.</p>
+
+  <h2>3. Comparación de resultados</h2>
+
+  <p>La evidencia principal de SHARE se reproduce de forma convincente. La tabla compara coeficientes anuales cuando existen y añade la media de ventana de <code>viudedad</code>. Las diferencias de magnitud son secundarias frente a la coincidencia en signo, calendario y adaptación.</p>
+
+  <table>
+    <thead><tr><th>Outcome</th><th><code>Paper-widowhood</code>: Sun-Abraham</th><th><code>viudedad</code>: imputación</th><th>Lectura conjunta</th></tr></thead>
+    <tbody>
+      <tr><td>EURO-D</td><td><code>t=0</code>: 1,088; <code>t=1</code>: 1,316.</td><td><code>t=0</code>: 0,885; <code>t=1</code>: 1,549; <code>t=2</code>: 0,588. Media 0-2: 1,050.</td><td>Shock grande, máximo alrededor del primer año y adaptación posterior. Es el resultado más estable.</td></tr>
+      <tr><td>CASP</td><td><code>t=0</code>: -1,243; <code>t=1</code>: -0,743; pretrends sensibles.</td><td><code>t=0</code>: -1,002; <code>t=1</code>: -0,848; <code>t=2</code>: -0,113. Media 0-2: -0,648; lead -4 significativo.</td><td>Caída aguda y recuperación rápida, pero menor limpieza pretratamiento que EURO-D.</td></tr>
+      <tr><td>ADL</td><td><code>t=0</code>: 0,005; <code>t=1</code>: 0,054.</td><td><code>t=0</code>: 0,009; <code>t=1</code>: 0,095; <code>t=2</code>: 0,111. Media 0-2: 0,078.</td><td>No hay salto contemporáneo claro; aparece deterioro retardado.</td></tr>
+      <tr><td>IADL</td><td><code>t=0</code>: 0,007; <code>t=1</code>: 0,119; pretrend algo sensible.</td><td><code>t=0</code>: 0,045; <code>t=1</code>: 0,206; <code>t=2</code>: 0,321. Media 0-2: 0,201; lead -3 negativo.</td><td>La trayectoria funcional es coherente, pero el nivel de referencia cercano a la muerte condiciona la lectura.</td></tr>
+      <tr><td>Renta equivalente</td><td><code>t=0</code>: -0,257; <code>t=1</code>: -0,220.</td><td>No forma parte del paper principal.</td><td>Es una extensión económica atractiva, aunque requiere depuración de comparabilidad monetaria y composición del hogar.</td></tr>
+      <tr><td>Soledad</td><td>Disponible en el panel, pero no ocupa el centro de la síntesis Sun-Abraham.</td><td><code>t=0</code>: 0,396; <code>t=1</code>: 1,042; media 0-2: 0,797 y 3-4: 0,824.</td><td>Es el mejor puente entre duelo y pérdida de producción social del hogar; muestra más persistencia que EURO-D.</td></tr>
+      <tr><td>Cualquier cuidado formal</td><td>Explorado, no central en la versión multidimensional.</td><td>+1,9 pp en 0-2 y +5,0 pp en 3-4; lead -4:-2 de -1,7 pp.</td><td>Resultado con gran valor para economía de la salud, pero el pretrend y la falta de medida directa de cuidado informal exigen cautela.</td></tr>
+      <tr><td>Mortalidad del superviviente</td><td>No integrada en el paper principal.</td><td>+7,4 pp en 0-2 y +12,6 pp en 3-4.</td><td>Amplía el estimando y evita contar solo la experiencia de supervivientes observados.</td></tr>
+    </tbody>
+  </table>
+
+  <p>La robustez de estimador en <code>viudedad</code> refuerza esta lectura: para la ventana 0-2, EURO-D es 1,050 con imputación, 1,394 con TWFE anual y 0,977 con Callaway-Sant'Anna anual; soledad es 0,797, 0,821 y 0,764; IADL es 0,201, 0,189 y 0,152. Sin embargo, el Sun-Abraham anual de <code>fixest</code> produce errores estándar enormes por la combinación de cohortes anuales y observaciones bienales irregulares. Esto no invalida los otros resultados, pero sí debe resolverse antes de presentar una tabla de triangulación completa. La implementación explícita cohorte-evento de <code>Paper-widowhood</code> ofrece un prototipo útil para hacerlo.</p>
+
+  <h3>3.1 Qué aporta SOEP y qué no aporta</h3>
+
+  <p>SOEP confirma que una base anual detecta un shock nítido alrededor de la muerte: satisfacción vital -0,843, tristeza +1,242, felicidad -0,796, log de renta post-gobierno -0,593 y pensión de viudedad/orfandad +0,457 en <code>t=0</code>. El ajuste institucional y de renta tiene pretrends especialmente limpios.</p>
+
+  <p>No es todavía una réplica estricta de SHARE. SOEP no contiene EURO-D anual comparable, los outcomes de bienestar muestran anticipación y las medidas SF-12 no son anuales en toda la muestra. Tampoco valida actualmente la subida de cuidados formales, que es precisamente la aportación más distintiva de <code>viudedad</code>. SOEP debe presentarse como validación externa de la dirección y el calendario de la transición, no como prueba de que todos los estimandos SHARE se replican.</p>
+
+  <h2>4. Lo mejor y lo peor de cada enfoque</h2>
+
+  <h3>4.1 Fortalezas de <code>Paper-widowhood</code></h3>
+  <ul>
+    <li>Triangula los mismos resultados con Sun-Abraham, stacked DiD y otros diagnósticos.</li>
+    <li>Muestra que el resultado mental y funcional no depende de restringir a países presentes en todas las olas.</li>
+    <li>Documenta de forma explícita la escasez de observaciones por persona y por tiempo de evento.</li>
+    <li>Aporta outcomes materiales y heterogeneidad por riqueza, red filial, sexo y región.</li>
+    <li>Incluye SOEP, que permite comprobar el calendario en un panel anual y observar la respuesta de pensiones.</li>
+    <li>Su Sun-Abraham anual reproduce muy de cerca la trayectoria obtenida por imputación.</li>
+  </ul>
+
+  <h3>4.2 Debilidades de <code>Paper-widowhood</code></h3>
+  <ul>
+    <li>Hay demasiados documentos y narrativas competidoras; el lector no sabe cuál es el paper definitivo.</li>
+    <li>Varios scripts Python conservan rutas de la estructura antigua. Al estar ahora bajo <code>code/share</code>, <code>Path(__file__).resolve().parents[1]</code> apunta a <code>code</code>, aunque los scripts lo tratan como raíz del repositorio. La reproducción directa queda rota.</li>
+    <li>No existe un archivo de entorno o dependencias fijadas y parte de los datos materiales requiere módulos SHARE adicionales.</li>
+    <li>La inferencia de algunos estimadores y tests es artesanal y debe validarse.</li>
+    <li>La amplitud de outcomes y subgrupos aumenta el riesgo de selección ex post y debilita una contribución ya cercana a Bassoli, Eibich y Zai.</li>
+    <li>El bloque SOEP no comparte exactamente outcomes ni estimandos con SHARE.</li>
+  </ul>
+
+  <h3>4.3 Fortalezas de <code>viudedad</code></h3>
+  <ul>
+    <li>Formula una pregunta de economía de la salud más diferenciada: el cónyuge como productor de salud y cuidado.</li>
+    <li>Tiene un manuscrito único, una jerarquía de outcomes y un flujo de replicación ordenado.</li>
+    <li>Utiliza país-ola, pesos, una ventana corta y sensibilidad mensual.</li>
+    <li>Excluye 499 personas con múltiples identificadores de pareja, lo que limpia el evento.</li>
+    <li>Integra mortalidad, attrition, outcomes compuestos e IPCW en el argumento principal.</li>
+    <li>Aplica corrección Benjamini-Hochberg y relega heterogeneidades débiles al apéndice.</li>
+    <li>Reconoce que la heterogeneidad por riesgo de muerte es descriptiva y se atenúa al ajustar por salud previa.</li>
+  </ul>
+
+  <h3>4.4 Debilidades de <code>viudedad</code></h3>
+  <ul>
+    <li>La sustitución de cuidado informal por formal es una interpretación plausible, no una medición directa: faltan horas de cuidado del cónyuge, ayuda familiar y cambios de convivencia más ricos.</li>
+    <li>Los cuidados e IADL presentan movimiento preevento. Sirve para una narrativa de transición, pero limita una lectura causal de shock súbito.</li>
+    <li>La inferencia del estimador manual de imputación necesita una validación adicional.</li>
+    <li>El Sun-Abraham anual está numéricamente inservible en su implementación actual.</li>
+    <li>El modelo de riesgo debe usar cross-fitting y manejar seguimiento incompleto.</li>
+    <li>El uso de pesos por ola debe justificarse y contrastarse.</li>
+    <li>El periodo declarado no coincide exactamente con el filtro de la muestra principal.</li>
+    <li>El manuscrito contiene números escritos en LaTeX; <code>R/99_run_all.R</code> no recompone automáticamente todas las tablas del paper ni fija versiones de paquetes con <code>renv</code>.</li>
+  </ul>
+
+  <h2>5. Propuesta para construir el mejor paper posible</h2>
+
+  <p>La contribución más defendible no es “la viudedad empeora la depresión”, porque Bassoli, Eibich y Zai ya estudian SHARE 2004-2022, encuentran hasta 1,5 síntomas adicionales y analizan adaptación, región y lazos familiares. El mejor paper debe responder una pregunta económica más concreta:</p>
+
+  <div class="verdict"><strong>Pregunta recomendada.</strong> ¿Cómo afecta la pérdida del cónyuge, como fuente de compañía, monitorización y cuidado informal, a la salud mental, la independencia funcional y la demanda de cuidados formales de las personas mayores, y cómo condicionan la enfermedad previa y la mortalidad del superviviente esa transición?</div>
+
+  <h3>5.1 Núcleo que conservaría</h3>
+  <ol>
+    <li>Usar el manuscrito y el flujo R de <code>viudedad</code> como fuente canónica.</li>
+    <li>Mantener tres outcomes principales predefinidos: EURO-D, IADL y cualquier cuidado formal. Usar soledad, CASP y depresión binaria como outcomes secundarios.</li>
+    <li>Mantener el estimador de imputación como principal, pero corregir/verificar su inferencia y publicar también un Callaway-Sant'Anna anual comparable.</li>
+    <li>Incorporar el Sun-Abraham explícito de <code>Paper-widowhood</code> una vez corregidas rutas, pesos y tests. La coincidencia actual de coeficientes es una fortaleza que merece mostrarse.</li>
+    <li>Conservar timing mensual, mortalidad, outcomes compuestos e IPCW como parte central de identificación, no como apéndice marginal.</li>
+    <li>Tratar el riesgo predicho del cónyuge como descriptor de trayectorias y mecanismo, no como tratamiento causal.</li>
+  </ol>
+
+  <h3>5.2 Elementos que incorporaría de <code>Paper-widowhood</code></h3>
+  <ul>
+    <li>Una tabla de soporte: personas y observaciones por tiempo de evento, porcentaje observado en <code>-1</code>, y número total de apariciones dentro de la ventana.</li>
+    <li>La robustez con los doce países presentes en todas las olas principales.</li>
+    <li>Stacked DiD como comprobación adicional de los tres outcomes principales, con el mismo calendario y muestra.</li>
+    <li>Renta equivalente como resultado secundario de ajuste del hogar, después de revisar deflación, paridad de poder adquisitivo y el cambio mecánico del denominador por tamaño del hogar.</li>
+    <li>SOEP como sección breve de validación externa, idealmente estimando outcomes funcionales o de cuidados comparables. Con las variables actuales, debe validar bienestar e ingreso, no todo el mecanismo SHARE.</li>
+  </ul>
+
+  <h3>5.3 Elementos que no llevaría al cuerpo principal</h3>
+  <ul>
+    <li>La batería completa de región, sexo, riqueza y red filial. Solo deberían entrar interacciones preespecificadas y con test formal de diferencia; el resto, al apéndice.</li>
+    <li>El indicador SOEP de “depresión” construido probando combinaciones hasta obtener tendencias paralelas y significación. Si se construye, debe definirse por teoría o reducción dimensional en una muestra de entrenamiento y validarse en otra.</li>
+    <li>El Callaway-Sant'Anna “simple” del repositorio Python como evidencia de publicación.</li>
+    <li>Afirmaciones fuertes de sustitución uno-a-uno entre cuidado informal y formal sin medidas directas.</li>
+    <li>Afirmaciones causales sobre “muerte inesperada” basadas únicamente en terciles de riesgo predicho.</li>
+  </ul>
+
+  <h3>5.4 Análisis nuevo con mayor retorno</h3>
+  <ol>
+    <li><span class="priority">Prioridad 1:</span> añadir medidas directas de ayuda del cónyuge, ayuda recibida de hijos, vivir solo, composición del hogar y, si existe, intensidad de cuidados. Esto convertiría la narrativa de producción doméstica de salud en un mecanismo observado.</li>
+    <li><span class="priority">Prioridad 2:</span> repetir imputación, Sun-Abraham y Callaway-Sant'Anna sobre exactamente la misma muestra, pesos, ventana y outcomes; usar bootstrap agrupado y bandas simultáneas.</li>
+    <li><span class="priority">Prioridad 3:</span> cross-fitting del riesgo de muerte y modelo que excluya person-olas sin seguimiento suficiente o utilice supervivencia/censura.</li>
+    <li><span class="priority">Prioridad 4:</span> incorporar la robustez de cobertura completa de países y los diagnósticos de observación individual.</li>
+    <li><span class="priority">Prioridad 5:</span> armonizar SOEP con los outcomes focales. Si no puede medirse cuidado, presentarlo como validación limitada de la transición psicológica y económica.</li>
+    <li><span class="priority">Prioridad 6:</span> si se aspira a <em>Journal of Health Economics</em>, explotar variación institucional en generosidad o disponibilidad de cuidados de larga duración y traducir el aumento de cuidados a unidades monetarias. Sin esa extensión, <em>Health Economics</em> o <em>Economics &amp; Human Biology</em> parecen objetivos más naturales.</li>
+  </ol>
+
+  <h2>6. Veredicto final</h2>
+
+  <p><code>Paper-widowhood</code> contiene más ideas y más pruebas; <code>viudedad</code> contiene un paper mejor. El primero es valioso por su amplitud, la validación SOEP, la triangulación de estimadores y los nuevos diagnósticos de cobertura. El segundo es superior en disciplina narrativa, reproducibilidad y tratamiento de selección.</p>
+
+  <p>Mi recomendación es convertir <code>viudedad</code> en el único repositorio canónico del manuscrito y trasladar desde <code>Paper-widowhood</code> solo cuatro bloques: Sun-Abraham/stacked armonizados, diagnóstico de soporte y países completos, renta como outcome secundario y validación SOEP acotada. El paper resultante debería girar alrededor de la pérdida de producción doméstica de salud y la transición hacia deterioro funcional y cuidado formal. Esa es la parte que lo distingue con mayor claridad de la literatura existente.</p>
+
+  <h2>7. Base documental y referencias</h2>
+
+  <p class="small">La revisión se basa en el checkout local de <code>Paper-widowhood</code> en la rama <code>Ignacio</code>, commit <code>2fb3e73</code>, incluyendo diagnósticos locales todavía no confirmados; y en <code>viudedad</code>, rama <code>main</code>, commit <code>f34842c</code>. Se revisaron manuscritos, scripts, logs, CSV de resultados y figuras. No se volvió a ejecutar de extremo a extremo el flujo R completo; se contrastaron los números del manuscrito con las salidas agregadas existentes.</p>
+
+  <ol class="small">
+    <li>K. Borusyak, X. Jaravel y J. Spiess, “Revisiting Event-Study Designs: Robust and Efficient Estimation,” <em>Review of Economic Studies</em>, vol. 91, no. 6, pp. 3253-3285, 2024. <a href="https://doi.org/10.1093/restud/rdae007">DOI</a>.</li>
+    <li>L. Sun y S. Abraham, “Estimating Dynamic Treatment Effects in Event Studies with Heterogeneous Treatment Effects,” <em>Journal of Econometrics</em>, vol. 225, no. 2, pp. 175-199, 2021. <a href="https://doi.org/10.1016/j.jeconom.2020.09.006">DOI</a>.</li>
+    <li>B. Callaway y P. H. C. Sant'Anna, “Difference-in-Differences with Multiple Time Periods,” <em>Journal of Econometrics</em>, vol. 225, no. 2, pp. 200-230, 2021. <a href="https://doi.org/10.1016/j.jeconom.2020.12.001">DOI</a>.</li>
+    <li>L. M. Peña-Longobardo, B. Rodríguez-Sánchez y J. Oliva-Moreno, “The Impact of Widowhood on Wellbeing, Health, and Care Use: A Longitudinal Analysis across Europe,” <em>Economics &amp; Human Biology</em>, vol. 43, 101049, 2021. <a href="https://doi.org/10.1016/j.ehb.2021.101049">DOI</a>.</li>
+    <li>E. Bassoli, P. Eibich y X. Zai, “The Mental Health Consequences of Spousal Bereavement,” IZA Discussion Paper 18027, 2025. <a href="https://www.iza.org/publications/dp/18027/the-mental-health-consequences-of-spousal-bereavement">Ficha IZA</a>.</li>
+  </ol>
+</main>
+</body>
+</html>

@@ -1,0 +1,261 @@
+outcome,label,family,estimator,event_time,estimate,std_error,conf_low,conf_high,n_obs,n_ids,n_treated_ids,status,outcome_order
+eurod,EURO-D depression score,Mental health and social well-being,BJS (didimputation),-4,-0.0776166349804854,0.0728089337371818,-0.220322145105362,0.065088875144391,260270,81538,5226,estimated,1
+eurod,EURO-D depression score,Mental health and social well-being,BJS (didimputation),-3,-0.035819381504163,0.0612473232682117,-0.155864135109858,0.0842253721015319,260270,81538,5226,estimated,1
+eurod,EURO-D depression score,Mental health and social well-being,BJS (didimputation),-2,0.017304269619425,0.0906305170333743,-0.160331543765989,0.194940083004839,260270,81538,5226,estimated,1
+eurod,EURO-D depression score,Mental health and social well-being,BJS (didimputation),-1,0,0,0,0,260270,81538,5226,reference,1
+eurod,EURO-D depression score,Mental health and social well-being,BJS (didimputation),0,1.02137059236628,0.0669967341762006,0.890056993380928,1.15268419135163,260270,81538,5226,estimated,1
+eurod,EURO-D depression score,Mental health and social well-being,BJS (didimputation),1,1.2601133936798,0.059438028945143,1.14361485694732,1.37661193041228,260270,81538,5226,estimated,1
+eurod,EURO-D depression score,Mental health and social well-being,BJS (didimputation),2,0.613154025069951,0.0705953883515093,0.474787063900992,0.751520986238909,260270,81538,5226,estimated,1
+eurod,EURO-D depression score,Mental health and social well-being,BJS (didimputation),3,0.223418078588198,0.0726576329387136,0.0810091180283194,0.365827039148077,260270,81538,5226,estimated,1
+eurod,EURO-D depression score,Mental health and social well-being,BJS (didimputation),4,0.0501483709956896,0.0789069998886293,-0.104509348786024,0.204806090777403,260270,81538,5226,estimated,1
+eurod,EURO-D depression score,Mental health and social well-being,Callaway-Sant'Anna (did),-4,-0.0984272018098549,0.0985229602836044,-0.29153220396572,0.0946778003460097,260270,81538,5226,estimated,1
+eurod,EURO-D depression score,Mental health and social well-being,Callaway-Sant'Anna (did),-3,-0.0898552864212518,0.0583406550457806,-0.204202970310982,0.0244923974684781,260270,81538,5226,estimated,1
+eurod,EURO-D depression score,Mental health and social well-being,Callaway-Sant'Anna (did),-2,0,0,0,0,260270,81538,5226,observed_reference,1
+eurod,EURO-D depression score,Mental health and social well-being,Callaway-Sant'Anna (did),0,1.09127778772521,0.104807457028145,0.885855171950042,1.29670040350037,260270,81538,5226,estimated,1
+eurod,EURO-D depression score,Mental health and social well-being,Callaway-Sant'Anna (did),1,1.32218156895709,0.0841953110962087,1.15715875920852,1.48720437870566,260270,81538,5226,estimated,1
+eurod,EURO-D depression score,Mental health and social well-being,Callaway-Sant'Anna (did),2,0.727923810675473,0.0997150377680321,0.53248233665013,0.923365284700816,260270,81538,5226,estimated,1
+eurod,EURO-D depression score,Mental health and social well-being,Callaway-Sant'Anna (did),3,0.286161062569695,0.103802250015364,0.0827086525395821,0.489613472599808,260270,81538,5226,estimated,1
+eurod,EURO-D depression score,Mental health and social well-being,Callaway-Sant'Anna (did),4,0.152730236117845,0.130217319276644,-0.102495709664377,0.407956181900066,260270,81538,5226,estimated,1
+eurod,EURO-D depression score,Mental health and social well-being,Sun-Abraham (fixest),-4,-0.318631824661962,834.710857081545,-1636.35191170449,1635.71464805517,252539,81525,5213,unstable_inference,1
+eurod,EURO-D depression score,Mental health and social well-being,Sun-Abraham (fixest),-3,-0.119992702798119,4175.16988210071,-8183.4529616202,8183.2129762146,252539,81525,5213,unstable_inference,1
+eurod,EURO-D depression score,Mental health and social well-being,Sun-Abraham (fixest),-2,-0.411620664504765,909.020252549224,-1782.09131566098,1781.26807433197,252539,81525,5213,unstable_inference,1
+eurod,EURO-D depression score,Mental health and social well-being,Sun-Abraham (fixest),-1,0,0,0,0,252539,81525,5213,reference,1
+eurod,EURO-D depression score,Mental health and social well-being,Sun-Abraham (fixest),0,0.49770921595646,8482.43665594153,-16625.0781364294,16626.0735548614,252539,81525,5213,unstable_inference,1
+eurod,EURO-D depression score,Mental health and social well-being,Sun-Abraham (fixest),1,1.15377199009864,0.0647708399476453,1.02682114380126,1.28072283639603,252539,81525,5213,estimated,1
+eurod,EURO-D depression score,Mental health and social well-being,Sun-Abraham (fixest),2,0.348004484762302,10471.6717980147,-20524.1287196241,20524.8247285936,252539,81525,5213,unstable_inference,1
+eurod,EURO-D depression score,Mental health and social well-being,Sun-Abraham (fixest),3,0.0271527396939802,0.123420692368526,-0.214751817348331,0.269057296736291,252539,81525,5213,estimated,1
+eurod,EURO-D depression score,Mental health and social well-being,Sun-Abraham (fixest),4,0.0218184037011948,0.131328861540329,-0.23558616491785,0.27922297232024,252539,81525,5213,estimated,1
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,BJS (didimputation),-4,-0.0325902528123579,0.0170153633630401,-0.0659403650039165,0.000759859379200693,260270,81538,5226,estimated,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,BJS (didimputation),-3,-0.00568867400785418,0.0146795772314448,-0.034460645381486,0.0230832973657776,260270,81538,5226,estimated,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,BJS (didimputation),-2,-0.0162688311509449,0.0204352063903467,-0.0563218356760245,0.0237841733741347,260270,81538,5226,estimated,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,BJS (didimputation),-1,0,0,0,0,260270,81538,5226,reference,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,BJS (didimputation),0,0.169916579931632,0.0141120844735415,0.142256894363491,0.197576265499774,260270,81538,5226,estimated,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,BJS (didimputation),1,0.20341513331775,0.0124246145953835,0.179062888710798,0.227767377924702,260270,81538,5226,estimated,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,BJS (didimputation),2,0.087488559764975,0.0151210173177336,0.0578513658222171,0.117125753707733,260270,81538,5226,estimated,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,BJS (didimputation),3,0.0198382929346427,0.0154010933549316,-0.0103478500410233,0.0500244359103086,260270,81538,5226,estimated,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,BJS (didimputation),4,0.0111091144033422,0.0178415594762486,-0.0238603421701051,0.0460785709767894,260270,81538,5226,estimated,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,Callaway-Sant'Anna (did),-4,-0.0207454312859663,0.0194257434723783,-0.0588198884918278,0.0173290259198952,260270,81538,5226,estimated,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,Callaway-Sant'Anna (did),-3,-0.00507622870546829,0.0144034269097279,-0.0333069454485349,0.0231544880375983,260270,81538,5226,estimated,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,Callaway-Sant'Anna (did),-2,0,0,0,0,260270,81538,5226,observed_reference,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,Callaway-Sant'Anna (did),0,0.191356203266239,0.0184070555344584,0.155278374418701,0.227434032113778,260270,81538,5226,estimated,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,Callaway-Sant'Anna (did),1,0.208793780127103,0.0161943146336641,0.177052923445121,0.240534636809085,260270,81538,5226,estimated,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,Callaway-Sant'Anna (did),2,0.125672798400568,0.0224345515992284,0.0817010772660799,0.169644519535055,260270,81538,5226,estimated,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,Callaway-Sant'Anna (did),3,0.0416637272784591,0.0224511155417847,-0.00234045918343877,0.0856679137403571,260270,81538,5226,estimated,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,Callaway-Sant'Anna (did),4,0.0314039673688576,0.0279109483696699,-0.0233014914356954,0.0861094261734107,260270,81538,5226,estimated,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,Sun-Abraham (fixest),-4,-0.032538400065919,182.157059081209,-357.060374199236,356.995297399104,252539,81525,5213,unstable_inference,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,Sun-Abraham (fixest),-3,-0.0771424837022661,902.471624539318,-1768.92152658077,1768.76724161336,252539,81525,5213,unstable_inference,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,Sun-Abraham (fixest),-2,-0.0498353368767187,198.373364586403,-388.861629926227,388.761959252473,252539,81525,5213,unstable_inference,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,Sun-Abraham (fixest),-1,0,0,0,0,252539,81525,5213,reference,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,Sun-Abraham (fixest),0,-0.0665541266718417,1833.11834745253,-3592.97851513362,3592.84540688028,252539,81525,5213,unstable_inference,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,Sun-Abraham (fixest),1,0.188391238946384,0.0139454456617816,0.161058165449292,0.215724312443476,252539,81525,5213,estimated,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,Sun-Abraham (fixest),2,-0.122967464957772,2263.2995222314,-4436.19003103849,4435.94409610858,252539,81525,5213,unstable_inference,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,Sun-Abraham (fixest),3,0.00543499215004376,0.0253387934772882,-0.044229043065441,0.0550990273655286,252539,81525,5213,estimated,2
+eurodcat,Depression indicator (EURO-D >= 4),Mental health and social well-being,Sun-Abraham (fixest),4,0.0204680753523102,0.0294478069522051,-0.0372496262740117,0.0781857769786321,252539,81525,5213,estimated,2
+casp,CASP quality of life,Mental health and social well-being,BJS (didimputation),-4,0.00951565367747592,0.146711775207579,-0.278039425729379,0.297070733084331,310775,87764,5739,estimated,3
+casp,CASP quality of life,Mental health and social well-being,BJS (didimputation),-3,-0.0919468509632677,0.124479526817895,-0.335926723526342,0.152033021599807,310775,87764,5739,estimated,3
+casp,CASP quality of life,Mental health and social well-being,BJS (didimputation),-2,-0.380601710016893,0.178171122733939,-0.729817110575412,-0.031386309458373,310775,87764,5739,estimated,3
+casp,CASP quality of life,Mental health and social well-being,BJS (didimputation),-1,0,0,0,0,310775,87764,5739,reference,3
+casp,CASP quality of life,Mental health and social well-being,BJS (didimputation),0,-1.12088746432617,0.131605802818785,-1.37883483785099,-0.862940090801349,310775,87764,5739,estimated,3
+casp,CASP quality of life,Mental health and social well-being,BJS (didimputation),1,-0.597170991201607,0.116540268729889,-0.82558991791219,-0.368752064491025,310775,87764,5739,estimated,3
+casp,CASP quality of life,Mental health and social well-being,BJS (didimputation),2,-0.514563343624624,0.137118106005729,-0.783314831395852,-0.245811855853395,310775,87764,5739,estimated,3
+casp,CASP quality of life,Mental health and social well-being,BJS (didimputation),3,0.320024885794662,0.149801978595772,0.0264130077469493,0.613636763842376,310775,87764,5739,estimated,3
+casp,CASP quality of life,Mental health and social well-being,BJS (didimputation),4,0.0277249911820886,0.176525827190243,-0.318265630110788,0.373715612474965,310775,87764,5739,estimated,3
+casp,CASP quality of life,Mental health and social well-being,Callaway-Sant'Anna (did),-4,0.72863789877208,0.149631799009442,0.435359572713573,1.02191622483059,310775,87764,5739,estimated,3
+casp,CASP quality of life,Mental health and social well-being,Callaway-Sant'Anna (did),-3,0.0887544779764705,0.128951264869412,-0.163990001167577,0.341498957120518,310775,87764,5739,estimated,3
+casp,CASP quality of life,Mental health and social well-being,Callaway-Sant'Anna (did),-2,0,0,0,0,310775,87764,5739,observed_reference,3
+casp,CASP quality of life,Mental health and social well-being,Callaway-Sant'Anna (did),0,-1.14114177021032,0.173715417961542,-1.48162398941494,-0.800659551005698,310775,87764,5739,estimated,3
+casp,CASP quality of life,Mental health and social well-being,Callaway-Sant'Anna (did),1,-0.515682133560527,0.107686384776462,-0.726747447722393,-0.304616819398661,310775,87764,5739,estimated,3
+casp,CASP quality of life,Mental health and social well-being,Callaway-Sant'Anna (did),2,-0.472998126078149,0.171343039743978,-0.808830483976345,-0.137165768179953,310775,87764,5739,estimated,3
+casp,CASP quality of life,Mental health and social well-being,Callaway-Sant'Anna (did),3,0.362317446057823,0.175326125145925,0.0186782407718092,0.705956651343836,310775,87764,5739,estimated,3
+casp,CASP quality of life,Mental health and social well-being,Callaway-Sant'Anna (did),4,0.199320741896839,0.197629648794727,-0.188033369740827,0.586674853534505,310775,87764,5739,estimated,3
+casp,CASP quality of life,Mental health and social well-being,Sun-Abraham (fixest),-4,0.0927119313170284,17029.0834919756,-33376.9109323408,33377.0963562035,303342,87757,5732,unstable_inference,3
+casp,CASP quality of life,Mental health and social well-being,Sun-Abraham (fixest),-3,0.204909178001855,0.142034657348129,-0.0734787504004767,0.483297106404188,303342,87757,5732,estimated,3
+casp,CASP quality of life,Mental health and social well-being,Sun-Abraham (fixest),-2,-0.188602522816727,17187.2133934167,-33687.1268536196,33686.749648574,303342,87757,5732,unstable_inference,3
+casp,CASP quality of life,Mental health and social well-being,Sun-Abraham (fixest),-1,0,0,0,0,303342,87757,5732,reference,3
+casp,CASP quality of life,Mental health and social well-being,Sun-Abraham (fixest),0,-0.898635165717298,20789.5150699176,-40748.3481722041,40746.5509018727,303342,87757,5732,unstable_inference,3
+casp,CASP quality of life,Mental health and social well-being,Sun-Abraham (fixest),1,-0.491082835691048,0.125582742048318,-0.73722501010575,-0.244940661276345,303342,87757,5732,estimated,3
+casp,CASP quality of life,Mental health and social well-being,Sun-Abraham (fixest),2,-0.0866557386503482,27237.0363138761,-53384.6778309359,53384.5045194586,303342,87757,5732,unstable_inference,3
+casp,CASP quality of life,Mental health and social well-being,Sun-Abraham (fixest),3,0.0593960560987398,0.237930908025814,-0.406948523631855,0.525740635829335,303342,87757,5732,estimated,3
+casp,CASP quality of life,Mental health and social well-being,Sun-Abraham (fixest),4,0.283021961587167,0.21226504441503,-0.133017525466292,0.699061448640627,303342,87757,5732,estimated,3
+loneliness,Loneliness,Mental health and social well-being,BJS (didimputation),-4,-0.0336784646125787,0.0557933303659717,-0.143033392129883,0.0756764629047257,210082,72760,4121,estimated,4
+loneliness,Loneliness,Mental health and social well-being,BJS (didimputation),-3,0.0011015161710406,0.0481773309637062,-0.0933260525178235,0.0955290848599047,210082,72760,4121,estimated,4
+loneliness,Loneliness,Mental health and social well-being,BJS (didimputation),-2,-0.009255968246769,0.0771520227278373,-0.16047393279333,0.141961996299792,210082,72760,4121,estimated,4
+loneliness,Loneliness,Mental health and social well-being,BJS (didimputation),-1,0,0,0,0,210082,72760,4121,reference,4
+loneliness,Loneliness,Mental health and social well-being,BJS (didimputation),0,0.482679841973979,0.0539537297388026,0.376930531685926,0.588429152262032,210082,72760,4121,estimated,4
+loneliness,Loneliness,Mental health and social well-being,BJS (didimputation),1,0.948527430288323,0.0446410127031728,0.861031045390104,1.03602381518654,210082,72760,4121,estimated,4
+loneliness,Loneliness,Mental health and social well-being,BJS (didimputation),2,0.86009356339357,0.0608184101265733,0.740889479545487,0.979297647241654,210082,72760,4121,estimated,4
+loneliness,Loneliness,Mental health and social well-being,BJS (didimputation),3,0.691093617824199,0.0589066608669812,0.575636562524916,0.806550673123482,210082,72760,4121,estimated,4
+loneliness,Loneliness,Mental health and social well-being,BJS (didimputation),4,0.681632739968292,0.0616148781654654,0.56086757876398,0.802397901172604,210082,72760,4121,estimated,4
+loneliness,Loneliness,Mental health and social well-being,Callaway-Sant'Anna (did),-4,-0.0597985885386888,0.0698156495346946,-0.19663726162669,0.0770400845493125,210082,72760,4121,estimated,4
+loneliness,Loneliness,Mental health and social well-being,Callaway-Sant'Anna (did),-3,0.0479437460452213,0.0472134003753411,-0.0445945186904472,0.14048201078089,210082,72760,4121,estimated,4
+loneliness,Loneliness,Mental health and social well-being,Callaway-Sant'Anna (did),-2,0,0,0,0,210082,72760,4121,observed_reference,4
+loneliness,Loneliness,Mental health and social well-being,Callaway-Sant'Anna (did),0,0.498592624923031,0.0725086291459765,0.356475711796917,0.640709538049145,210082,72760,4121,estimated,4
+loneliness,Loneliness,Mental health and social well-being,Callaway-Sant'Anna (did),1,0.996674859277425,0.0535547041858644,0.891707639073131,1.10164207948172,210082,72760,4121,estimated,4
+loneliness,Loneliness,Mental health and social well-being,Callaway-Sant'Anna (did),2,0.862169596769415,0.0882139404490733,0.689270273489231,1.0350689200496,210082,72760,4121,estimated,4
+loneliness,Loneliness,Mental health and social well-being,Callaway-Sant'Anna (did),3,0.748367478827515,0.0917459835969007,0.56854535097759,0.92818960667744,210082,72760,4121,estimated,4
+loneliness,Loneliness,Mental health and social well-being,Callaway-Sant'Anna (did),4,0.793737982340871,0.0768491683796105,0.643113612316835,0.944362352364907,210082,72760,4121,estimated,4
+loneliness,Loneliness,Mental health and social well-being,Sun-Abraham (fixest),-4,-0.617281933082541,0.0611669045018222,-0.737169065906113,-0.49739480025897,205415,72760,4121,estimated,4
+loneliness,Loneliness,Mental health and social well-being,Sun-Abraham (fixest),-3,-0.0138672387323884,0.069771358861253,-0.150619102100444,0.122884624635667,205415,72760,4121,estimated,4
+loneliness,Loneliness,Mental health and social well-being,Sun-Abraham (fixest),-2,-0.699407769073663,0.0908990019703139,-0.877569812935478,-0.521245725211848,205415,72760,4121,estimated,4
+loneliness,Loneliness,Mental health and social well-being,Sun-Abraham (fixest),-1,0,0,0,0,205415,72760,4121,reference,4
+loneliness,Loneliness,Mental health and social well-being,Sun-Abraham (fixest),0,-0.317399072504246,0.108848150183824,-0.53074144686454,-0.104056698143952,205415,72760,4121,estimated,4
+loneliness,Loneliness,Mental health and social well-being,Sun-Abraham (fixest),1,0.74365166741314,0.0484349872132732,0.648719092475124,0.838584242351155,205415,72760,4121,estimated,4
+loneliness,Loneliness,Mental health and social well-being,Sun-Abraham (fixest),2,1.05851289927443,0.139865026122712,0.784377448073914,1.33264835047495,205415,72760,4121,estimated,4
+loneliness,Loneliness,Mental health and social well-being,Sun-Abraham (fixest),3,0.909761598265808,0.152941712982,0.609995840821088,1.20952735571053,205415,72760,4121,estimated,4
+loneliness,Loneliness,Mental health and social well-being,Sun-Abraham (fixest),4,0.783689233471312,0.0833318039092091,0.620358897809263,0.947019569133362,205415,72760,4121,estimated,4
+sphus,Self-rated health,Physical health and care use,BJS (didimputation),-4,-0.00502280228978093,0.0231548335770377,-0.0504062761007748,0.040360671521213,336877,93740,6392,estimated,5
+sphus,Self-rated health,Physical health and care use,BJS (didimputation),-3,-0.0497372953138002,0.019650531125368,-0.0882523363195215,-0.011222254308079,336877,93740,6392,estimated,5
+sphus,Self-rated health,Physical health and care use,BJS (didimputation),-2,-0.00144433869152882,0.0276642612627682,-0.0556662907665544,0.0527776133834968,336877,93740,6392,estimated,5
+sphus,Self-rated health,Physical health and care use,BJS (didimputation),-1,0,0,0,0,336877,93740,6392,reference,5
+sphus,Self-rated health,Physical health and care use,BJS (didimputation),0,0.0180669960068551,0.0186693553079563,-0.0185249403967392,0.0546589324104495,336877,93740,6392,estimated,5
+sphus,Self-rated health,Physical health and care use,BJS (didimputation),1,-0.0119360627377788,0.0161344888824144,-0.043559660947311,0.0196875354717534,336877,93740,6392,estimated,5
+sphus,Self-rated health,Physical health and care use,BJS (didimputation),2,-0.00970319259792904,0.0207433033321642,-0.050360067128971,0.0309536819331129,336877,93740,6392,estimated,5
+sphus,Self-rated health,Physical health and care use,BJS (didimputation),3,-0.0475789655761288,0.0219866059342713,-0.0906727132073005,-0.00448521794495704,336877,93740,6392,estimated,5
+sphus,Self-rated health,Physical health and care use,BJS (didimputation),4,-0.0687165335050228,0.0267925313104698,-0.121229894873544,-0.0162031721365019,336877,93740,6392,estimated,5
+sphus,Self-rated health,Physical health and care use,Callaway-Sant'Anna (did),-4,-0.0388876286386369,0.0234023314625424,-0.0847561983052201,0.00698094102794617,336877,93740,6392,estimated,5
+sphus,Self-rated health,Physical health and care use,Callaway-Sant'Anna (did),-3,-0.0362109829214835,0.0207505033848921,-0.076881969555872,0.004460003712905,336877,93740,6392,estimated,5
+sphus,Self-rated health,Physical health and care use,Callaway-Sant'Anna (did),-2,0,0,0,0,336877,93740,6392,observed_reference,5
+sphus,Self-rated health,Physical health and care use,Callaway-Sant'Anna (did),0,0.103039493055163,0.0203595816891506,0.0631347129444282,0.142944273165899,336877,93740,6392,estimated,5
+sphus,Self-rated health,Physical health and care use,Callaway-Sant'Anna (did),1,0.0568390703875265,0.0191948103516613,0.0192172420982703,0.0944608986767827,336877,93740,6392,estimated,5
+sphus,Self-rated health,Physical health and care use,Callaway-Sant'Anna (did),2,0.099945572230167,0.0259098214237436,0.0491623222396297,0.150728822220704,336877,93740,6392,estimated,5
+sphus,Self-rated health,Physical health and care use,Callaway-Sant'Anna (did),3,0.017764035552067,0.0285935440840754,-0.0382793108527208,0.0738073819568549,336877,93740,6392,estimated,5
+sphus,Self-rated health,Physical health and care use,Callaway-Sant'Anna (did),4,-0.0043732324692579,0.0322103361131991,-0.0675054912511281,0.0587590263126123,336877,93740,6392,estimated,5
+sphus,Self-rated health,Physical health and care use,Sun-Abraham (fixest),-4,0.0164759982490119,1839.5950980371,-3605.58991615447,3605.62286815097,328622,93734,6386,unstable_inference,5
+sphus,Self-rated health,Physical health and care use,Sun-Abraham (fixest),-3,-0.0277048236695907,0.0216161447037709,-0.0700724672889816,0.0146628199498002,328622,93734,6386,estimated,5
+sphus,Self-rated health,Physical health and care use,Sun-Abraham (fixest),-2,0.0328138037494593,2080.17110498884,-4077.10255197438,4077.16817958187,328622,93734,6386,unstable_inference,5
+sphus,Self-rated health,Physical health and care use,Sun-Abraham (fixest),-1,0,0,0,0,328622,93734,6386,reference,5
+sphus,Self-rated health,Physical health and care use,Sun-Abraham (fixest),0,0.0499320782059045,0.0240641313387616,0.00276638078193169,0.0970977756298773,328622,93734,6386,estimated,5
+sphus,Self-rated health,Physical health and care use,Sun-Abraham (fixest),1,-0.0170877997594104,1396.1106426865,-2736.3939474653,2736.35977186578,328622,93734,6386,unstable_inference,5
+sphus,Self-rated health,Physical health and care use,Sun-Abraham (fixest),2,0.0858038542580428,0.0331356412693818,0.0208579973700545,0.150749711146031,328622,93734,6386,estimated,5
+sphus,Self-rated health,Physical health and care use,Sun-Abraham (fixest),3,-0.059212570551389,3001.02667850616,-5882.07150244263,5881.95307730153,328622,93734,6386,unstable_inference,5
+sphus,Self-rated health,Physical health and care use,Sun-Abraham (fixest),4,-0.0382552978446511,0.0338268804143601,-0.104555983456797,0.0280453877674947,328622,93734,6386,estimated,5
+adl,ADL limitations,Physical health and care use,BJS (didimputation),-4,-0.0588674235183797,0.0209118815543191,-0.0998547113648451,-0.0178801356719142,336095,93624,6375,estimated,6
+adl,ADL limitations,Physical health and care use,BJS (didimputation),-3,-0.00507196772555453,0.0191439798636598,-0.0425941682583278,0.0324502328072187,336095,93624,6375,estimated,6
+adl,ADL limitations,Physical health and care use,BJS (didimputation),-2,-0.0599186810202915,0.0273538505041856,-0.113532228008495,-0.00630513403208771,336095,93624,6375,estimated,6
+adl,ADL limitations,Physical health and care use,BJS (didimputation),-1,0,0,0,0,336095,93624,6375,reference,6
+adl,ADL limitations,Physical health and care use,BJS (didimputation),0,0.0324046177262232,0.0236076087647922,-0.0138662954527696,0.078675530905216,336095,93624,6375,estimated,6
+adl,ADL limitations,Physical health and care use,BJS (didimputation),1,0.0693467682484096,0.0212636243504152,0.0276700645215959,0.111023471975223,336095,93624,6375,estimated,6
+adl,ADL limitations,Physical health and care use,BJS (didimputation),2,0.0557760392079353,0.0262272345871398,0.00437065941714132,0.107181418998729,336095,93624,6375,estimated,6
+adl,ADL limitations,Physical health and care use,BJS (didimputation),3,0.0125011334959151,0.0248209953241952,-0.0361480173395076,0.0611502843313377,336095,93624,6375,estimated,6
+adl,ADL limitations,Physical health and care use,BJS (didimputation),4,0.0176235959566664,0.0310908169764437,-0.0433144053171633,0.0785615972304962,336095,93624,6375,estimated,6
+adl,ADL limitations,Physical health and care use,Callaway-Sant'Anna (did),-4,-0.0731783234506433,0.0268159851928114,-0.125737654428554,-0.0206189924727329,336095,93624,6375,estimated,6
+adl,ADL limitations,Physical health and care use,Callaway-Sant'Anna (did),-3,-0.0318385679067042,0.0205774566811263,-0.0721703830017117,0.00849324718830327,336095,93624,6375,estimated,6
+adl,ADL limitations,Physical health and care use,Callaway-Sant'Anna (did),-2,0,0,0,0,336095,93624,6375,observed_reference,6
+adl,ADL limitations,Physical health and care use,Callaway-Sant'Anna (did),0,0.143004083408078,0.0249794725137822,0.0940443172810647,0.191963849535091,336095,93624,6375,estimated,6
+adl,ADL limitations,Physical health and care use,Callaway-Sant'Anna (did),1,0.17532620483142,0.0223586811149281,0.131503189846161,0.219149219816679,336095,93624,6375,estimated,6
+adl,ADL limitations,Physical health and care use,Callaway-Sant'Anna (did),2,0.172883540060315,0.0279913374098994,0.118020518736912,0.227746561383717,336095,93624,6375,estimated,6
+adl,ADL limitations,Physical health and care use,Callaway-Sant'Anna (did),3,0.130851211762848,0.0272835694030326,0.0773754157329039,0.184327007792792,336095,93624,6375,estimated,6
+adl,ADL limitations,Physical health and care use,Callaway-Sant'Anna (did),4,0.149173568564301,0.0358875115463526,0.0788340459334498,0.219513091195152,336095,93624,6375,estimated,6
+adl,ADL limitations,Physical health and care use,Sun-Abraham (fixest),-4,0.00723773812601626,0.0261753543936347,-0.0440659564855077,0.0585414327375402,327847,93618,6369,estimated,6
+adl,ADL limitations,Physical health and care use,Sun-Abraham (fixest),-3,-0.0150235691791485,0.0257848429986136,-0.0655618614564312,0.0355147230981342,327847,93618,6369,estimated,6
+adl,ADL limitations,Physical health and care use,Sun-Abraham (fixest),-2,-0.00200824073907473,0.0255935461041279,-0.0521715911031655,0.048155109625016,327847,93618,6369,estimated,6
+adl,ADL limitations,Physical health and care use,Sun-Abraham (fixest),-1,0,0,0,0,327847,93618,6369,reference,6
+adl,ADL limitations,Physical health and care use,Sun-Abraham (fixest),0,0.00307980270612731,0.0289352689411088,-0.0536333244184459,0.0597929298307006,327847,93618,6369,estimated,6
+adl,ADL limitations,Physical health and care use,Sun-Abraham (fixest),1,0.0946714682220489,0.0225744780859186,0.0504254911736486,0.138917445270449,327847,93618,6369,estimated,6
+adl,ADL limitations,Physical health and care use,Sun-Abraham (fixest),2,0.0577705101129911,0.0374439054070976,-0.0156195444849201,0.131160564710902,327847,93618,6369,estimated,6
+adl,ADL limitations,Physical health and care use,Sun-Abraham (fixest),3,0.137845624993272,0.0415657960957362,0.0563766646456296,0.219314585340915,327847,93618,6369,estimated,6
+adl,ADL limitations,Physical health and care use,Sun-Abraham (fixest),4,0.0767956246393232,0.0382601582420179,0.00180571448496816,0.151785534793678,327847,93618,6369,estimated,6
+iadl,IADL limitations,Physical health and care use,BJS (didimputation),-4,-0.120922001930653,0.0272225859145813,-0.174278270323232,-0.0675657335380737,336095,93624,6375,estimated,7
+iadl,IADL limitations,Physical health and care use,BJS (didimputation),-3,-0.0500999960850637,0.0275992200201345,-0.104194467324527,0.00399447515439993,336095,93624,6375,estimated,7
+iadl,IADL limitations,Physical health and care use,BJS (didimputation),-2,-0.182865985432447,0.0370242486603259,-0.255433512806685,-0.110298458058208,336095,93624,6375,estimated,7
+iadl,IADL limitations,Physical health and care use,BJS (didimputation),-1,0,0,0,0,336095,93624,6375,reference,7
+iadl,IADL limitations,Physical health and care use,BJS (didimputation),0,0.118557069313928,0.0366749242593251,0.046674217765651,0.190439920862205,336095,93624,6375,estimated,7
+iadl,IADL limitations,Physical health and care use,BJS (didimputation),1,0.198620425154069,0.0338090425010194,0.132354701852071,0.264886148456067,336095,93624,6375,estimated,7
+iadl,IADL limitations,Physical health and care use,BJS (didimputation),2,0.261506159088137,0.043960211499002,0.175344144550093,0.347668173626181,336095,93624,6375,estimated,7
+iadl,IADL limitations,Physical health and care use,BJS (didimputation),3,0.107093938098425,0.0426659481773206,0.0234686796708763,0.190719196525973,336095,93624,6375,estimated,7
+iadl,IADL limitations,Physical health and care use,BJS (didimputation),4,0.161985056854755,0.0556031592800957,0.0530028646657678,0.270967249043743,336095,93624,6375,estimated,7
+iadl,IADL limitations,Physical health and care use,Callaway-Sant'Anna (did),-4,-0.126703562641376,0.0374949030736257,-0.200193572665682,-0.0532135526170696,336095,93624,6375,estimated,7
+iadl,IADL limitations,Physical health and care use,Callaway-Sant'Anna (did),-3,-0.0930557342074713,0.0292614161862336,-0.150408109932489,-0.0357033584824535,336095,93624,6375,estimated,7
+iadl,IADL limitations,Physical health and care use,Callaway-Sant'Anna (did),-2,0,0,0,0,336095,93624,6375,observed_reference,7
+iadl,IADL limitations,Physical health and care use,Callaway-Sant'Anna (did),0,0.362658130932543,0.0379456881384734,0.288284582181136,0.437031679683951,336095,93624,6375,estimated,7
+iadl,IADL limitations,Physical health and care use,Callaway-Sant'Anna (did),1,0.409617069248508,0.0348523744999591,0.341306415228588,0.477927723268428,336095,93624,6375,estimated,7
+iadl,IADL limitations,Physical health and care use,Callaway-Sant'Anna (did),2,0.533232542698289,0.0515786231099688,0.43213844140275,0.634326643993827,336095,93624,6375,estimated,7
+iadl,IADL limitations,Physical health and care use,Callaway-Sant'Anna (did),3,0.3762247109071,0.058641804434992,0.261286774214516,0.491162647599684,336095,93624,6375,estimated,7
+iadl,IADL limitations,Physical health and care use,Callaway-Sant'Anna (did),4,0.456611570332068,0.0681911013611815,0.322957011664152,0.590266128999984,336095,93624,6375,estimated,7
+iadl,IADL limitations,Physical health and care use,Sun-Abraham (fixest),-4,-0.0900637315504952,0.0429559993143589,-0.174257490206639,-0.00586997289435166,327847,93618,6369,estimated,7
+iadl,IADL limitations,Physical health and care use,Sun-Abraham (fixest),-3,-0.151454755377208,0.0395148683899795,-0.228903897421568,-0.0740056133328481,327847,93618,6369,estimated,7
+iadl,IADL limitations,Physical health and care use,Sun-Abraham (fixest),-2,-0.195950659486144,0.0439068544550921,-0.282008094218124,-0.109893224754163,327847,93618,6369,estimated,7
+iadl,IADL limitations,Physical health and care use,Sun-Abraham (fixest),-1,0,0,0,0,327847,93618,6369,reference,7
+iadl,IADL limitations,Physical health and care use,Sun-Abraham (fixest),0,-0.129417370170293,0.0482670311787059,-0.224020751280556,-0.0348139890600289,327847,93618,6369,estimated,7
+iadl,IADL limitations,Physical health and care use,Sun-Abraham (fixest),1,0.185028669288043,0.0357959935323562,0.114868521964625,0.255188816611461,327847,93618,6369,estimated,7
+iadl,IADL limitations,Physical health and care use,Sun-Abraham (fixest),2,0.13905519846005,0.0635084673032603,0.0145786025456602,0.263531794374441,327847,93618,6369,estimated,7
+iadl,IADL limitations,Physical health and care use,Sun-Abraham (fixest),3,0.255287483688397,0.066790313813947,0.124378468613061,0.386196498763734,327847,93618,6369,estimated,7
+iadl,IADL limitations,Physical health and care use,Sun-Abraham (fixest),4,0.25472268305099,0.0650863092354284,0.12715351694955,0.38229184915243,327847,93618,6369,estimated,7
+formal_home_care,Formal home care,Physical health and care use,BJS (didimputation),-4,-0.00768393568512378,0.00852409905347146,-0.0243911698299279,0.00902329845968029,278308,84266,5062,estimated,8
+formal_home_care,Formal home care,Physical health and care use,BJS (didimputation),-3,-0.0115353969938811,0.00796188240798218,-0.0271406865135261,0.00406989252576402,278308,84266,5062,estimated,8
+formal_home_care,Formal home care,Physical health and care use,BJS (didimputation),-2,-0.0194816119052292,0.012057520704201,-0.0431143524854632,0.00415112867500481,278308,84266,5062,estimated,8
+formal_home_care,Formal home care,Physical health and care use,BJS (didimputation),-1,0,0,0,0,278308,84266,5062,reference,8
+formal_home_care,Formal home care,Physical health and care use,BJS (didimputation),0,0.0211181513331584,0.00894317177543929,0.00358953465329741,0.0386467680130194,278308,84266,5062,estimated,8
+formal_home_care,Formal home care,Physical health and care use,BJS (didimputation),1,0.0167239865903273,0.00767090973527582,0.00168900350918671,0.0317589696714679,278308,84266,5062,estimated,8
+formal_home_care,Formal home care,Physical health and care use,BJS (didimputation),2,0.035896778458959,0.0100301927301159,0.0162376007079318,0.0555559562099862,278308,84266,5062,estimated,8
+formal_home_care,Formal home care,Physical health and care use,BJS (didimputation),3,0.0468137085285951,0.0110460931780042,0.0251633658997069,0.0684640511574833,278308,84266,5062,estimated,8
+formal_home_care,Formal home care,Physical health and care use,BJS (didimputation),4,0.041685058458457,0.0129602013295032,0.0162830638526307,0.0670870530642832,278308,84266,5062,estimated,8
+formal_home_care,Formal home care,Physical health and care use,Callaway-Sant'Anna (did),-4,-0.0145630540167113,0.0100104313772521,-0.0341834995161254,0.00505739148270286,278308,84266,5062,estimated,8
+formal_home_care,Formal home care,Physical health and care use,Callaway-Sant'Anna (did),-3,-0.0203248541777348,0.00723242901993902,-0.0345004150568153,-0.00614929329865436,278308,84266,5062,estimated,8
+formal_home_care,Formal home care,Physical health and care use,Callaway-Sant'Anna (did),-2,0,0,0,0,278308,84266,5062,observed_reference,8
+formal_home_care,Formal home care,Physical health and care use,Callaway-Sant'Anna (did),0,0.048768378658665,0.00972106120523553,0.0297150986964034,0.0678216586209267,278308,84266,5062,estimated,8
+formal_home_care,Formal home care,Physical health and care use,Callaway-Sant'Anna (did),1,0.0468132305088482,0.00963991179497737,0.0279190033906925,0.0657074576270038,278308,84266,5062,estimated,8
+formal_home_care,Formal home care,Physical health and care use,Callaway-Sant'Anna (did),2,0.0735641365822301,0.0105375253531481,0.0529105868900599,0.0942176862744003,278308,84266,5062,estimated,8
+formal_home_care,Formal home care,Physical health and care use,Callaway-Sant'Anna (did),3,0.0878262214372172,0.0104143735931244,0.0674140491946934,0.108238393679741,278308,84266,5062,estimated,8
+formal_home_care,Formal home care,Physical health and care use,Callaway-Sant'Anna (did),4,0.0693583628098336,0.0139914483567383,0.0419351240306266,0.0967816015890407,278308,84266,5062,estimated,8
+formal_home_care,Formal home care,Physical health and care use,Sun-Abraham (fixest),-4,-0.0422059649669895,0.0107524589483481,-0.0632807845057518,-0.0211311454282272,273781,84266,5062,estimated,8
+formal_home_care,Formal home care,Physical health and care use,Sun-Abraham (fixest),-3,-0.0259254019421661,1470.06473028047,-2881.35279675165,2881.30094594777,273781,84266,5062,unstable_inference,8
+formal_home_care,Formal home care,Physical health and care use,Sun-Abraham (fixest),-2,-0.0546805143793888,0.0109634022886347,-0.0761687828651128,-0.0331922458936648,273781,84266,5062,estimated,8
+formal_home_care,Formal home care,Physical health and care use,Sun-Abraham (fixest),-1,0,0,0,0,273781,84266,5062,reference,8
+formal_home_care,Formal home care,Physical health and care use,Sun-Abraham (fixest),0,-0.0339299319332876,1229.0921016883,-2409.054449241,2408.98658937714,273781,84266,5062,unstable_inference,8
+formal_home_care,Formal home care,Physical health and care use,Sun-Abraham (fixest),1,0.00419034355919714,0.00862092699924557,-0.0127066733593242,0.0210873604777185,273781,84266,5062,estimated,8
+formal_home_care,Formal home care,Physical health and care use,Sun-Abraham (fixest),2,0.00975739799642894,1907.94224717008,-3739.55704705537,3739.57656185136,273781,84266,5062,unstable_inference,8
+formal_home_care,Formal home care,Physical health and care use,Sun-Abraham (fixest),3,0.00946733820481738,0.0214068413512954,-0.0324900708437216,0.0514247472533564,273781,84266,5062,estimated,8
+formal_home_care,Formal home care,Physical health and care use,Sun-Abraham (fixest),4,0.0392927390624362,0.0133174887787732,0.0131904610560407,0.0653950170688316,273781,84266,5062,estimated,8
+any_formal_care,Any formal care,Physical health and care use,BJS (didimputation),-4,-0.0136146122778864,0.00705219189178331,-0.0274369083857817,0.000207683830008838,333335,93033,6254,estimated,9
+any_formal_care,Any formal care,Physical health and care use,BJS (didimputation),-3,-0.0248691348351273,0.00681608593324547,-0.0382286632642884,-0.0115096064059662,333335,93033,6254,estimated,9
+any_formal_care,Any formal care,Physical health and care use,BJS (didimputation),-2,-0.00943396696057071,0.00895988042356288,-0.026995332590754,0.00812739866961254,333335,93033,6254,estimated,9
+any_formal_care,Any formal care,Physical health and care use,BJS (didimputation),-1,0,0,0,0,333335,93033,6254,reference,9
+any_formal_care,Any formal care,Physical health and care use,BJS (didimputation),0,0.0355502910993067,0.00771301852613561,0.0204327747880809,0.0506678074105325,333335,93033,6254,estimated,9
+any_formal_care,Any formal care,Physical health and care use,BJS (didimputation),1,0.0289821341924278,0.00676351364848797,0.0157256474413914,0.0422386209434642,333335,93033,6254,estimated,9
+any_formal_care,Any formal care,Physical health and care use,BJS (didimputation),2,0.0399177441392109,0.00848329600474231,0.0232904839699159,0.0565450043085058,333335,93033,6254,estimated,9
+any_formal_care,Any formal care,Physical health and care use,BJS (didimputation),3,0.0529257098537968,0.0091122142011414,0.0350657700195597,0.070785649688034,333335,93033,6254,estimated,9
+any_formal_care,Any formal care,Physical health and care use,BJS (didimputation),4,0.0300741449671892,0.0105648064376764,0.00936712434934354,0.0507811655850349,333335,93033,6254,estimated,9
+any_formal_care,Any formal care,Physical health and care use,Callaway-Sant'Anna (did),-4,-0.0207025999664511,0.00744181275655991,-0.0352885529693085,-0.00611664696359371,333335,93033,6254,estimated,9
+any_formal_care,Any formal care,Physical health and care use,Callaway-Sant'Anna (did),-3,-0.0326970848037927,0.00594358222978362,-0.0443465059741686,-0.0210476636334168,333335,93033,6254,estimated,9
+any_formal_care,Any formal care,Physical health and care use,Callaway-Sant'Anna (did),-2,0,0,0,0,333335,93033,6254,observed_reference,9
+any_formal_care,Any formal care,Physical health and care use,Callaway-Sant'Anna (did),0,0.0528448123657563,0.00855719599183141,0.0360727082217667,0.0696169165097459,333335,93033,6254,estimated,9
+any_formal_care,Any formal care,Physical health and care use,Callaway-Sant'Anna (did),1,0.0497589877453165,0.00754738583892984,0.034966111501014,0.0645518639896189,333335,93033,6254,estimated,9
+any_formal_care,Any formal care,Physical health and care use,Callaway-Sant'Anna (did),2,0.0754766618204242,0.00950617196155647,0.0568445647757735,0.0941087588650749,333335,93033,6254,estimated,9
+any_formal_care,Any formal care,Physical health and care use,Callaway-Sant'Anna (did),3,0.0884743295207092,0.0124556369863116,0.0640612810275384,0.11288737801388,333335,93033,6254,estimated,9
+any_formal_care,Any formal care,Physical health and care use,Callaway-Sant'Anna (did),4,0.0623531260808131,0.0128287909900125,0.0372086957403885,0.0874975564212376,333335,93033,6254,estimated,9
+any_formal_care,Any formal care,Physical health and care use,Sun-Abraham (fixest),-4,-0.0461686198472665,0.00935047241956455,-0.064495545789613,-0.02784169390492,325337,93028,6249,estimated,9
+any_formal_care,Any formal care,Physical health and care use,Sun-Abraham (fixest),-3,-0.0281201770606565,0.00786195226906075,-0.0435296035080155,-0.0127107506132974,325337,93028,6249,estimated,9
+any_formal_care,Any formal care,Physical health and care use,Sun-Abraham (fixest),-2,-0.0482994935382644,0.00936980767633863,-0.0666643165838881,-0.0299346704926406,325337,93028,6249,estimated,9
+any_formal_care,Any formal care,Physical health and care use,Sun-Abraham (fixest),-1,0,0,0,0,325337,93028,6249,reference,9
+any_formal_care,Any formal care,Physical health and care use,Sun-Abraham (fixest),0,-0.00950198665870642,0.0103007198623332,-0.0296913975888795,0.0106874242714666,325337,93028,6249,estimated,9
+any_formal_care,Any formal care,Physical health and care use,Sun-Abraham (fixest),1,0.0147457839496428,0.00791478814812196,-0.000767200820676212,0.0302587687199619,325337,93028,6249,estimated,9
+any_formal_care,Any formal care,Physical health and care use,Sun-Abraham (fixest),2,0.0367450756050006,0.0139808338430824,0.00934264127255915,0.064147509937442,325337,93028,6249,estimated,9
+any_formal_care,Any formal care,Physical health and care use,Sun-Abraham (fixest),3,0.0350132943735563,0.014405372270565,0.00677876472324896,0.0632478240238636,325337,93028,6249,estimated,9
+any_formal_care,Any formal care,Physical health and care use,Sun-Abraham (fixest),4,0.0353179792016768,0.0132881162731296,0.00927327130634285,0.0613626870970108,325337,93028,6249,estimated,9
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,BJS (didimputation),-4,-0.00094394708526422,0.00161984853369343,-0.00411885021130335,0.00223095604077491,332751,92805,6238,estimated,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,BJS (didimputation),-3,-0.000969155259698515,0.00124212309035661,-0.00340371651679747,0.00146540599740043,332751,92805,6238,estimated,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,BJS (didimputation),-2,-0.00205889212519309,0.00190376733434509,-0.00579027610050948,0.00167249185012329,332751,92805,6238,estimated,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,BJS (didimputation),-1,0,0,0,0,332751,92805,6238,reference,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,BJS (didimputation),0,0.000249146371818004,0.00149540499482843,-0.00268184741804573,0.00318014016168174,332751,92805,6238,estimated,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,BJS (didimputation),1,0.00328829474103059,0.00184777668045087,-0.000333347552653122,0.00690993703471429,332751,92805,6238,estimated,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,BJS (didimputation),2,0.000995300913551961,0.00175817830816495,-0.00245072857045134,0.00444133039755526,332751,92805,6238,estimated,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,BJS (didimputation),3,0.000965825745948019,0.00245161157636902,-0.00383933294373526,0.0057709844356313,332751,92805,6238,estimated,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,BJS (didimputation),4,0.000233810509016894,0.0021721429848962,-0.00402358974137966,0.00449121075941344,332751,92805,6238,estimated,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,Callaway-Sant'Anna (did),-4,0.000348763017999978,0.00139095416937177,-0.00237750715396869,0.00307503318996864,332751,92805,6238,estimated,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,Callaway-Sant'Anna (did),-3,-0.000913647758710799,0.00122203819775632,-0.00330884262631319,0.00148154710889159,332751,92805,6238,estimated,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,Callaway-Sant'Anna (did),-2,0,0,0,0,332751,92805,6238,observed_reference,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,Callaway-Sant'Anna (did),0,0.00241096971869764,0.00182317450962174,-0.00116245232016098,0.00598439175755625,332751,92805,6238,estimated,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,Callaway-Sant'Anna (did),1,0.00616118071845409,0.00227456111828648,0.00170304092661258,0.0106193205102956,332751,92805,6238,estimated,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,Callaway-Sant'Anna (did),2,0.00400058192981517,0.00166445997413625,0.000738240380508111,0.00726292347912222,332751,92805,6238,estimated,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,Callaway-Sant'Anna (did),3,0.00434953994392102,0.00248319864736766,-0.000517529404919586,0.00921660929276164,332751,92805,6238,estimated,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,Callaway-Sant'Anna (did),4,0.00389945414588255,0.00228231909021533,-0.000573891270939486,0.00837279956270459,332751,92805,6238,estimated,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,Sun-Abraham (fixest),-4,0.00211145176481908,0.00202740782151193,-0.00186226756534429,0.00608517109498246,324755,92800,6233,estimated,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,Sun-Abraham (fixest),-3,-0.00125399220953445,0.00172383301063284,-0.00463270491037481,0.00212472049130591,324755,92800,6233,estimated,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,Sun-Abraham (fixest),-2,-0.000807703819818503,0.00172828073510681,-0.00419513406062785,0.00257972642099084,324755,92800,6233,estimated,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,Sun-Abraham (fixest),-1,0,0,0,0,324755,92800,6233,reference,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,Sun-Abraham (fixest),0,0.000512869526847417,0.00196033072455998,-0.00332937869329015,0.00435511774698498,324755,92800,6233,estimated,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,Sun-Abraham (fixest),1,0.00364633593565842,0.00208645708727397,-0.000443119955398557,0.0077357918267154,324755,92800,6233,estimated,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,Sun-Abraham (fixest),2,0.00387515078104651,0.00289825074056781,-0.00180542067046639,0.00955572223255941,324755,92800,6233,estimated,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,Sun-Abraham (fixest),3,0.00327596069954405,0.00480985737434927,-0.00615135975418053,0.0127032811532686,324755,92800,6233,estimated,10
+nursing_home_12m,Nursing home in last 12 months,Physical health and care use,Sun-Abraham (fixest),4,0.000217702935089603,0.00224201211697498,-0.00417664081418136,0.00461204668436056,324755,92800,6233,estimated,10

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bassoli et al. y nuestro estudio de viudedad</title>
+  <style>
+    :root {
+      --ink: #20252b;
+      --muted: #5f6872;
+      --line: #ccd2d8;
+      --paper: #ffffff;
+      --wash: #f4f6f7;
+      --blue: #155e75;
+      --green: #176b4d;
+      --red: #9b3b35;
+      --gold: #8a641b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--wash);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 17px;
+      line-height: 1.58;
+      letter-spacing: 0;
+    }
+    main {
+      width: min(1120px, calc(100% - 32px));
+      margin: 28px auto 56px;
+      padding: 44px 52px 56px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+    }
+    h1, h2, h3 { line-height: 1.2; letter-spacing: 0; }
+    h1 { margin: 0 0 8px; font-size: 2.35rem; }
+    h2 { margin: 2.1rem 0 .65rem; font-size: 1.55rem; border-bottom: 1px solid var(--line); padding-bottom: .3rem; }
+    h3 { margin: 1.45rem 0 .4rem; font-size: 1.15rem; color: var(--blue); }
+    p { margin: .65rem 0; }
+    a { color: var(--blue); }
+    code { font-family: Consolas, monospace; font-size: .9em; }
+    .subtitle { color: var(--muted); margin: 0 0 1.5rem; }
+    .verdict, .warning, .proposal {
+      margin: 1.15rem 0;
+      padding: 16px 18px;
+      border-left: 5px solid var(--green);
+      background: #edf6f1;
+    }
+    .warning { border-color: var(--red); background: #fbf1f0; }
+    .proposal { border-color: var(--gold); background: #faf5e9; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.4rem; font-size: .92rem; }
+    th, td { border: 1px solid var(--line); padding: 9px 10px; vertical-align: top; text-align: left; }
+    th { background: #e9eef0; }
+    tbody tr:nth-child(even) { background: #fafbfb; }
+    ul, ol { margin: .55rem 0 1rem 1.4rem; padding: 0; }
+    li { margin: .35rem 0; }
+    .good { color: var(--green); font-weight: bold; }
+    .risk { color: var(--red); font-weight: bold; }
+    .small { color: var(--muted); font-size: .88rem; }
+    .nowrap { white-space: nowrap; }
+    @media (max-width: 760px) {
+      main { width: 100%; margin: 0; padding: 24px 18px 40px; border: 0; }
+      h1 { font-size: 1.8rem; }
+      table { display: block; overflow-x: auto; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Bassoli et al. y nuestro estudio de viudedad</h1>
+  <p class="subtitle">Comparación de enfoque, identificación, resultados y estrategia de publicación. El “estudio propio” integra <code>Paper-widowhood</code> y <code>viudedad</code>. Revisión del 4 de agosto de 2026.</p>
+
+  <div class="verdict">
+    <strong>Conclusión ejecutiva.</strong> Bassoli, Eibich y Zai ofrecen un paper más concentrado y pulido sobre <em>salud mental y adaptación</em>. Nuestro resultado de EURO-D replica casi exactamente su trayectoria, lo que es una excelente validación, pero no constituye por sí solo una aportación nueva. Nuestro espacio publicable está en una pregunta distinta: la muerte del cónyuge como pérdida de producción doméstica de salud, compañía y cuidado, con consecuencias sobre depresión, soledad, funcionamiento, demanda de cuidados formales y mortalidad. La metodología óptima combina su tratamiento explícito de la anticipación y su <code>Callaway-Sant'Anna</code> con nuestras mejores piezas: estimación por imputación, timing mensual, medición funcional y de cuidados, selección por mortalidad, diagnósticos de soporte y validación limitada con SOEP.
+  </div>
+
+  <h2>1. Qué pregunta responde cada estudio</h2>
+  <table>
+    <thead><tr><th>Dimensión</th><th>Bassoli, Eibich y Zai</th><th>Nuestro estudio integrado</th></tr></thead>
+    <tbody>
+      <tr><td>Pregunta central</td><td>Cuál es el efecto dinámico de perder al cónyuge sobre la depresión y cuánto tarda la adaptación.</td><td>Cómo la pérdida del cónyuge altera la salud mental, la independencia funcional, la soledad, el cuidado formal y la supervivencia.</td></tr>
+      <tr><td>Marco conceptual</td><td>Duelo, anticipación y adaptación psicológica; participación social como posible explicación de la recuperación.</td><td>El cónyuge como input de producción doméstica de salud: compañía, vigilancia, ayuda instrumental y cuidado informal.</td></tr>
+      <tr><td>Contribución empírica</td><td>Dinámica de EURO-D y depresión; heterogeneidad por sexo, edad, región, lazos familiares, renta y pensión de supervivencia.</td><td>Secuencia desde shock mental agudo hasta deterioro funcional, cuidado formal y mortalidad; selección y validación en panel anual.</td></tr>
+      <tr><td>Riesgo de solapamiento</td><td colspan="2">Muy alto si nuestro paper se presenta como “efecto de la viudedad sobre la depresión en SHARE”. Mucho menor si EURO-D es el resultado de referencia y el centro es la transición de cuidado y funcionamiento.</td></tr>
+    </tbody>
+  </table>
+
+  <p>Bassoli et al. usan SHARE 2004-2022, exactamente el mismo entorno empírico general. Por ello, cambiar únicamente el estimador, añadir algunos países o mostrar más heterogeneidades no bastaría para justificar otro paper. La diferencia debe estar en el <strong>estimando sustantivo</strong>, los outcomes y el mecanismo económico.</p>
+
+  <h2>2. Datos, muestra y diseño</h2>
+  <table>
+    <thead><tr><th>Elemento</th><th>Bassoli et al.</th><th><code>Paper-widowhood</code></th><th><code>viudedad</code></th></tr></thead>
+    <tbody>
+      <tr><td>Datos</td><td>SHARE v9, olas 1-9, 2004-2022, 28 países incluidos Israel.</td><td>SHARE 2004-2022 y SOEP anual.</td><td>SHARE 2004-2022.</td></tr>
+      <tr><td>Muestra</td><td>Solo personas inicialmente casadas cuya transición a viudedad se observa; edad 50-90.</td><td>Panel completo con nunca tratados y tratados.</td><td>Panel completo con nunca y todavía no tratados para imputar el contrafactual.</td></tr>
+      <tr><td>Tamaño</td><td>6.739 personas; 27.180 persona-olas; media de 3 olas antes y 2,70 después.</td><td>158.860 personas, 477.612 persona-olas y unas 13.164 transiciones declaradas.</td><td>Mismo universo; 13.154 muertes válidas y 9.620 tratados con observación pre y post.</td></tr>
+      <tr><td>Comparación principal</td><td>Viudos tempranos frente a personas que enviudarán más tarde; excluye nunca tratados.</td><td>Sun-Abraham con nunca tratados; también stacked DiD y otros diagnósticos.</td><td>Contrafactual estimado en observaciones no tratadas mediante imputación tipo BJS.</td></tr>
+      <tr><td>Referencia</td><td><code>t=-2</code>; estima <code>t=-1</code> como posible anticipación.</td><td><code>t=-1</code>.</td><td><code>t=-1</code>; agrega ventanas <code>-4:-2</code>, <code>0:2</code> y <code>3:4</code>.</td></tr>
+      <tr><td>Estimador principal</td><td>Callaway-Sant'Anna por IPW, controles todavía no tratados, panel no equilibrado y errores agrupados por persona.</td><td>Sun-Abraham interaction-weighted implementado en Python.</td><td>Imputación inspirada en Borusyak-Jaravel-Spiess, con individuo y país-ola en la primera etapa.</td></tr>
+      <tr><td>Robustez de estimador</td><td>TWFE, Sun-Abraham, Borusyak-Jaravel-Spiess y de Chaisemartin-D'Haultfoeuille.</td><td>Stacked DiD y una aproximación simple a Callaway-Sant'Anna.</td><td>TWFE, Callaway-Sant'Anna y Sun-Abraham; este último presenta inestabilidad numérica en la versión anual actual.</td></tr>
+      <tr><td>Timing</td><td>Año de entrevista menos año de muerte, ventana <code>[-5,+5]</code>.</td><td>Año calendario, principalmente <code>[-3,+3]</code>.</td><td>Año calendario <code>[-4,+4]</code>, con sensibilidad de tiempo continuo a partir de mes de entrevista y muerte.</td></tr>
+      <tr><td>Pesos y FE</td><td>Edad; la ecuación conceptual incluye individuo y año. <code>csdid</code> construye ATT grupo-tiempo por IPW.</td><td>Individuo, año y edad cuadrática centrada.</td><td>Pesos SHARE, edad y edad cuadrática; individuo y país-ola.</td></tr>
+    </tbody>
+  </table>
+
+  <h3>2.1 Lo mejor del diseño de Bassoli</h3>
+  <ul>
+    <li><span class="good">Anticipación bien tratada:</span> elegir <code>t=-2</code> evita usar como contrafactual un año inmediatamente anterior que puede contener enfermedad terminal, cuidado o duelo anticipado.</li>
+    <li><span class="good">Estimador canónico:</span> su especificación principal usa una implementación reconocida de Callaway-Sant'Anna y evita comparaciones prohibidas con ya tratados.</li>
+    <li><span class="good">Estimando limpio y fácil de explicar:</span> compara el momento de la pérdida entre personas que acabarán experimentándola, reduciendo la distancia estructural respecto de quienes nunca enviudan.</li>
+    <li><span class="good">Triangulación amplia:</span> muestra que el patrón agudo aparece con cuatro familias modernas de event study, aunque la velocidad de adaptación varía.</li>
+  </ul>
+
+  <h3>2.2 Límites de su identificación</h3>
+  <ul>
+    <li>Excluir a nunca tratados no elimina la necesidad de comparabilidad: exige que, condicionalmente, las cohortes que enviudan antes y después hubieran seguido tendencias similares y que el momento de la muerte sea cuasi aleatorio.</li>
+    <li>La enfermedad terminal puede afectar simultáneamente al momento de la muerte y a la salud del superviviente. La ausencia de leads significativos tiene poca potencia con intervalos de confianza amplios y no prueba por sí sola exogeneidad.</li>
+    <li>SHARE es bienal e irregular, aunque el event time se presenta por año. Los puntos anuales no proceden de observar a cada persona cada año, sino de distintas combinaciones de cohortes, países e intervalos entre entrevistas.</li>
+    <li>En la ola 7 imputan 2016 como año de muerte en unos 900 casos sin fecha, alrededor del 13% de sus personas. Esto puede desplazar observaciones entre <code>t=-1</code>, <code>t=0</code> y <code>t=1</code>. Su comprobación excluye Hungría y Estonia, pero no elimina todos los casos imputados.</li>
+    <li>El cuestionario de fin de vida solo está disponible para 5.226 de 6.739 fallecimientos de cónyuges y se responde mediante proxy.</li>
+  </ul>
+
+  <div class="proposal"><strong>Decisión recomendada.</strong> Adoptar <code>t=-2</code> como referencia principal o coprincipal y mostrar <code>t=-1</code> como periodo de anticipación. Mantener además la especificación mensual de <code>viudedad</code>. Presentar los periodos como fases: pretratamiento lejano <code>-4:-2</code>, anticipación <code>-1</code>, impacto agudo <code>0:2</code> y persistencia <code>3:4</code>. Esta estructura es más honesta con un panel bienal que una lectura literal de doce coeficientes “anuales”.</div>
+
+  <h2>3. Comparación de resultados</h2>
+  <table>
+    <thead><tr><th>Resultado</th><th>Bassoli et al.</th><th>Nuestros resultados</th><th>Lectura conjunta</th></tr></thead>
+    <tbody>
+      <tr><td>EURO-D</td><td><code>t=0</code>: 0,929; <code>t=1</code>: 1,471; <code>t=2</code>: 0,276; referencia <code>-2</code>.</td><td>Sun-Abraham: 1,088 y 1,316 en <code>t=0,1</code>. Imputación: 0,885, 1,549 y 0,588 en <code>t=0,1,2</code>; media 0-2: 1,050.</td><td>Replicación cuantitativa excepcional: shock cercano a un síntoma en el año de la muerte y máximo de 1,3-1,5 después.</td></tr>
+      <tr><td>Depresión binaria</td><td>+15,1 pp en <code>t=0</code> y +22,2 pp en <code>t=1</code>.</td><td>Disponible como outcome secundario; el núcleo propio usa EURO-D continuo.</td><td>Conviene incluirlo como traducción clínica, pero no como contribución diferencial.</td></tr>
+      <tr><td>Adaptación</td><td>Afirma retorno al nivel basal en tres años.</td><td>EURO-D cae tras el máximo; soledad permanece elevada y función/cuidado empeoran más lentamente.</td><td>La recuperación mental no implica recuperación global del hogar ni de la salud.</td></tr>
+      <tr><td>Soledad</td><td>No es outcome central.</td><td>Media 0-2: +0,797; media 3-4: +0,824.</td><td>Resultado distintivo que conecta la pérdida afectiva con el mecanismo doméstico y social.</td></tr>
+      <tr><td>IADL</td><td>Solo aparece como covariable del análisis de mortalidad.</td><td>Media 0-2: +0,201 limitaciones; trayectoria creciente, con sensibilidad preevento.</td><td>Extensión sustantiva central, aunque debe distinguir deterioro previo de efecto posterior.</td></tr>
+      <tr><td>Cuidado formal</td><td>No estudia cuidado recibido; solo si el superviviente ayudó a alguien.</td><td>+1,9 pp en 0-2 y +5,0 pp en 3-4.</td><td>Principal resultado económico propio; requiere medir mejor cuidado informal y composición del hogar.</td></tr>
+      <tr><td>Mortalidad</td><td>13,5% de la muestra muere; un matching compara su muestra con el resto de SHARE.</td><td>Event study directo: +7,4 pp en 0-2 y +12,6 pp en 3-4; outcomes compuestos e IPCW.</td><td>Nuestro tratamiento de selección es más completo y puede convertirse en contribución sustantiva.</td></tr>
+      <tr><td>SOEP</td><td>No utiliza validación externa.</td><td>Panel anual: satisfacción vital -0,843, tristeza +1,242, felicidad -0,796 y renta post-gobierno -0,593 en <code>t=0</code>.</td><td>Valida calendario y dirección psicológica/económica, no replica EURO-D ni el uso de cuidados.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="warning">
+    <strong>La adaptación de Bassoli debe describirse con más cautela.</strong> Su Tabla A1 presenta EURO-D igual a 0,276 en <code>t=2</code> (no significativo), 0,509 en <code>t=3</code> (significativo al 1%), -0,255 en <code>t=4</code> y 0,468 en <code>t=5</code>. Por tanto, no hay una caída monotónica ni un retorno inequívoco exactamente al tercer año. El mensaje correcto es “fuerte atenuación y evidencia limitada de persistencia”, no adaptación completa demostrada punto por punto.
+  </div>
+
+  <h2>4. Heterogeneidad y mecanismos</h2>
+  <h3>4.1 Qué hace mejor Bassoli</h3>
+  <ul>
+    <li>Encuentra impactos medios similares por sexo, pero una interacción edad-sexo sugerente: el efecto es mayor en hombres jóvenes y en mujeres de más edad.</li>
+    <li>Presenta patrones por cuatro regiones y una adaptación aparentemente más lenta en Europa oriental.</li>
+    <li>Relaciona la dinámica con la fortaleza cultural de los lazos familiares y explora la generosidad de las pensiones de supervivencia.</li>
+    <li>Usa duración y causa de la enfermedad del cónyuge y excluye 2.485 muertes precedidas por más de un año de enfermedad.</li>
+    <li>Examina participación en clubes, voluntariado, actividades recreativas, medicación para ansiedad e ítems individuales de EURO-D.</li>
+  </ul>
+
+  <h3>4.2 Qué debe interpretarse como sugestivo</h3>
+  <p>Los incrementos de clubes y voluntariado ocurren después del tratamiento. Mostrar que ambas variables suben a la vez que EURO-D baja no identifica que una cause la otra: pueden responder a selección de supervivientes, adaptación no observada o políticas y redes locales. Además, “haber ayudado a alguien en los últimos doce meses” no mide específicamente el cuidado prestado al cónyuge. No basta para descartar una carga de cuidado terminal.</p>
+
+  <p>Sus particiones regionales, culturales y de pensiones contienen pocos eventos y muchas comparaciones. Los autores reconocen intervalos amplios y diferencias generalmente no significativas. Son buenas hipótesis y una presentación atractiva, pero no deberían convertirse en conclusiones institucionales fuertes.</p>
+
+  <h3>4.3 Nuestra ventaja potencial</h3>
+  <p><code>viudedad</code> modela la salud previa del cónyuge y una probabilidad de muerte a tres años; <code>Paper-widowhood</code> añade indicadores transparentes de mala salud, cuidados y red familiar. Esto permite separar contextos de pérdida tras enfermedad prolongada y pérdida menos anticipable con más riqueza que Bassoli. Sin embargo, el riesgo predicho debe obtenerse fuera de muestra y tratarse como descriptor, no como instrumento ni como asignación aleatoria.</p>
+
+  <p>La mejor extensión sería medir directamente antes y después: ayuda prestada por el cónyuge, ayuda recibida de hijos, horas o intensidad de cuidado, convivencia, vivir solo, institucionalización y cuidado formal. Entonces podríamos evaluar una verdadera reorganización de inputs de cuidado, en vez de inferirla solo a partir de IADL y uso formal.</p>
+
+  <h2>5. Fortalezas relativas</h2>
+  <table>
+    <thead><tr><th>Bassoli es más fuerte en…</th><th>Nosotros somos más fuertes en…</th></tr></thead>
+    <tbody>
+      <tr><td>Una pregunta focal y una narrativa fácil de seguir.</td><td>Una pregunta de economía de la salud más novedosa y amplia en consecuencias reales.</td></tr>
+      <tr><td>Elección explícita de <code>t=-2</code> por duelo anticipado.</td><td>Timing mensual y diagnósticos de irregularidad, soporte individual y cobertura de países.</td></tr>
+      <tr><td>Callaway-Sant'Anna oficial como estimador principal.</td><td>Triangulación con imputación, Sun-Abraham y stacked DiD sobre un universo mucho mayor.</td></tr>
+      <tr><td>Uso de causa y duración de la enfermedad terminal.</td><td>Salud longitudinal del cónyuge y posibilidad de modelar anticipabilidad de forma más rica.</td></tr>
+      <tr><td>Heterogeneidad de edad-sexo y participación social.</td><td>Soledad, función, cuidados, ingresos y SOEP anual.</td></tr>
+      <tr><td>Manuscrito concentrado y apéndice coherente.</td><td>Mortalidad directa, IPCW y desenlaces compuestos que evitan analizar solo supervivientes.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>6. Metodología recomendada</h2>
+  <ol>
+    <li><strong>Predefinir el estimando.</strong> Efecto de la transición a viudedad sobre el superviviente observado, separando salud mental, funcionamiento y cuidado. Declarar aparte el efecto total que incorpora la muerte del superviviente.</li>
+    <li><strong>Fijar tres outcomes principales.</strong> EURO-D como benchmark replicable, IADL como independencia funcional y cualquier cuidado formal como respuesta del sistema. Soledad, ADL, CASP, depresión binaria y renta quedarían como secundarios.</li>
+    <li><strong>Usar imputación BJS como principal</strong> en el panel amplio, pero validar la inferencia mediante paquete canónico o bootstrap agrupado por individuo. Mantener persona y país-ola, y justificar con claridad los pesos.</li>
+    <li><strong>Replicar exactamente Bassoli.</strong> Añadir una especificación Callaway-Sant'Anna oficial, solo con quienes eventualmente enviudan, controles todavía no tratados, ventana <code>[-5,+5]</code> y referencia <code>-2</code>. Esto separará diferencias de muestra de diferencias de estimador.</li>
+    <li><strong>Triangular sobre una muestra armonizada.</strong> Comparar BJS, Callaway-Sant'Anna y Sun-Abraham con el mismo outcome, fechas, referencia, ventana y reglas de inclusión. Stacked DiD puede quedar como robustez adicional.</li>
+    <li><strong>Tratar el tiempo honestamente.</strong> Mostrar fases agregadas y una sensibilidad mensual; documentar observaciones, personas y cohortes que contribuyen a cada event time. Mantener el análisis de países presentes en todas las olas como robustez, no como solución total al panel incompleto.</li>
+    <li><strong>Resolver fecha de muerte faltante.</strong> Identificar explícitamente los casos con año imputado en ola 7 y repetir resultados excluyéndolos, asignando intervalos plausibles o usando timing de estado civil por entrevistas.</li>
+    <li><strong>Integrar mortalidad.</strong> Mantener event study de muerte, IPCW y outcomes compuestos. Añadir attrition por otras causas y presentar bounds o análisis de sensibilidad si es factible.</li>
+    <li><strong>Medir el mecanismo de cuidado.</strong> Construir trayectorias de cuidado informal recibido y prestado, ayuda filial, convivencia y formalización. No llamar “sustitución” al aumento de cuidado formal hasta observar la caída del input informal.</li>
+    <li><strong>Controlar multiplicidad.</strong> Jerarquizar outcomes y heterogeneidades antes de estimar; conservar Benjamini-Hochberg y exigir tests formales de diferencias entre subgrupos.</li>
+    <li><strong>Usar SOEP de forma acotada.</strong> Validación externa del impacto psicológico y económico en un panel anual. No fabricar un índice de depresión buscando significación; cualquier índice debe definirse por teoría o entrenarse y validarse en muestras separadas.</li>
+  </ol>
+
+  <h2>7. Cómo hacer un paper claramente diferente</h2>
+  <div class="proposal">
+    <strong>Pregunta recomendada.</strong> ¿Cómo transforma la muerte del cónyuge la producción doméstica de salud en la vejez, desde el shock mental y la pérdida de compañía hasta el deterioro funcional, la reorganización de cuidados y la mortalidad del superviviente?
+  </div>
+
+  <p><strong>Título de trabajo:</strong> <em>Widowhood as a Household Health-Production Shock: Mental Health, Functional Decline, and Formal Care in Europe</em>.</p>
+
+  <h3>7.1 Diferencia intelectual</h3>
+  <p>Bassoli pregunta si la salud mental se recupera. Nosotros debemos preguntar qué ocurre con la capacidad de vivir de forma independiente y quién sustituye los inputs que aportaba el cónyuge. La similitud en EURO-D sería el punto de partida: “replicamos el shock psicológico conocido y mostramos que la aparente adaptación mental convive con soledad persistente, deterioro funcional, mayor cuidado formal y mortalidad”.</p>
+
+  <h3>7.2 Estructura del artículo</h3>
+  <ol>
+    <li>Motivación económica: hogar, producción de salud y cuidado informal.</li>
+    <li>Datos y construcción de la transición, incluida la irregularidad de SHARE.</li>
+    <li>Diseño, estimandos, anticipación y selección.</li>
+    <li>Benchmark de salud mental y comparación directa con Bassoli.</li>
+    <li>Resultados principales: soledad, IADL y cuidado formal.</li>
+    <li>Mecanismo: inputs de cuidado, convivencia y salud previa del cónyuge.</li>
+    <li>Mortalidad, attrition, IPCW y outcomes compuestos.</li>
+    <li>Robustez de estimadores, países con cobertura completa y SOEP.</li>
+  </ol>
+
+  <h3>7.3 Qué no llevaría al centro</h3>
+  <ul>
+    <li>Una batería extensa de heterogeneidad regional, sexo, riqueza, hijos y regímenes: coincide con Bassoli y aumenta el riesgo de resultados escogidos ex post.</li>
+    <li>La adaptación de EURO-D como titular: es una replicación, no la novedad.</li>
+    <li>Resultados materiales muy amplios sin un mecanismo común. Renta y pensiones encajan mejor en apéndice o validación SOEP.</li>
+    <li>Afirmaciones causales sobre muerte “inesperada” basadas en riesgo predicho.</li>
+    <li>Una explicación causal de adaptación mediante voluntariado sin diseño de mediación.</li>
+  </ul>
+
+  <h2>8. Prioridades antes de escribir la versión de envío</h2>
+  <ol>
+    <li><span class="risk">Crítica:</span> replicar la especificación exacta de Bassoli y reconciliar muestra, referencia y timing.</li>
+    <li><span class="risk">Crítica:</span> validar la inferencia BJS y armonizar estimadores en una muestra común.</li>
+    <li><span class="risk">Crítica:</span> comprobar y tratar por separado los años de muerte imputados en ola 7.</li>
+    <li><strong>Alta:</strong> construir medidas directas de cuidado informal, convivencia y ayuda de hijos.</li>
+    <li><strong>Alta:</strong> mantener mortalidad, IPCW y outcomes compuestos en el cuerpo principal.</li>
+    <li><strong>Media:</strong> añadir tablas de soporte por event time y robustez de países con cobertura completa.</li>
+    <li><strong>Media:</strong> decidir si SOEP aporta outcomes comparables suficientes; si no, reducirlo a una sección breve.</li>
+  </ol>
+
+  <h2>9. Veredicto final</h2>
+  <p>Bassoli et al. tienen hoy el mejor paper sobre <strong>depresión y adaptación tras la viudedad en SHARE</strong>. Debemos aprender de su disciplina narrativa, su referencia <code>t=-2</code>, el uso de Callaway-Sant'Anna y la explotación del cuestionario de fin de vida. No conviene competir con ellos en exactamente ese terreno.</p>
+
+  <p>Nuestro material permite un paper potencialmente más ambicioso y diferente: el shock mental está extraordinariamente replicado, pero la contribución propia empieza donde termina la suya. La persistencia de la soledad, la pérdida de independencia, el recurso a cuidado formal y la mortalidad muestran que “adaptarse” psicológicamente no equivale a restaurar la producción de salud del hogar. Esa es la idea con mayor identidad, relevancia para economía de la salud y probabilidad de publicación.</p>
+
+  <h2>10. Documentos y referencias</h2>
+  <p class="small">La revisión se basa en el <a href="../references/dp18027.pdf">artículo local de Bassoli et al.</a>, incluido su apéndice; el <a href="informe_comparativo_repositorios_viudedad.html">informe previo de ambos repositorios</a>; el <a href="share/widowhood_master_paper_summary_es.html">resumen maestro SHARE</a>; la <a href="share/widowhood_complete_country_robustness.html">robustez de países completos</a>; el <a href="soep/soep_widowhood_paper_draft.html">borrador SOEP</a>; y el <a href="../../viudedad/paper/widowhood_health_care_share.pdf">manuscrito de <code>viudedad</code></a>. Se revisaron resultados y código ya producidos; no se reestimaron los modelos para este informe.</p>
+  <ol class="small">
+    <li>E. Bassoli, P. Eibich y X. Zai, “The Mental Health Consequences of Spousal Bereavement,” IZA Discussion Paper 18027, 2025. <a href="https://www.iza.org/publications/dp/18027/the-mental-health-consequences-of-spousal-bereavement">Ficha IZA</a>.</li>
+    <li>B. Callaway y P. H. C. Sant'Anna, “Difference-in-Differences with Multiple Time Periods,” <em>Journal of Econometrics</em>, vol. 225, no. 2, pp. 200-230, 2021. <a href="https://doi.org/10.1016/j.jeconom.2020.12.001">DOI</a>.</li>
+    <li>K. Borusyak, X. Jaravel y J. Spiess, “Revisiting Event-Study Designs: Robust and Efficient Estimation,” <em>Review of Economic Studies</em>, vol. 91, no. 6, pp. 3253-3285, 2024. <a href="https://doi.org/10.1093/restud/rdae007">DOI</a>.</li>
+    <li>L. Sun y S. Abraham, “Estimating Dynamic Treatment Effects in Event Studies with Heterogeneous Treatment Effects,” <em>Journal of Econometrics</em>, vol. 225, no. 2, pp. 175-199, 2021. <a href="https://doi.org/10.1016/j.jeconom.2020.09.006">DOI</a>.</li>
+    <li>L. M. Peña-Longobardo, B. Rodríguez-Sánchez y J. Oliva-Moreno, “The Impact of Widowhood on Wellbeing, Health, and Care Use: A Longitudinal Analysis across Europe,” <em>Economics &amp; Human Biology</em>, vol. 43, 101049, 2021. <a href="https://doi.org/10.1016/j.ehb.2021.101049">DOI</a>.</li>
+  </ol>
+</main>
+</body>
+</html>

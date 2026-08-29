@@ -1,0 +1,13 @@
+sample,metric,n_persons,share_pct
+Todos los paises,event_time = -1,4122,35.45196525328976
+Todos los paises,event_time = 0,3156,27.143717209942377
+Todos los paises,event_time = 1,3767,32.398727100713856
+Todos los paises,any pre,9500,81.70637309710158
+Todos los paises,any post,9243,79.49600068805367
+Todos los paises,any pre and any post,7116,61.202373785155245
+Paises completos 2011-2022,event_time = -1,2967,36.90298507462686
+Paises completos 2011-2022,event_time = 0,2330,28.980099502487562
+Paises completos 2011-2022,event_time = 1,2680,33.333333333333336
+Paises completos 2011-2022,any pre,6811,84.7139303482587
+Paises completos 2011-2022,any post,6470,80.4726368159204
+Paises completos 2011-2022,any pre and any post,5241,65.18656716417911

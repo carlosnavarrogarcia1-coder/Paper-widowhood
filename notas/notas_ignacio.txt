@@ -1,0 +1,97 @@
+Tareas pendientes
+==================
+
+- Explorar si en los datos brutos de SHARE estan disponibles los 12 items individuales de CASP-12 y, si es asi, preparar un analisis del impacto de la viudedad item a item.
+- Cuando esten disponibles los datos SOEP, explorar indicadores alternativos de malestar/depresion a partir de variables de bienestar, felicidad, salud mental, salud subjetiva y otras variables relacionadas. Probar combinaciones transparentemente, evaluar tendencias paralelas y comparabilidad con SHARE, y usar el mejor indicador conceptualmente defendible para la validacion externa.
+- Ya se ha preparado un diagnostico/robustez restringiendo SHARE a paises presentes en todas las olas regulares del analisis principal 2011-2022. La idea es comprobar que los resultados no dependen de paises que entran tarde o faltan en algunas olas. Esta restriccion mejora la comparabilidad entre paises, aunque no resuelve por completo la no anualidad de SHARE; por eso debe combinarse con diagnosticos de cobertura individual y validacion SOEP. El informe replica tablas y graficos comparando muestra general vs muestra restringida, incluyendo soporte por event_time, cobertura individual, grafico tipo supervivencia, primera observacion post y event studies comparativos para EURO-D, CASP, salud subjetiva, loneliness, ADL e IADL. Informe: docs/share/widowhood_complete_country_robustness.html.
+
+Idea de paper: SHARE como analisis principal y SOEP como validacion
+-------------------------------------------------------------------
+
+La estrategia que parece mas prometedora para un paper Q1 es usar SHARE como base principal del analisis y SOEP como validacion externa.
+
+SHARE aporta el valor principal del paper: muestra europea, comparacion internacional, heterogeneidad por paises/regimenes de bienestar, riqueza, familia, sexo, edad y salud previa del conyuge. Tambien permite analizar outcomes especialmente relevantes como EURO-D, CASP, salud subjetiva, ADL/IADL e ingresos.
+
+El problema metodologico de SHARE es que no es un panel anual perfecto. Las entrevistas no se hacen todos los anos en todos los paises ni para todos los individuos. Por tanto, el tiempo relativo al evento se mide en anos calendario respecto al fallecimiento del conyuge, no necesariamente en entrevistas consecutivas.
+
+SOEP puede utilizarse como validacion externa porque es un panel aleman mucho mas completo y con mejor frecuencia temporal. La idea seria mostrar que los resultados baseline de SHARE se replican razonablemente bien en SOEP para outcomes comparables. Esto no sustituye a SHARE, pero ayuda a defender que los patrones principales no son simplemente un artefacto de la periodicidad irregular de SHARE.
+
+La comparacion ideal seria:
+- SHARE Alemania vs SOEP Alemania, para comparar dos fuentes en un mismo pais.
+- SHARE Europa vs SOEP Alemania, como triangulacion mas amplia.
+
+El mensaje del paper podria ser: SHARE proporciona la amplitud internacional y la heterogeneidad sustantiva; SOEP proporciona una comprobacion de robustez temporal con un panel mas completo.
+
+Diagnosticos pendientes sobre la periodicidad irregular de SHARE
+---------------------------------------------------------------
+
+Motivacion:
+En SHARE las entrevistas no son anuales en todos los paises ni para todos los individuos. Por tanto, el event_time usado en el analisis se define como anos calendario respecto al fallecimiento del conyuge:
+
+event_time = survey_year - partner_deceased_year
+
+Esto implica que event_time = -1 no siempre equivale a "la entrevista anterior al fallecimiento", sino al ano calendario anterior a la muerte. Una persona puede estar observada en -3 y +2, por ejemplo, sin tener observaciones en -1, 0 o +1.
+
+Analisis adicionales necesarios:
+
+1. Soporte por ano relativo al evento.
+Calcular cuantas observaciones y cuantas personas tratadas hay en cada event_time, especialmente dentro de la ventana principal -3 a +3, y tambien en ventanas mas amplias como -5 a +5.
+
+2. Cobertura individual dentro de la ventana principal.
+Para cada persona tratada, contar cuantos de los 7 anos relativos incluidos en el analisis principal (-3, -2, -1, 0, 1, 2, 3) estan observados. Representarlo como histograma o tabla:
+1/7, 2/7, ..., 7/7 anos observados.
+
+3. Presencia de observaciones clave y grafico de retencion por cobertura.
+Calcular:
+- porcentaje de tratados con observacion en event_time = -1;
+- porcentaje con observacion en event_time = 0;
+- porcentaje con observacion en event_time = 1;
+- porcentaje con al menos una observacion pre-fallecimiento;
+- porcentaje con al menos una observacion post-fallecimiento;
+- porcentaje con al menos una observacion pre y una post.
+
+Ademas, construir un grafico de porcentaje de personas segun el numero minimo de anos observados dentro de la ventana -3 a +3. La idea es similar a un grafico de supervivencia, pero el eje X no seria tiempo calendario sino cobertura total dentro de la ventana:
+- al menos 1 ano observado;
+- al menos 2 anos observados;
+- al menos 3 anos observados;
+- ...
+- al menos 7 anos observados.
+
+Por definicion, en "al menos 1 ano observado" deberia estar el 100% de las personas tratadas incluidas en la ventana. A partir de 2 anos se vera cuanta muestra se va perdiendo a medida que exigimos mayor cobertura longitudinal.
+
+4. Distancia hasta la primera observacion post-fallecimiento.
+Para cada persona tratada, identificar el primer event_time observado despues de la muerte del conyuge. Por ejemplo:
+0, 1, 2, 3, 4 o mas anos despues.
+Esto permite evaluar si el efecto inmediato de la viudedad esta siendo observado cerca del evento o con retraso.
+
+5. Robustez por restricciones de muestra.
+Reestimar los resultados principales restringiendo la muestra a:
+- tratados con al menos una observacion pre y una post;
+- tratados con observacion en event_time = -1;
+- tratados con observacion en event_time = 0 o 1;
+- tratados con al menos 3 anos observados dentro de la ventana -3 a +3.
+
+6. Robustez por ventanas temporales.
+Comparar los resultados usando distintas ventanas:
+- ventana principal -3 a +3;
+- ventana alternativa -4 a +4;
+- ventana alternativa -5 a +5.
+Comprobar si el patron de resultados se mantiene o depende mucho de la ventana elegida.
+
+7. Comparacion con SOEP.
+Usar SOEP como validacion externa con panel aleman mas completo/anual. Comparar si los resultados baseline se replican en direccion, magnitud aproximada y dinamica temporal para outcomes comparables. Idealmente comparar:
+- SHARE Alemania vs SOEP Alemania;
+- SHARE Europa vs SOEP Alemania.
+
+Archivos/datos necesarios:
+Para estos analisis hace falta recuperar o regenerar el panel individual de SHARE, especialmente el archivo:
+
+code/viudedad DiD/widowhood_panel_preliminar.csv
+
+o los insumos que lo generan:
+
+code/Nueva carpeta/output/share_panel_analitico.csv
+code/Nueva carpeta/output/share_consolidada.csv
+
+Resultado esperado:
+Crear una tabla y/o grafico de diagnostico que permita decidir si el event study de SHARE es suficientemente fiable pese a la periodicidad irregular del panel. Si la cobertura individual es baja, reportarlo de forma transparente y apoyar la interpretacion con robusteces y con la comparacion SOEP.

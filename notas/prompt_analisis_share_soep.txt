@@ -1,0 +1,335 @@
+PROMPT PARA EJECUTAR LOS ANALISIS PENDIENTES SHARE-SOEP
+=======================================================
+
+Objetivo general
+----------------
+
+Lee este archivo y actua en consecuencia cuando los datos de SHARE y SOEP esten disponibles. El objetivo final es generar un HTML de resultados que documente la metodologia, los resultados y las conclusiones de los analisis adicionales sobre la viudedad.
+
+El HTML final debe explicar para cada bloque:
+- que se quiere comprobar;
+- por que es importante;
+- como se ha hecho;
+- que resultados se obtienen;
+- que tablas y graficos resumen el resultado;
+- que conclusion metodologica o sustantiva se puede sacar.
+
+No es necesario hacer los bloques en el orden en el que aparecen aqui. De hecho, el bloque sobre construccion del indicador SOEP de malestar/depresion deberia hacerse antes de las comparaciones finales SHARE-SOEP, porque primero hay que decidir que outcome SOEP es comparable.
+
+
+Idea del paper
+--------------
+
+La estrategia de paper es usar SHARE como analisis principal y SOEP como validacion externa.
+
+SHARE debe ser la base principal porque aporta muestra europea, comparacion internacional, heterogeneidad por paises o regimenes de bienestar, riqueza, familia, sexo, edad y salud previa del conyuge. Tambien permite estudiar outcomes especialmente importantes como EURO-D, CASP, salud subjetiva, ADL/IADL e ingresos.
+
+SOEP debe usarse como validacion externa porque es un panel aleman mas completo y con mejor frecuencia temporal. La idea no es sustituir SHARE por SOEP, sino comprobar si los patrones baseline observados en SHARE se replican razonablemente en un panel mas denso.
+
+La narrativa deseada es:
+SHARE proporciona amplitud internacional y heterogeneidad sustantiva; SOEP proporciona una comprobacion temporal mas exigente con un panel aleman de mayor frecuencia.
+
+
+Bloque A. Construccion exploratoria de un indicador SOEP comparable a depresion/malestar
+--------------------------------------------------------------------------------------
+
+Que se quiere:
+SOEP no tiene un equivalente directo perfecto de EURO-D/depresion de SHARE. Hay que explorar si distintas variables de bienestar, felicidad, salud subjetiva, salud mental u otras dimensiones relacionadas pueden combinarse en un indicador de malestar psicologico que replique razonablemente el patron baseline de SHARE.
+
+Por que importa:
+Si SOEP replica los resultados de SHARE en un outcome conceptualmente cercano al malestar/depresion, entonces la validacion externa gana mucha fuerza. Si no replica EURO-D directamente porque SOEP no mide depresion igual, hay que ser honestos y buscar el proxy mas defendible, no simplemente el que de un resultado bonito.
+
+Como hacerlo:
+1. Inventariar variables SOEP potencialmente relacionadas con salud mental, bienestar o malestar:
+   - felicidad;
+   - satisfaccion vital;
+   - salud subjetiva;
+   - variables de preocupacion, ansiedad, tristeza, soledad o estado emocional si existen;
+   - SF-12, mental component score, vitality u otras escalas relacionadas si estan disponibles;
+   - variables de sueno, energia, limitaciones o funcionamiento que puedan tener sentido.
+
+2. Documentar para cada variable:
+   - nombre original;
+   - descripcion;
+   - anos disponibles;
+   - cobertura muestral;
+   - direccion de la escala;
+   - si valores altos significan mejor o peor bienestar.
+
+3. Construir candidatos de indicador:
+   - variables individuales;
+   - indices simples como media de z-scores, orientados para que valores altos signifiquen peor malestar;
+   - indices por PCA/factor analysis;
+   - indicadores binarios de estar en el peor cuartil/quintil;
+   - cambios dentro de persona respecto a baseline;
+   - variantes excluyendo variables demasiado fisicas si contaminan el concepto de salud mental.
+
+4. Antes de mirar solo el efecto post, evaluar calidad de cada candidato:
+   - cobertura por ano;
+   - missingness;
+   - estabilidad temporal;
+   - correlacion entre componentes;
+   - sentido teorico;
+   - comparabilidad conceptual con EURO-D, CASP o salud subjetiva de SHARE.
+
+5. Estimar event studies para cada candidato:
+   - usar una especificacion comparable a la baseline SOEP;
+   - reportar pre-trends;
+   - reportar efecto post-viudedad;
+   - estandarizar efectos cuando sea util;
+   - comparar direccion y dinamica con SHARE.
+
+6. Crear una tabla de screening de todos los candidatos, no solo del ganador:
+   - nombre del proxy;
+   - componentes;
+   - N;
+   - cobertura temporal;
+   - p-value o diagnostico de pre-trends;
+   - efecto post principal;
+   - direccion esperada segun SHARE;
+   - comentario metodologico.
+
+7. Elegir como indicador principal solo un proxy que sea defendible:
+   - sentido conceptual claro;
+   - buena cobertura;
+   - tendencias paralelas razonables;
+   - resultado compatible con SHARE;
+   - no excesivamente ad hoc.
+
+Resultado esperado:
+Un apartado del HTML que explique la busqueda del indicador SOEP, muestre la tabla de candidatos, justifique el indicador elegido y sea transparente sobre intentos que no funcionen.
+
+Conclusion esperada:
+Decidir si SOEP puede validar el resultado SHARE en malestar/depresion mediante un proxy razonable, o si solo puede validar outcomes mas generales de bienestar/salud subjetiva.
+
+
+Bloque B. Diagnostico de periodicidad irregular de SHARE
+-------------------------------------------------------
+
+Que se quiere:
+Medir hasta que punto la no anualidad de SHARE puede afectar a la interpretacion del event study. En SHARE, event_time se define como:
+
+event_time = survey_year - partner_deceased_year
+
+Esto significa que event_time = -1 es el ano calendario anterior a la muerte del conyuge, no necesariamente la entrevista anterior. Una persona puede aparecer en -3 y +2 sin aparecer en -1, 0 o +1.
+
+Por que importa:
+Si muchas personas tratadas tienen pocas observaciones dentro de la ventana, el event study puede estar mezclando composicion entre personas en distintos event_times. Hay que saber si el patron estimado descansa en personas bien observadas o en un panel muy disperso.
+
+Como hacerlo:
+1. Recuperar o regenerar el panel individual SHARE:
+   - code/viudedad DiD/widowhood_panel_preliminar.csv
+   - o los insumos:
+     - code/Nueva carpeta/output/share_panel_analitico.csv
+     - code/Nueva carpeta/output/share_consolidada.csv
+
+2. Crear una tabla de soporte por event_time:
+   - event_time;
+   - numero de observaciones;
+   - numero de personas unicas;
+   - hacerlo para -3 a +3 y tambien para -5 a +5.
+
+3. Crear un grafico de barras de soporte por event_time:
+   - eje X: event_time;
+   - eje Y: numero de personas tratadas observadas;
+   - una version para -3 a +3;
+   - otra version para -5 a +5.
+
+4. Calcular cobertura individual dentro de la ventana principal -3 a +3:
+   - para cada persona tratada, contar cuantos de los 7 anos posibles aparecen;
+   - crear tabla 1/7, 2/7, ..., 7/7;
+   - crear histograma de personas por numero de anos observados.
+
+5. Crear un grafico tipo supervivencia de cobertura:
+   - eje X: numero minimo de anos observados dentro de -3 a +3;
+   - eje Y: porcentaje de personas tratadas que cumplen ese minimo;
+   - puntos: al menos 1, al menos 2, ..., al menos 7 anos observados;
+   - en "al menos 1" deberia estar el 100% de la muestra tratada incluida en la ventana.
+
+6. Calcular presencia de observaciones clave:
+   - porcentaje con observacion en event_time = -1;
+   - porcentaje con observacion en event_time = 0;
+   - porcentaje con observacion en event_time = 1;
+   - porcentaje con al menos una observacion pre;
+   - porcentaje con al menos una observacion post;
+   - porcentaje con al menos una observacion pre y una post.
+
+7. Calcular distancia hasta la primera observacion post-fallecimiento:
+   - para cada persona tratada, identificar el primer event_time >= 0 observado;
+   - tabular cuantos tienen primera observacion post en 0, 1, 2, 3, 4+;
+   - crear grafico de barras.
+
+Resultado esperado:
+Un apartado del HTML con tablas y graficos que permitan evaluar si SHARE tiene suficiente soporte individual alrededor del evento.
+
+Conclusion esperada:
+Clasificar el problema como pequeno, moderado o importante. Si la cobertura es baja, recomendar que el paper sea transparente y use robusteces de muestra y SOEP como apoyo.
+
+
+Bloque C. Robustez SHARE por restricciones de muestra
+----------------------------------------------------
+
+Que se quiere:
+Comprobar si los resultados principales de SHARE se mantienen cuando se restringe la muestra a personas tratadas mejor observadas.
+
+Por que importa:
+Si los resultados solo aparecen en la muestra completa pero desaparecen entre personas con buena cobertura pre/post, eso indicaria que la periodicidad irregular puede estar afectando la interpretacion.
+
+Como hacerlo:
+1. Reestimar los outcomes principales de SHARE en:
+   - muestra baseline;
+   - tratados con al menos una observacion pre y una post;
+   - tratados con observacion en event_time = -1;
+   - tratados con observacion en event_time = 0 o 1;
+   - tratados con al menos 3 anos observados dentro de -3 a +3.
+
+2. Outcomes prioritarios:
+   - EURO-D;
+   - CASP;
+   - salud subjetiva;
+   - ADL/IADL;
+   - ingresos o riqueza si aplica.
+
+3. Para cada restriccion, reportar:
+   - N de observaciones;
+   - N de personas;
+   - efectos principales;
+   - pre-trends;
+   - comparacion visual con la estimacion baseline.
+
+4. Crear una tabla comparativa:
+   - outcome;
+   - muestra;
+   - N;
+   - efecto post principal;
+   - p-value de pre-trends;
+   - conclusion.
+
+Resultado esperado:
+Un bloque del HTML que muestre si el resultado SHARE es robusto a exigir mejor cobertura longitudinal.
+
+Conclusion esperada:
+Decidir si la interpretacion principal de SHARE sobrevive a restricciones razonables de calidad del panel.
+
+
+Bloque D. Robustez SHARE por ventanas temporales
+------------------------------------------------
+
+Que se quiere:
+Comprobar si los resultados dependen de usar la ventana principal -3 a +3 o si se mantienen con ventanas alternativas.
+
+Por que importa:
+Si el resultado cambia drasticamente al pasar de -3/+3 a -4/+4 o -5/+5, puede haber sensibilidad temporal o composicion cambiante.
+
+Como hacerlo:
+1. Estimar resultados con:
+   - ventana -3 a +3;
+   - ventana -4 a +4;
+   - ventana -5 a +5.
+
+2. Mantener especificaciones comparables siempre que sea posible:
+   - mismos controles;
+   - mismos fixed effects;
+   - misma categoria de referencia si el modelo lo permite;
+   - misma definicion de tratados y controles.
+
+3. Crear graficos comparativos para outcomes principales:
+   - EURO-D;
+   - CASP;
+   - salud subjetiva;
+   - ingresos/riqueza si aplica.
+
+4. Crear tabla resumen:
+   - outcome;
+   - ventana;
+   - N;
+   - efecto post;
+   - pre-trends;
+   - conclusion.
+
+Resultado esperado:
+Un apartado del HTML que diga si la ventana temporal elegida es razonable o si los resultados son fragiles.
+
+Conclusion esperada:
+Definir cual debe ser la ventana principal y cuales deben aparecer como robustez.
+
+
+Bloque E. Comparacion SHARE-SOEP
+--------------------------------
+
+Que se quiere:
+Comparar los resultados baseline de SHARE con los resultados de SOEP para evaluar si el patron principal se replica en un panel aleman mas completo.
+
+Por que importa:
+La comparacion con SOEP puede tranquilizar sobre la periodicidad irregular de SHARE. Aunque SOEP solo cubre Alemania, su estructura temporal mas densa permite validar si el shock de viudedad genera patrones similares cuando el panel observa mejor el timing.
+
+Como hacerlo:
+1. Hacer primero la seleccion del indicador SOEP comparable a malestar/depresion del Bloque A.
+
+2. Comparar:
+   - SHARE Alemania vs SOEP Alemania;
+   - SHARE Europa vs SOEP Alemania.
+
+3. Outcomes comparables:
+   - indicador SOEP de malestar/bienestar construido en el Bloque A;
+   - salud subjetiva si existe en ambos;
+   - satisfaccion vital/felicidad si puede compararse con CASP o bienestar;
+   - otros outcomes materiales o de salud si tienen equivalentes razonables.
+
+4. Estandarizar outcomes cuando sea util:
+   - z-scores;
+   - efectos en desviaciones estandar;
+   - graficos con escalas comparables.
+
+5. Crear graficos:
+   - event study SHARE Alemania;
+   - event study SOEP Alemania;
+   - event study SHARE Europa;
+   - panel comparativo con la misma escala para outcomes comparables.
+
+6. Crear tabla de comparacion:
+   - dataset;
+   - pais/muestra;
+   - outcome;
+   - N;
+   - efecto post;
+   - pre-trends;
+   - conclusion sobre replicacion.
+
+Resultado esperado:
+Un apartado del HTML que muestre si SOEP valida o no los patrones baseline de SHARE.
+
+Conclusion esperada:
+Decidir si se puede afirmar que los resultados principales de SHARE estan apoyados por una validacion externa en SOEP. Si SOEP solo replica algunos outcomes, explicarlo con precision.
+
+
+HTML final
+----------
+
+Crear un HTML final en docs/share o docs/soep_share, con un nombre claro, por ejemplo:
+
+docs/share/share_soep_validation_and_timing_diagnostics.html
+
+El HTML debe tener como minimo:
+1. Resumen ejecutivo.
+2. Motivacion metodologica.
+3. Datos y definiciones.
+4. Construccion del indicador SOEP de malestar/bienestar.
+5. Diagnostico de periodicidad irregular de SHARE.
+6. Robustez SHARE por restricciones de muestra.
+7. Robustez SHARE por ventanas temporales.
+8. Comparacion SHARE-SOEP.
+9. Conclusiones.
+10. Limitaciones y recomendaciones para el paper.
+
+Guardar tambien las tablas y figuras generadas en una carpeta ordenada, por ejemplo:
+
+outputs/tables/share_soep_diagnostics/
+outputs/figures/share_soep_diagnostics/
+
+El HTML debe enlazar las figuras con rutas relativas correctas para que se puedan abrir desde el navegador.
+
+Principio de transparencia
+--------------------------
+
+Reportar el proceso completo, no solo los resultados que salen bien. Especialmente en el indicador SOEP, incluir una tabla de candidatos probados. La conclusion puede recomendar un indicador principal, pero debe quedar claro por que se elige y que alternativas se descartaron.
